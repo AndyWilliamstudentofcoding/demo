@@ -1,0 +1,1276 @@
+[Info | 11:26:22 AM | 1] [Medal Log Init] 3.1143.0.0 - 12/21/2025 11:26:22 AM
+
+[Info | 11:26:22 AM | 1] Remote config saved
+[Debug | 11:26:22 AM | 1] Updating environment to production on start
+[Debug | 11:26:22 AM | 1] Initialising Sentry with environment production and URL sentry.medal.tv
+[Info | 11:26:23 AM | 1] Honeycomb init successful, environment production and sample rate 30
+[Debug | 11:26:23 AM | 1] [Scope] [11:26:23.498744] [000001] trying to load Scope native library with default paths
+[Debug | 11:26:23 AM | 1] [Scope] [11:26:23.561232] [000001] Scope native library loaded (runtime 20.2, ScopeSharp 20.2)
+[Debug | 11:26:23 AM | 12] [Scope] [11:26:23.577493] [00267C] Scope context initialising (API 20.2)
+[Debug | 11:26:23 AM | 12] [Scope] [11:26:23.577610] [00267C] machine GUID: 50e8a5c6-025d-4fe8-acc5-b2b7134d1b8e
+[Info | 11:26:23 AM | 12] [Scope] [11:26:23.644913] [00267C] sentry initialized successfully
+[Info | 11:26:23 AM | 12] [Scope] [11:26:23.645409] [00267C] running on OS: Windows 10.0.19045.0
+[Debug | 11:26:23 AM | 12] [Scope] [11:26:23.645466] [00267C] initialising DX device manager
+[Debug | 11:26:23 AM | 12] [Scope] [11:26:23.645530] [00267C] initialising DX factories (iteration 1)
+[Debug | 11:26:23 AM | 12] [Scope] [11:26:23.648955] [00267C] created DXGI factory at feature level 2
+[Debug | 11:26:23 AM | 12] [Scope] [11:26:23.649280] [00267C] created D2D factory at feature level 7
+[Debug | 11:26:23 AM | 12] [Scope] [11:26:23.729256] [00267C] created D3D9Ex factory
+[Debug | 11:26:23 AM | 12] [Scope] [11:26:23.780912] [00267C] DXDeviceManager got default adapter LUID: 45823
+[Info | 11:26:23 AM | 1] Custom database location is C:\Users\Admin\AppData\Roaming\Medal\CustomGameDatabase.db
+[Debug | 11:26:23 AM | 13] Window thread message loop starting: Common
+[Info | 11:26:23 AM | 1] Recorder running elevated: no
+[Info | 11:26:23 AM | 1] No other MedalEncoder instances running
+[Info | 11:26:24 AM | 1] Listening on http://localhost:10604/
+[Info | 11:26:24 AM | 1] [Connection] Using HTTP communication
+[Info | 11:26:24 AM | 1] User saved as 495238954 - wrN�z�����
+[Debug | 11:26:24 AM | 12] [Scope] [11:26:24.196264] [00267C] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 11:26:24 AM | 12] [Scope] [11:26:24.217176] [00267C] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 11:26:24 AM | 1] Initial app settings - Advanced Window Capture is False - Aspect Ratio is Custom - Auth Key is <hidden> - Bitrate is 10 - Clip Folder is C:\Medal\ - Codec is  - Concurrent Output Modes is False - Detect All Games is False - Development Mode Enabled is False - Discord Audio Enabled is False - Encoder is GPU - Environment is production - Experimental Capture is False - External File Sources is {
+  "nativeOptions": [
+    {
+      "label": "NVIDIA ShadowPlay",
+      "value": "shadowplay",
+      "enabled": false,
+      "freeUpSpace": false
+    },
+    {
+      "label": "AMD ReLive",
+      "value": "relive",
+      "enabled": false,
+      "freeUpSpace": false
+    },
+    {
+      "label": "OBS",
+      "value": "obs",
+      "enabled": false,
+      "freeUpSpace": false
+    }
+  ],
+  "folders": []
+} - Force Window Capture is False - Full Session Mode Enabled is True - Game Audio Only Enabled is False - Game Controls Collection Enabled is True - Clip Saved Sound Alerts is True - Bookmark Saved Sound Alerts is True - Session Toggle Sound Alerts is True - Auto Clipping Sound Alerts is False - Disk Full Sound Alerts is True - Screenshot Sound Alerts is True - Global Sound Alerts is True - Clip Sound is default - Clip Sound Path is default - Audio Notification Volume is 1 - Game Sound Gain is 0.5 - HDR Compatibility is False - Hotkeys is [clip;length=300: short_press of keyboard:F8, screenshot: short_press of keyboard:F7, segment_toggle: short_press of keyboard:ALT + F7, callback;event=dismiss: short_press of keyboard:ALT + SHIFT + d, callback;event=acceptMessageRequest: short_press of keyboard:ALT + SHIFT + c, callback;event=declineVoice: short_press of keyboard:ALT + SHIFT + x, callback;event=answerVoice: short_press of keyboard:ALT + SHIFT + z, callback;event=viewScreenshot: short_press of keyboard:ALT + SHIFT + v, bookmark: short_press of keyboard:F8] - ICYMI Enabled is True - ICYMI Event Settings is <hidden> - In Memory Buffer is False - JWT is <hidden> - Keyboard Mouse Overlay Enabled is False - Keyboard Mouse Overlay Position is 2 - Low Disk Space Backup Clip Folder is C:\Medal - Manual Recording Enabled is False - Mic Enabled is False - Mic Noise Gate Enabled is False - Mic Noise Gate Threshold is -100 - Mic Noise Suppression Enabled is False - Mic Sound Gain is 0.5 - Monitor Device Name is \\.\DISPLAY1 - Mono Mic Audio is False - Multiple Audio Tracks is True - Passive Game Switching Enabled is True - Prefer Game Capture is True - Push To Talk Enabled is False - Recording Enabled is True - Resolution is {Width=1280, Height=720} - Screen Capture Enabled is False - SDK Mode Enabled is False - Selected Audio Devices is [Auto] - Selected GPU Device is Auto - Selected Mic Device is Auto - Selected Webcam Device is {
+  "id": "\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global",
+  "label": "Integrated Webcam",
+  "value": "Integrated Webcam",
+  "type": "hcam"
+} - Show Cursor is False - Show Overlay is True - Target FPS is 60 - User ID is 495238954 - Username is wrN�z����� - Virtual Webcam Enumeration Enabled is False - Voice Clipping Enabled is False - Voice Clipping Assistant Names is [Medal] - Webcam Overlay Enabled is False - Webcam Overlay Position is 1
+[Info | 11:26:24 AM | 1] request user
+[Info | 11:26:24 AM | 1] request environment
+[Debug | 11:26:24 AM | 12] [Scope] [11:26:24.640465] [00267C] DXDeviceManager created DXDevice for adapter Intel(R) HD Graphics 520 (LUID 45823) with usage 0
+[Debug | 11:26:25 AM | 4] Executing Request: set.sdkmode
+[Info | 11:26:25 AM | 1] Found 1 adapters:
+[Info | 11:26:25 AM | 1]     45823: Intel(R) HD Graphics 520 (8086:1916), VRAM: 128 MiB, codecs: H.264 (BGRA32), H.265 (BGRA32)
+[Info | 11:26:25 AM | 1] Supported video encoder options: Intel(R) HD Graphics 520
+[Info | 11:26:25 AM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Info | 11:26:25 AM | 1] Clip folder: C:\Medal\
+[Info | 11:26:25 AM | 1] Set process priority to High
+[Debug | 11:26:26 AM | 15] Window thread message loop starting: InputManager
+[Info | 11:26:26 AM | 1] Found 1 adapters:
+[Info | 11:26:26 AM | 1]     45823: Intel(R) HD Graphics 520 (8086:1916), VRAM: 128 MiB, codecs: H.264 (BGRA32), H.265 (BGRA32)
+[Info | 11:26:26 AM | 1] Supported video encoder options: Intel(R) HD Graphics 520
+[Info | 11:26:26 AM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Debug | 11:26:26 AM | 12] [Scope] [11:26:26.127793] [00267C] Not enumerating virtual video capture devices
+[Info | 11:26:26 AM | 1] Sending available web cam devices {"availableDevices":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selectedDevice":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}
+[Info | 11:26:26 AM | 1] Sending available GPU devices Intel(R) HD Graphics 520
+[Info | 11:26:26 AM | 1] Sending available GPU Codecs Intel(R) HD Graphics 520: H264, H265
+[Info | 11:26:26 AM | 1] NVProfile: NVAPI dll not found.
+[Info | 11:26:26 AM | 1] GPUPreference: no existing preference found
+[Info | 11:26:26 AM | 1] GPUPreference: current preference 0 is OK, continuing
+[Info | 11:26:26 AM | 1] Performing MPO capability checks. IsForceDisabled: False
+[Info | 11:26:26 AM | 1]   Adapter: Intel(R) HD Graphics 520 (Vendor 0x8086, Device 0x1916)
+[Info | 11:26:26 AM | 1]     Output 0: \\.\DISPLAY1 1366x768 at (0,0) | SupportsOverlays: False | Formats: None | Planes (total/RGB/YUV): 1/0/0 | ColorSpace: RgbFullG22NoneP709
+[Debug | 11:26:26 AM | 1] OpenGL present mode not set
+[Info | 11:26:26 AM | 1] Initializing Electron overlay
+[Debug | 11:26:26 AM | 1] HookLibraryManager cleaned up 0 old hook DLLs, leaving 0
+[Info | 11:26:26 AM | 1] Removed existing Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134106934561765503\medal-vulkan64.json]
+[Info | 11:26:26 AM | 1] Removed existing Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134106934561765503\medal-vulkan32.json]
+[Info | 11:26:26 AM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107647863730711\medal-hook32.dll
+[Info | 11:26:26 AM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107647863730711\medal-hook64.dll
+[Info | 11:26:26 AM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107647863730711\medal-vulkan32.json
+[Info | 11:26:26 AM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107647863730711\medal-vulkan64.json
+[Debug | 11:26:26 AM | 1] Copied hook files for Vulkan support
+[Info | 11:26:26 AM | 1] Updated Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107647863730711]
+[Info | 11:26:26 AM | 4] job.respond 6868152e-aed1-4586-b003-1e3a9bbcc496
+[Debug | 11:26:26 AM | 4] Executing Request: get.hardwareId
+[Debug | 11:26:26 AM | 9] job.respond "ok"
+[Info | 11:26:26 AM | 1] [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Warning | 11:26:26 AM | 1] [Dota2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 11:26:26 AM | 1] 1 logs of- [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Warning | 11:26:26 AM | 1] [CounterStrike2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 11:26:26 AM | 1] System supports GAO / process capture audio
+[Info | 11:26:26 AM | 1] Setting up external recorders
+[Info | 11:26:26 AM | 1] External recorder shadowplay is disabled
+[Info | 11:26:26 AM | 1] External recorder relive is disabled
+[Info | 11:26:26 AM | 1] External recorder obs is disabled
+[Info | 11:26:26 AM | 1] External recorder setup complete
+[Info | 11:26:26 AM | 7] Memory-mapped file does not exist.
+[Info | 11:26:26 AM | 7] Config file not found at C:\Users\Admin\AppData\Local\NVIDIA Corporation\NvNode\nodejs.json
+[Info | 11:26:26 AM | 7] Config file does not exist
+[Info | 11:26:26 AM | 1] TPGame API started at http://localhost:12665
+[Info | 11:26:26 AM | 1] Recorder Initialization Complete
+[Info | 11:26:27 AM | 1] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:26:27 AM | 1] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 11:26:27 AM | 1] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Debug | 11:26:27 AM | 1] Going to switch to new game info DB from C:\Users\Admin\AppData\Local\Medal\recorder-3.1143.0\MedalGameInfo.db
+[Debug | 11:26:27 AM | 1] Acquired game info DB write lock
+[Debug | 11:26:27 AM | 1] Successfully switched to new game info DB
+[Debug | 11:26:27 AM | 1] Released game info DB write lock
+[Debug | 11:26:27 AM | 1] Switched to existing default game info DB
+[Info | 11:26:27 AM | 1] GameDB: C:\Users\Admin\AppData\Local\Medal\recorder-3.1143.0\MedalGameInfo.db
+[Warning | 11:26:27 AM | 1] Process tracker WMI start failed (access denied)
+[Debug | 11:26:27 AM | 1] ProcessTracker using polling backend (interval: 5.0s)
+[Info | 11:26:27 AM | 1] Current disk space 69840932864, min disk space requirement 1094000000
+[Debug | 11:26:27 AM | 5] Checking window:  (131704, ApplicationFrameTitleBarWindow)
+[Debug | 11:26:27 AM | 5] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Info | 11:26:27 AM | 18] Event queue processing has started.
+[Info | 11:26:27 AM | 1] ----[ESM State]: SelectTarget----
+[Info | 11:26:27 AM | 1] [ESM Event] - ConsiderSwitchRecording
+[Debug | 11:26:27 AM | 18] [EventProcessor] [->] ConsiderSwitchRecording
+[Info | 11:26:27 AM | 1] request environment reply "production"
+[Debug | 11:26:27 AM | 1] encoder options reply "ok"
+[Debug | 11:26:27 AM | 1] SendAvailableWebCamDevices reply {"overlay":{"position":{"index":1,"value":"Top Right"}},"device":{"options":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selected":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}}
+[Debug | 11:26:27 AM | 1] SendAvailableGPUDevices reply {"success":true}
+[Debug | 11:26:27 AM | 1] SendAvailableGPUCodecs reply {"success":true}
+[Info | 11:26:27 AM | 1] Initialization complete reply "ok"
+[Info | 11:26:27 AM | 18] [SelectTarget] Considering switching target while idle
+[Debug | 11:26:27 AM | 18] Considering recording with 0 hint targets and 0 avoid targets
+[Debug | 11:26:27 AM | 18] No viable targets available
+[Debug | 11:26:27 AM | 18] [EventProcessor] [<-] ConsiderSwitchRecording ElapsedTime: 45ms
+[Debug | 11:26:27 AM | 5] Checking window:  (131702, ApplicationFrameInputSinkWindow)
+[Debug | 11:26:27 AM | 5] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Info | 11:26:27 AM | 5] Event queue health check has started.
+[Info | 11:26:27 AM | 5] Username is base64 translated to wrN�z�����
+[Info | 11:26:27 AM | 5] User updated 495238954 - wrN�z�����
+[Debug | 11:26:28 AM | 4] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 11:26:28 AM | 4] job.respond e798cded-db6d-400d-8ed7-c82fee2b4429
+[Debug | 11:26:28 AM | 4] Executing Request: icymi.eventState
+[Debug | 11:26:28 AM | 4] Settings [scope:various]: ICYMI Event Settings changed (multi-category update)
+[Info | 11:26:28 AM | 4] job.respond 0038aca4-68a0-4982-8a9f-8b6524fcfa9a
+[Debug | 11:26:28 AM | 4] Executing Request: user
+[Debug | 11:26:28 AM | 11] job.respond "ok"
+[Debug | 11:26:28 AM | 11] ShareHardwareId reply {"success":true}
+[Debug | 11:26:28 AM | 11] job.respond "ok"
+[Info | 11:26:28 AM | 4] Username is base64 translated to AndyTheDeveloper
+[Debug | 11:26:28 AM | 4] Settings [scope:global]: Username changed from wrN�z����� --> AndyTheDeveloper
+[Debug | 11:26:28 AM | 8] [HAGS] Status for Intel(R) HD Graphics 520 (45823): disabled (default disabled), driver support Stable, from D3DKMT/WDDM2.9
+[Info | 11:26:28 AM | 4] User updated 495238954 - AndyTheDeveloper
+[Info | 11:26:28 AM | 4] job.respond 0c6127c7-5996-4d29-8bc8-7d70c79dfe20
+[Debug | 11:26:28 AM | 4] Executing Request: get.hardwareId
+[Debug | 11:26:28 AM | 4] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 11:26:28 AM | 4] job.respond 68a232c1-2ed1-41d8-8930-8e317c859d9d
+[Debug | 11:26:28 AM | 4] Executing Request: set.useStringId
+[Warning | 11:26:28 AM | 4] No command for set.useStringId
+[Info | 11:26:28 AM | 4] job.respond e63143ed-2c9d-4590-a8f4-3c8448229ad5
+[Info | 11:26:28 AM | 4] [ESM Event] - ConfigChanged
+[Debug | 11:26:28 AM | 4] Config change: ICYMIEventSettings (Global)
+[Debug | 11:26:28 AM | 18] [EventProcessor] [->] ConfigChanged
+[Debug | 11:26:28 AM | 18] Handling config change while waiting to select target: ICYMIEventSettings (Global)
+[Debug | 11:26:28 AM | 18] [EventProcessor] [<-] ConfigChanged ElapsedTime: 1ms
+[Debug | 11:26:28 AM | 4] PollDesktopJobQueue reply [{"uuid":"6868152e-aed1-4586-b003-1e3a9bbcc496","body":{"enabled":false},"action":"set.sdkmode"},{"uuid":"e798cded-db6d-400d-8ed7-c82fee2b4429","body":null,"action":"get.hardwareId"},{"uuid":"0038aca4-68a0-4982-8a9f-8b6524fcfa9a","body":"<trimmed>","action":"icymi.eventState"},{"uuid":"0c6127c7-5996-4d29-8bc8-7d70c79dfe20","body":{"userName.base64":"QW5keVRoZURldmVsb3Blcg==","key":"3809b56b-2ece-4d8b-b54f-a0ec3afc3934","expires":9223372036854776000,"userId":"495238954","userName":"AndyTheDeveloper","roles":[],"thumbnail":"https://cdn.medal.tv/assets/img/avatars/default-confused.png","premiumType":"NONE","state":{"state":"online","timestamp":1766291180362}},"action":"user"},{"uuid":"68a232c1-2ed1-41d8-8930-8e317c859d9d","body":null,"action":"get.hardwareId"},{"uuid":"e63143ed-2c9d-4590-a8f4-3c8448229ad5","body":{"enabled":true},"action":"set.useStringId"}]
+[Debug | 11:26:29 AM | 19] ShareHardwareId reply {"success":true}
+[Debug | 11:26:29 AM | 10] job.respond "ok"
+[Debug | 11:26:29 AM | 19] 2 logs of- job.respond "ok"
+[Debug | 11:26:29 AM | 19] Executing Request: set.allSettings
+[Debug | 11:26:29 AM | 19] Disabling saving of recorder settings file
+[Info | 11:26:29 AM | 19] Received settings
+[Debug | 11:26:29 AM | 19] Settings [scope:global]: Selected Audio Devices changed from [Auto] --> [Auto]
+[Debug | 11:26:29 AM | 12] [Scope] [11:26:29.437786] [0014BC] Not enumerating virtual video capture devices
+[Info | 11:26:29 AM | 5] Sending available web cam devices {"availableDevices":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selectedDevice":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}
+[Warning | 11:26:29 AM | 19] No command for set.webcam.device
+[Debug | 11:26:29 AM | 10] SendAvailableWebCamDevices reply {"overlay":{"position":{"index":1,"value":"Top Right"}},"device":{"options":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selected":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}}
+[Info | 11:26:29 AM | 19] Sending Bitrate Setting
+[Info | 11:26:29 AM | 11] SendBitrateSetting reply "ok"
+[Warning | 11:26:29 AM | 19] No command for set.soundalerts
+[Warning | 11:26:29 AM | 19] No command for set.bookmarksoundalerts
+[Warning | 11:26:29 AM | 19] No command for set.autoUploadState
+[Warning | 11:26:29 AM | 19] No command for set.autoUpload
+[Debug | 11:26:29 AM | 19] Settings [scope:global]: Voice Clipping Assistant Names changed from [Medal] --> [Medal]
+[Warning | 11:26:29 AM | 19] No command for set.holdToRecordEnabled
+[Warning | 11:26:29 AM | 19] No command for set.icymisoundalerts
+[Debug | 11:26:29 AM | 19] Settings [scope:various]: ICYMI Event Settings changed (multi-category update)
+[Warning | 11:26:29 AM | 19] No command for set.overlayCurrentInjectedMode
+[Warning | 11:26:29 AM | 19] No command for set.advancedOverlayEnabled
+[Debug | 11:26:29 AM | 19] Settings [scope:global]: Codec changed from  --> <null>
+[Info | 11:26:29 AM | 19] Windows Game Mode disabled.
+[Debug | 11:26:30 AM | 19] Settings [scope:global]: Concurrent Output Modes changed from False --> True
+[Info | 11:26:30 AM | 19] [ESM Event] - ConfigChanged
+[Debug | 11:26:30 AM | 19] Config change: RecordingModes (Global), VideoEncoderProperties (Global), AudioInputLayout (Global), VoiceClippingProperties (Global), ICYMIEventSettings (Global)
+[Debug | 11:26:30 AM | 19] Enabling saving of recorder settings file
+[Debug | 11:26:30 AM | 18] [EventProcessor] [->] ConfigChanged
+[Debug | 11:26:30 AM | 18] Handling config change while waiting to select target: RecordingModes (Global), VideoEncoderProperties (Global), AudioInputLayout (Global), VoiceClippingProperties (Global), ICYMIEventSettings (Global)
+[Debug | 11:26:30 AM | 19] Saved recorder settings file after re-enable
+[Debug | 11:26:30 AM | 18] [EventProcessor] [<-] ConfigChanged ElapsedTime: 53ms
+[Info | 11:26:30 AM | 19] job.respond 9f6b1c71-5778-40e0-8923-36d997e4b6ec
+[Debug | 11:26:30 AM | 19] Executing Request: get.availableMicDevices
+[Info | 11:26:30 AM | 19] Sending available mic devices Microphone (2- High Definition Audio Device)
+[Info | 11:26:30 AM | 19] job.respond 954bdd03-6ec9-49bd-b42f-3cbacf1965b7
+[Debug | 11:26:30 AM | 19] Executing Request: get.availableAudioDevices
+[Info | 11:26:30 AM | 19] Sending available audio devices Speakers (2- High Definition Audio Device)
+[Info | 11:26:30 AM | 19] job.respond 7c0faaf0-cfc4-4cee-8994-78c135ab281c
+[Debug | 11:26:30 AM | 19] Executing Request: get.micAudioDevice
+[Debug | 11:26:30 AM | 12] [Scope] [11:26:30.113102] [002B90] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 11:26:30 AM | 19] Sending selected mic device Auto
+[Info | 11:26:30 AM | 19] job.respond 58c094f9-2d07-4894-860a-dc15c33d9289
+[Debug | 11:26:30 AM | 19] PollDesktopJobQueue reply [{"uuid":"9f6b1c71-5778-40e0-8923-36d997e4b6ec","body":"<trimmed>","action":"set.allSettings"},{"uuid":"954bdd03-6ec9-49bd-b42f-3cbacf1965b7","body":null,"action":"get.availableMicDevices"},{"uuid":"7c0faaf0-cfc4-4cee-8994-78c135ab281c","body":null,"action":"get.availableAudioDevices"},{"uuid":"58c094f9-2d07-4894-860a-dc15c33d9289","body":null,"action":"get.micAudioDevice"}]
+[Debug | 11:26:30 AM | 19] job.respond "ok"
+[Debug | 11:26:30 AM | 19] SendAvailableMicDevices reply {"success":true}
+[Debug | 11:26:30 AM | 19] job.respond "ok"
+[Debug | 11:26:30 AM | 19] SendAvailableAudioDevices reply {"success":true}
+[Debug | 11:26:30 AM | 19] job.respond "ok"
+[Debug | 11:26:30 AM | 10] 1 logs of- job.respond "ok"
+[Debug | 11:26:30 AM | 10] SendSelectedMicDevice reply {"success":true}
+[Debug | 11:26:30 AM | 19] Executing Request: get.gameSoundAudioDevice
+[Debug | 11:26:30 AM | 12] [Scope] [11:26:30.237809] [002B90] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Info | 11:26:30 AM | 19] Sending selected audio output devices Auto
+[Info | 11:26:30 AM | 19] job.respond 78e0cc7a-9350-4b5f-82a5-5ac9f4165589
+[Debug | 11:26:30 AM | 19] Executing Request: get.GAODisabledList
+[Warning | 11:26:30 AM | 19] No command for get.GAODisabledList
+[Info | 11:26:30 AM | 19] job.respond 5eb93bc8-c305-4ab0-8328-ade079ae66f2
+[Debug | 11:26:30 AM | 11] SendSelectedAudioDevices reply {"success":true}
+[Debug | 11:26:30 AM | 19] Executing Request: get.gamePluginsInstalled
+[Debug | 11:26:30 AM | 10] job.respond "ok"
+[Debug | 11:26:30 AM | 19] 1 logs of- job.respond "ok"
+[Info | 11:26:30 AM | 19] [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Info | 11:26:30 AM | 19] job.respond b2d5943f-fcb8-42ec-9ab4-1f061d675d96
+[Debug | 11:26:30 AM | 19] PollDesktopJobQueue reply [{"uuid":"78e0cc7a-9350-4b5f-82a5-5ac9f4165589","action":"get.gameSoundAudioDevice"},{"uuid":"5eb93bc8-c305-4ab0-8328-ade079ae66f2","action":"get.GAODisabledList"},{"uuid":"b2d5943f-fcb8-42ec-9ab4-1f061d675d96","action":"get.gamePluginsInstalled"}]
+[Debug | 11:26:30 AM | 10] ShareGamePluginsInstalled reply {"success":true}
+[Debug | 11:26:30 AM | 10] job.respond "ok"
+[Debug | 11:26:31 AM | 8] Hardware collection completed in 5623.880ms
+[Debug | 11:26:31 AM | 8] {"GPU":[{"Name":"Intel(R) HD Graphics 520","VideoProcessor":"Intel(R) HD Graphics 520","AdapterDACType":"Internal","InstalledDisplayDrivers":"C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igdumdim64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd10iumd64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd10iumd64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd12umd64.dll","AdapterRAM":"1.0 GB","AdapterRAMBytes":"1073741824","DriverVersion":"101.1338","Vendor":"Intel"}],"HardDrives":[{"Name":"Drive C:\\","Drive type":"Fixed","Volume label":"","File system":"NTFS","Available space to current user":"65.0 GB","Total available space":"65.0 GB","Total size of drive":"118.6 GB","Root directory":"C:\\","MediaType":"SSD"}],"CPU":[{"Name":"Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz","DeviceID":"CPU0","Manufacturer":"GenuineIntel","CurrentClockSpeed":"2401","Caption":"Intel64 Family 6 Model 78 Stepping 3","NumberOfCores":"2","NumberOfEnabledCore":"2","NumberOfLogicalProcessors":"4","Architecture":"x64","Family":"205","ProcessorType":"Central Processor","AddressWidth":"64","MaxClockSpeed":"2401 MHz","InstructionSet":"AVX2"}],"Memory":[{"Capacity":"4096","Manufacturer":"Samsung","PartNumber":"M471A5244CB0-CRC","Speed":"2133","MemoryType":"Unknown"},{"Capacity":"4096","Manufacturer":"Samsung","PartNumber":"M471A5244CB0-CRC","Speed":"2133","MemoryType":"Unknown"}],"OS":[{"Caption":"Microsoft Windows 10 Pro","WindowsDirectory":"C:\\Windows","ProductType":"1","SystemDirectory":"C:\\Windows\\system32","CountryCode":"1","CurrentTimeZone":"420","Locale":"0409","EncryptionLevel":"256","OSArchitecture":"64-bit","OSLanguage":"1033","OSType":"18","Version":"10.0.19045","HAGSEnabled":"False"}],"Monitors":[{"Name":"","BitsPerPixel":"32","ScreenWidth":"1366","ScreenHeight":"768","Primary":"True","AspectRatio":"683:384","Diagonal":"14"}],"Sound":[{"Name":"Intel(R) Display Audio","ProductName":"Intel(R) Display Audio","DeviceID":"HDAUDIO\\FUNC_01&VEN_8086&DEV_2809&SUBSYS_80860101&REV_1000\\4&2D49E74E&0&0201","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"},{"Name":"High Definition Audio Device","ProductName":"High Definition Audio Device","DeviceID":"HDAUDIO\\FUNC_01&VEN_10EC&DEV_0293&SUBSYS_102806DE&REV_1000\\4&2D49E74E&0&0001","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"}],"Motherboard":[{"Name":"Base Board","Model":"null","Manufacturer":"Dell Inc.","SlotLayout":"null","Product":"0P88J9"}],"Keyboard":[{"Name":"Standard PS/2 Keyboard"}],"Mouse":[{"Name":"Dell Touchpad","Manufacturer":"ALPSALPINE"},{"Name":"USB Input Device","Manufacturer":"(Standard system devices)"}],"Controllers":[],"Encoder":[{"Name":"GPU"}],"Battery":[{"Present":"True"}]}
+[Info | 11:26:31 AM | 8] Sending hardware info
+[Debug | 11:26:31 AM | 8] SendHardwareInfo reply {"success":true}
+[Debug | 11:26:32 AM | 10] Executing Request: get.hardwareId
+[Debug | 11:26:32 AM | 10] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 11:26:32 AM | 10] job.respond 949aab41-8621-4c8c-ac68-e53eaef109b9
+[Debug | 11:26:32 AM | 10] PollDesktopJobQueue reply [{"uuid":"949aab41-8621-4c8c-ac68-e53eaef109b9","action":"get.hardwareId"}]
+[Debug | 11:26:32 AM | 11] ShareHardwareId reply {"success":true}
+[Debug | 11:26:32 AM | 10] job.respond "ok"
+[Debug | 11:26:33 AM | 11] Executing Request: set.jwt
+[Debug | 11:26:33 AM | 11] Settings [scope:global]: JWT changed from <hidden> --> <hidden>
+[Info | 11:26:33 AM | 11] JWT validation is successful
+[Info | 11:26:33 AM | 11] job.respond 731d9490-18ce-4440-9497-343d43e638ee
+[Debug | 11:26:33 AM | 11] PollDesktopJobQueue reply [{"uuid":"731d9490-18ce-4440-9497-343d43e638ee","body":{"jwt":"eyJhbGciOiJFUzI1NiJ9.eyJhdWQiOlsibWVkYWwtcmVjb3JkZXIiXSwiY25mIjp7ImNydCI6Ii0tLS0tQkVHSU4gQ0VSVElGSUNBVEUtLS0tLVxuTUlJQk9UQ0IzNkFEQWdFQ0FnZ0Fsd01La1lkbXFqQUtCZ2dxaGtqT1BRUURBakFiTVJrd0Z3WURWUVFEREJCb1xuZEhSd2N6b3ZMMjFsWkdGc0xuUjJNQjRYRFRJMU1USXlNREEwTXpRek4xb1hEVEkyTURFd016QTBNelF6TjFvd1xuS2pFb01DWUdBMVVFQXd3ZlNsZFVJSE5wWjI1bGNpQm1iM0lnYUhSMGNITTZMeTl0WldSaGJDNTBkakJaTUJNR1xuQnlxR1NNNDlBZ0VHQ0NxR1NNNDlBd0VIQTBJQUJQbCt4YnUzcjdRb0NWM3lyYTdrT1ZZOW85d0owa016dGp6alxub3hUalVJZXUwYTViRVJzNm5SMnk5SE8zVHBnTXVOam85YVR4UHhKUWErRTlyK0kvYVdrd0NnWUlLb1pJemowRVxuQXdJRFNRQXdSZ0loQU9RVWJDVFlick50bnAvU2d4bzZSaU4vWE1yYURyOWpIMUNsVWxVTEdNOElBaUVBcDd2Q1xudm1KODZVa1cwbTZ1N0trcWtUTzd5aG1OYVJQTVdJMW5QQktCTkxzPVxuLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLSJ9LCJjYXBhYmlsaXRpZXMiOnsidXBsb2FkZWRDb250ZW50TWF4RHVyYXRpb25TZWNvbmRzIjo2MDAsInVwbG9hZGVkQ29udGVudE1heFJlc29sdXRpb24iOjE5MjAsInVwbG9hZGVkQ29udGVudE1heEZyYW1lUmF0ZSI6NjAsImFuaW1hdGVkVXNlclRodW1ibmFpbCI6ZmFsc2UsImhhc1RpZXIxU3Vic2NyaWJlclJvbGUiOmZhbHNlLCJoYXNUaWVyMlN1YnNjcmliZXJSb2xlIjpmYWxzZSwiaGFzVGllcjFGb3VuZGVyUm9sZSI6ZmFsc2UsImhhc1RpZXIyRm91bmRlclJvbGUiOmZhbHNlLCJoYXNWZXJpZmllZFJvbGUiOmZhbHNlLCJoYXNDcmVhdG9yU3VwcG9ydGVyUm9sZSI6ZmFsc2UsImhhc1RpZXIxRGlzY29yZFN1YnNjcmliZXJSb2xlIjpmYWxzZSwiaGFzVGllcjJEaXNjb3JkU3Vic2NyaWJlclJvbGUiOmZhbHNlLCJoYXNUaWVyMURpc2NvcmRGb3VuZGVyUm9sZSI6ZmFsc2UsImhhc1RpZXIyRGlzY29yZEZvdW5kZXJSb2xlIjpmYWxzZSwid2F0ZXJtYXJrRGlzYWJsZWFibGUiOmZhbHNlLCJkb3dubG9hZFdpdGhvdXRXYXRlcm1hcmsiOmZhbHNlLCJwcmlvcml0eUNoYXRTdXBwb3J0IjpmYWxzZSwiYXV0b1VwbG9hZHMiOmZhbHNlLCJjbG91ZFN5bmMiOmZhbHNlLCJ2aWV3Q29udGVudFZpZXdlcnMiOnRydWUsInNjcmVlblJlY29yZGluZyI6dHJ1ZSwidXBsb2FkU2NyZWVuUmVjb3JkaW5ncyI6dHJ1ZSwiY2FuUmVjb3JkIjp0cnVlLCJza2lwQWRzIjpmYWxzZSwidXBsb2FkSW1wb3J0ZWRDbGlwcyI6dHJ1ZSwidXNlUHJlbWl1bUljb25zIjpmYWxzZSwiY3VzdG9tQ2xpcFNvdW5kcyI6ZmFsc2V9LCJjbGllbnRfaWQiOiJOamo3dW91VE1HL1JYUjlyQStoSXhpTGs2MXdSdFdjYlJQbjdnRTZ6YkFBPSIsImlzcyI6Imh0dHBzOi8vbWVkYWwudHYiLCJzdWIiOiJ1c2VyOjQ5NTIzODk1NCIsImlhdCI6MTc2NjI5MTE5MSwiZXhwIjoxNzY2ODk1OTkxfQ.F_6Rpr1uPD_KoiB_J74A81PmlQ5_cVUiKM_eGdU20u94C5Ug45Ea0CgfYJu3DKDD9yJ1SytrfZns3DzJSZxOLA"},"action":"set.jwt"}]
+[Debug | 11:26:33 AM | 11] job.respond "ok"
+[Debug | 11:27:17 AM | 8] Checking window:  (66508, Intermediate D3D Window)
+[Debug | 11:27:17 AM | 8] Checking window under process chrome against 0 games with LTs 
+[Debug | 11:27:17 AM | 8] Checking window:  (66480, Intermediate D3D Window)
+[Debug | 11:27:17 AM | 8] Checking window under process chrome against 0 games with LTs 
+[Debug | 11:27:22 AM | 4] Checking window:  (328658, Chrome_WidgetWin_1)
+[Debug | 11:27:22 AM | 4] Checking window under process chrome against 0 games with LTs 
+[Debug | 11:27:22 AM | 4] Checking window:  (66520, Intermediate D3D Window)
+[Debug | 11:27:22 AM | 4] Checking window under process chrome against 0 games with LTs 
+[Debug | 11:30:07 AM | 26] Checking window:  (131978, Chrome_WidgetWin_1)
+[Debug | 11:30:07 AM | 26] Checking window under process chrome against 0 games with LTs 
+[Info | 11:31:27 AM | 25] Queue processing running. Events processed: 4
+[Debug | 11:31:38 AM | 27] Checking window:  (197222, ApplicationFrameTitleBarWindow)
+[Debug | 11:31:38 AM | 27] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 11:31:38 AM | 27] Checking window:  (197212, ApplicationFrameInputSinkWindow)
+[Debug | 11:31:38 AM | 27] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Info | 11:36:28 AM | 9] Queue processing running. Events processed: 4
+[Info | 11:41:27 AM | 4] Starting periodic game DB update check
+[Info | 11:41:27 AM | 4] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:41:27 AM | 4] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 11:41:27 AM | 4] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 11:41:27 AM | 4] Periodic game DB update check: no update available
+[Info | 11:41:28 AM | 21] Queue processing running. Events processed: 4
+[Info | 11:56:27 AM | 55] 2 logs of- Queue processing running. Events processed: 4
+[Info | 11:56:27 AM | 55] Starting periodic game DB update check
+[Info | 11:56:27 AM | 55] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:56:27 AM | 55] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 11:56:27 AM | 55] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 11:56:27 AM | 55] Periodic game DB update check: no update available
+[Info | 11:56:28 AM | 54] Queue processing running. Events processed: 4
+[Info | 12:11:27 PM | 69] 2 logs of- Queue processing running. Events processed: 4
+[Info | 12:11:27 PM | 69] Starting periodic game DB update check
+[Info | 12:11:27 PM | 69] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:11:27 PM | 69] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 12:11:27 PM | 69] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 12:11:27 PM | 69] Periodic game DB update check: no update available
+[Info | 12:11:28 PM | 56] Queue processing running. Events processed: 4
+[Info | 12:26:21 PM | 10] 2 logs of- Queue processing running. Events processed: 4
+[Info | 12:26:21 PM | 10] [DynamicConfig] Downloaded and updated. modifiedTime: 11/13/2025 5:09:40 PM ETag: "39de6b85882ca79c8507b8e2f22727d2"
+[Info | 12:26:27 PM | 40] Starting periodic game DB update check
+[Info | 12:26:27 PM | 40] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:26:27 PM | 40] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 12:26:27 PM | 40] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 12:26:27 PM | 40] Periodic game DB update check: no update available
+[Info | 12:26:29 PM | 22] Queue processing running. Events processed: 4
+[Info | 12:35:22 PM | 40] 1 logs of- Queue processing running. Events processed: 4
+[Debug | 12:35:22 PM | 40] Checking window:  (459738, Chrome_WidgetWin_1)
+[Debug | 12:35:22 PM | 40] Checking window under process chrome against 0 games with LTs 
+[Info | 12:36:29 PM | 22] Queue processing running. Events processed: 4
+[Debug | 12:41:09 PM | 22] Checking window:  (1245852, Chrome_WidgetWin_1)
+[Debug | 12:41:09 PM | 22] Checking window under process chrome against 0 games with LTs 
+[Info | 12:41:27 PM | 8] Starting periodic game DB update check
+[Info | 12:41:27 PM | 8] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:41:27 PM | 8] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 12:41:27 PM | 8] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 12:41:27 PM | 8] Periodic game DB update check: no update available
+[Info | 12:41:29 PM | 22] Queue processing running. Events processed: 4
+[Debug | 12:42:03 PM | 66] Checking window:  (393806, Chrome_WidgetWin_1)
+[Debug | 12:42:03 PM | 66] Checking window under process chrome against 0 games with LTs 
+[Info | 12:46:29 PM | 66] Queue processing running. Events processed: 4
+[Debug | 12:48:40 PM | 8] Checking window:  (656070, Chrome_WidgetWin_1)
+[Debug | 12:48:40 PM | 8] Checking window under process chrome against 0 games with LTs 
+[Debug | 12:48:43 PM | 22] Checking window:  (524790, Chrome_WidgetWin_1)
+[Debug | 12:48:43 PM | 22] Checking window under process chrome against 0 games with LTs 
+[Info | 12:51:29 PM | 8] Queue processing running. Events processed: 4
+[Info | 12:56:27 PM | 66] Starting periodic game DB update check
+[Info | 12:56:27 PM | 66] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:56:27 PM | 66] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 12:56:27 PM | 66] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 12:56:27 PM | 66] Periodic game DB update check: no update available
+[Info | 12:56:29 PM | 8] Queue processing running. Events processed: 4
+[Info | 1:11:27 PM | 66] 2 logs of- Queue processing running. Events processed: 4
+[Info | 1:11:27 PM | 66] Starting periodic game DB update check
+[Info | 1:11:27 PM | 66] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:11:27 PM | 66] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 1:11:27 PM | 66] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 1:11:27 PM | 66] Periodic game DB update check: no update available
+[Info | 1:11:30 PM | 66] Queue processing running. Events processed: 4
+[Debug | 1:16:14 PM | 33] Checking window:  (1180150, ApplicationFrameTitleBarWindow)
+[Debug | 1:16:14 PM | 33] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 1:16:14 PM | 33] Checking window:  (918102, ApplicationFrameInputSinkWindow)
+[Debug | 1:16:14 PM | 33] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Info | 1:16:30 PM | 39] Queue processing running. Events processed: 4
+[Info | 1:37:20 PM | 1] [Medal Log Init] 3.1143.0.0 - 12/21/2025 1:37:20 PM
+
+[Info | 1:37:20 PM | 1] Remote config saved
+[Debug | 1:37:20 PM | 1] Updating environment to production on start
+[Debug | 1:37:20 PM | 1] Initialising Sentry with environment production and URL sentry.medal.tv
+[Info | 1:37:21 PM | 1] Honeycomb init successful, environment production and sample rate 30
+[Debug | 1:37:21 PM | 1] [Scope] [13:37:21.551911] [000001] trying to load Scope native library with default paths
+[Debug | 1:37:21 PM | 1] [Scope] [13:37:21.614358] [000001] Scope native library loaded (runtime 20.2, ScopeSharp 20.2)
+[Debug | 1:37:21 PM | 13] [Scope] [13:37:21.625247] [0032F4] Scope context initialising (API 20.2)
+[Debug | 1:37:21 PM | 13] [Scope] [13:37:21.625366] [0032F4] machine GUID: 50e8a5c6-025d-4fe8-acc5-b2b7134d1b8e
+[Info | 1:37:21 PM | 13] [Scope] [13:37:21.698780] [0032F4] sentry initialized successfully
+[Info | 1:37:21 PM | 13] [Scope] [13:37:21.699413] [0032F4] running on OS: Windows 10.0.19045.0
+[Debug | 1:37:21 PM | 13] [Scope] [13:37:21.699474] [0032F4] initialising DX device manager
+[Debug | 1:37:21 PM | 13] [Scope] [13:37:21.699538] [0032F4] initialising DX factories (iteration 1)
+[Debug | 1:37:21 PM | 13] [Scope] [13:37:21.702738] [0032F4] created DXGI factory at feature level 2
+[Debug | 1:37:21 PM | 13] [Scope] [13:37:21.702831] [0032F4] created D2D factory at feature level 7
+[Debug | 1:37:21 PM | 13] [Scope] [13:37:21.770410] [0032F4] created D3D9Ex factory
+[Debug | 1:37:21 PM | 13] [Scope] [13:37:21.803497] [0032F4] DXDeviceManager got default adapter LUID: 45823
+[Info | 1:37:21 PM | 1] Custom database location is C:\Users\Admin\AppData\Roaming\Medal\CustomGameDatabase.db
+[Debug | 1:37:21 PM | 14] Window thread message loop starting: Common
+[Info | 1:37:21 PM | 1] Recorder running elevated: no
+[Info | 1:37:21 PM | 1] No other MedalEncoder instances running
+[Info | 1:37:21 PM | 1] Listening on http://localhost:10604/
+[Info | 1:37:21 PM | 1] [Connection] Using HTTP communication
+[Info | 1:37:21 PM | 1] User saved as 495238954 - AndyTheDeveloper
+[Debug | 1:37:22 PM | 13] [Scope] [13:37:22.026905] [0032F4] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 1:37:22 PM | 13] [Scope] [13:37:22.030672] [0032F4] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 1:37:22 PM | 1] Initial app settings - Advanced Window Capture is False - Aspect Ratio is Custom - Auth Key is <hidden> - Bitrate is 10 - Clip Folder is C:\Medal\ - Codec is  - Concurrent Output Modes is False - Detect All Games is False - Development Mode Enabled is False - Discord Audio Enabled is False - Encoder is GPU - Environment is production - Experimental Capture is False - External File Sources is {
+  "nativeOptions": [
+    {
+      "label": "NVIDIA ShadowPlay",
+      "value": "shadowplay",
+      "enabled": false,
+      "freeUpSpace": false
+    },
+    {
+      "label": "AMD ReLive",
+      "value": "relive",
+      "enabled": false,
+      "freeUpSpace": false
+    },
+    {
+      "label": "OBS",
+      "value": "obs",
+      "enabled": false,
+      "freeUpSpace": false
+    }
+  ],
+  "folders": []
+} - Force Window Capture is False - Full Session Mode Enabled is True - Game Audio Only Enabled is False - Game Controls Collection Enabled is True - Clip Saved Sound Alerts is True - Bookmark Saved Sound Alerts is True - Session Toggle Sound Alerts is True - Auto Clipping Sound Alerts is False - Disk Full Sound Alerts is True - Screenshot Sound Alerts is True - Global Sound Alerts is True - Clip Sound is default - Clip Sound Path is default - Audio Notification Volume is 1 - Game Sound Gain is 0.5 - HDR Compatibility is False - Hotkeys is [clip;length=300: short_press of keyboard:F8, screenshot: short_press of keyboard:F7, segment_toggle: short_press of keyboard:ALT + F7, callback;event=dismiss: short_press of keyboard:ALT + SHIFT + d, callback;event=acceptMessageRequest: short_press of keyboard:ALT + SHIFT + c, callback;event=declineVoice: short_press of keyboard:ALT + SHIFT + x, callback;event=answerVoice: short_press of keyboard:ALT + SHIFT + z, callback;event=viewScreenshot: short_press of keyboard:ALT + SHIFT + v, bookmark: short_press of keyboard:F8] - ICYMI Enabled is True - ICYMI Event Settings is <hidden> - In Memory Buffer is False - JWT is <hidden> - Keyboard Mouse Overlay Enabled is False - Keyboard Mouse Overlay Position is 2 - Low Disk Space Backup Clip Folder is C:\Medal - Manual Recording Enabled is False - Mic Enabled is False - Mic Noise Gate Enabled is False - Mic Noise Gate Threshold is -100 - Mic Noise Suppression Enabled is False - Mic Sound Gain is 0.5 - Monitor Device Name is \\.\DISPLAY1 - Mono Mic Audio is False - Multiple Audio Tracks is True - Passive Game Switching Enabled is True - Prefer Game Capture is True - Push To Talk Enabled is False - Recording Enabled is True - Resolution is {Width=1280, Height=720} - Screen Capture Enabled is False - SDK Mode Enabled is False - Selected Audio Devices is [Auto] - Selected GPU Device is Auto - Selected Mic Device is Auto - Selected Webcam Device is {
+  "id": "\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global",
+  "label": "Integrated Webcam",
+  "value": "Integrated Webcam",
+  "type": "hcam"
+} - Show Cursor is False - Show Overlay is True - Target FPS is 60 - User ID is 495238954 - Username is AndyTheDeveloper - Virtual Webcam Enumeration Enabled is False - Voice Clipping Enabled is False - Voice Clipping Assistant Names is [Medal] - Webcam Overlay Enabled is False - Webcam Overlay Position is 1
+[Info | 1:37:22 PM | 1] request user
+[Info | 1:37:22 PM | 1] request environment
+[Debug | 1:37:22 PM | 13] [Scope] [13:37:22.249700] [0032F4] DXDeviceManager created DXDevice for adapter Intel(R) HD Graphics 520 (LUID 45823) with usage 0
+[Info | 1:37:22 PM | 1] Found 1 adapters:
+[Info | 1:37:22 PM | 1]     45823: Intel(R) HD Graphics 520 (8086:1916), VRAM: 128 MiB, codecs: H.264 (BGRA32), H.265 (BGRA32)
+[Info | 1:37:22 PM | 1] Supported video encoder options: Intel(R) HD Graphics 520
+[Info | 1:37:22 PM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Info | 1:37:22 PM | 1] Clip folder: C:\Medal\
+[Info | 1:37:22 PM | 1] Set process priority to High
+[Debug | 1:37:22 PM | 16] Window thread message loop starting: InputManager
+[Info | 1:37:22 PM | 1] Found 1 adapters:
+[Info | 1:37:22 PM | 1]     45823: Intel(R) HD Graphics 520 (8086:1916), VRAM: 128 MiB, codecs: H.264 (BGRA32), H.265 (BGRA32)
+[Info | 1:37:22 PM | 1] Supported video encoder options: Intel(R) HD Graphics 520
+[Info | 1:37:22 PM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Debug | 1:37:22 PM | 13] [Scope] [13:37:22.959461] [0032F4] Not enumerating virtual video capture devices
+[Info | 1:37:22 PM | 1] Sending available web cam devices {"availableDevices":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selectedDevice":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}
+[Info | 1:37:22 PM | 1] Sending available GPU devices Intel(R) HD Graphics 520
+[Info | 1:37:23 PM | 1] Sending available GPU Codecs Intel(R) HD Graphics 520: H264, H265
+[Info | 1:37:23 PM | 1] NVProfile: NVAPI dll not found.
+[Info | 1:37:23 PM | 1] GPUPreference: no existing preference found
+[Info | 1:37:23 PM | 1] GPUPreference: current preference 0 is OK, continuing
+[Info | 1:37:23 PM | 1] Performing MPO capability checks. IsForceDisabled: False
+[Info | 1:37:23 PM | 1]   Adapter: Intel(R) HD Graphics 520 (Vendor 0x8086, Device 0x1916)
+[Info | 1:37:23 PM | 1]     Output 0: \\.\DISPLAY1 1366x768 at (0,0) | SupportsOverlays: False | Formats: None | Planes (total/RGB/YUV): 1/0/0 | ColorSpace: RgbFullG22NoneP709
+[Debug | 1:37:23 PM | 1] OpenGL present mode not set
+[Info | 1:37:23 PM | 1] Initializing Electron overlay
+[Debug | 1:37:23 PM | 1] HookLibraryManager cleaned up 0 old hook DLLs, leaving 0
+[Info | 1:37:23 PM | 1] Removed existing Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107647863730711\medal-vulkan64.json]
+[Info | 1:37:23 PM | 1] Removed existing Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107647863730711\medal-vulkan32.json]
+[Info | 1:37:23 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107726431921139\medal-hook32.dll
+[Info | 1:37:23 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107726431921139\medal-hook64.dll
+[Info | 1:37:23 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107726431921139\medal-vulkan32.json
+[Info | 1:37:23 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107726431921139\medal-vulkan64.json
+[Debug | 1:37:23 PM | 1] Copied hook files for Vulkan support
+[Info | 1:37:23 PM | 1] Updated Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107726431921139]
+[Debug | 1:37:23 PM | 4] Executing Request: set.sdkmode
+[Info | 1:37:23 PM | 1] [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Warning | 1:37:23 PM | 1] [Dota2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 1:37:23 PM | 1] 1 logs of- [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Warning | 1:37:23 PM | 1] [CounterStrike2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 1:37:23 PM | 1] System supports GAO / process capture audio
+[Info | 1:37:23 PM | 1] Setting up external recorders
+[Info | 1:37:23 PM | 1] External recorder shadowplay is disabled
+[Info | 1:37:23 PM | 1] External recorder relive is disabled
+[Info | 1:37:23 PM | 1] External recorder obs is disabled
+[Info | 1:37:23 PM | 1] External recorder setup complete
+[Info | 1:37:23 PM | 7] Memory-mapped file does not exist.
+[Info | 1:37:23 PM | 7] Config file not found at C:\Users\Admin\AppData\Local\NVIDIA Corporation\NvNode\nodejs.json
+[Info | 1:37:23 PM | 7] Config file does not exist
+[Info | 1:37:23 PM | 1] TPGame API started at http://localhost:12665
+[Info | 1:37:23 PM | 1] Recorder Initialization Complete
+[Info | 1:37:23 PM | 1] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:37:23 PM | 1] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 1:37:23 PM | 1] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Debug | 1:37:23 PM | 1] Going to switch to new game info DB from C:\Users\Admin\AppData\Local\Medal\recorder-3.1143.0\MedalGameInfo.db
+[Debug | 1:37:23 PM | 1] Acquired game info DB write lock
+[Info | 1:37:23 PM | 4] job.respond 9784662e-bbc9-4c89-ac05-b3c8dfb52afa
+[Debug | 1:37:23 PM | 4] Executing Request: get.hardwareId
+[Debug | 1:37:23 PM | 9] job.respond "ok"
+[Debug | 1:37:23 PM | 1] Successfully switched to new game info DB
+[Debug | 1:37:23 PM | 1] Released game info DB write lock
+[Debug | 1:37:23 PM | 1] Switched to existing default game info DB
+[Info | 1:37:23 PM | 1] GameDB: C:\Users\Admin\AppData\Local\Medal\recorder-3.1143.0\MedalGameInfo.db
+[Warning | 1:37:23 PM | 1] Process tracker WMI start failed (access denied)
+[Debug | 1:37:23 PM | 1] ProcessTracker using polling backend (interval: 5.0s)
+[Debug | 1:37:23 PM | 8] [HAGS] Status for Intel(R) HD Graphics 520 (45823): disabled (default disabled), driver support AlwaysOff, from D3DKMT/WDDM2.9
+[Info | 1:37:23 PM | 1] Current disk space 70247538688, min disk space requirement 1094000000
+[Info | 1:37:24 PM | 5] Event queue health check has started.
+[Info | 1:37:24 PM | 20] Event queue processing has started.
+[Info | 1:37:24 PM | 1] ----[ESM State]: SelectTarget----
+[Info | 1:37:24 PM | 1] [ESM Event] - ConsiderSwitchRecording
+[Debug | 1:37:24 PM | 20] [EventProcessor] [->] ConsiderSwitchRecording
+[Info | 1:37:24 PM | 1] request environment reply "production"
+[Debug | 1:37:24 PM | 1] encoder options reply "ok"
+[Debug | 1:37:24 PM | 1] SendAvailableWebCamDevices reply {"overlay":{"position":{"index":1,"value":"Top Right"}},"device":{"options":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selected":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}}
+[Debug | 1:37:24 PM | 1] SendAvailableGPUDevices reply {"success":true}
+[Debug | 1:37:24 PM | 1] SendAvailableGPUCodecs reply {"success":true}
+[Info | 1:37:24 PM | 5] Username is base64 translated to wrN�z�����
+[Info | 1:37:24 PM | 1] Initialization complete reply "ok"
+[Debug | 1:37:24 PM | 5] Settings [scope:global]: Username changed from AndyTheDeveloper --> wrN�z�����
+[Info | 1:37:24 PM | 20] [SelectTarget] Considering switching target while idle
+[Debug | 1:37:24 PM | 20] Considering recording with 0 hint targets and 0 avoid targets
+[Info | 1:37:24 PM | 5] User updated 495238954 - wrN�z�����
+[Debug | 1:37:24 PM | 20] No viable targets available
+[Debug | 1:37:24 PM | 20] [EventProcessor] [<-] ConsiderSwitchRecording ElapsedTime: 129ms
+[Debug | 1:37:24 PM | 8] Hardware collection completed in 1667.501ms
+[Debug | 1:37:24 PM | 8] {"GPU":[{"Name":"Intel(R) HD Graphics 520","VideoProcessor":"Intel(R) HD Graphics 520","AdapterDACType":"Internal","InstalledDisplayDrivers":"C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igdumdim64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd10iumd64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd10iumd64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd12umd64.dll","AdapterRAM":"1.0 GB","AdapterRAMBytes":"1073741824","DriverVersion":"101.1338","Vendor":"Intel"}],"HardDrives":[{"Name":"Drive C:\\","Drive type":"Fixed","Volume label":"","File system":"NTFS","Available space to current user":"65.4 GB","Total available space":"65.4 GB","Total size of drive":"118.6 GB","Root directory":"C:\\","MediaType":"SSD"}],"CPU":[{"Name":"Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz","DeviceID":"CPU0","Manufacturer":"GenuineIntel","CurrentClockSpeed":"2401","Caption":"Intel64 Family 6 Model 78 Stepping 3","NumberOfCores":"2","NumberOfEnabledCore":"2","NumberOfLogicalProcessors":"4","Architecture":"x64","Family":"205","ProcessorType":"Central Processor","AddressWidth":"64","MaxClockSpeed":"2401 MHz","InstructionSet":"AVX2"}],"Memory":[{"Capacity":"4096","Manufacturer":"Samsung","PartNumber":"M471A5244CB0-CRC","Speed":"2133","MemoryType":"Unknown"},{"Capacity":"4096","Manufacturer":"Samsung","PartNumber":"M471A5244CB0-CRC","Speed":"2133","MemoryType":"Unknown"}],"OS":[{"Caption":"Microsoft Windows 10 Pro","WindowsDirectory":"C:\\Windows","ProductType":"1","SystemDirectory":"C:\\Windows\\system32","CountryCode":"1","CurrentTimeZone":"420","Locale":"0409","EncryptionLevel":"256","OSArchitecture":"64-bit","OSLanguage":"1033","OSType":"18","Version":"10.0.19045","HAGSEnabled":"False"}],"Monitors":[{"Name":"","BitsPerPixel":"32","ScreenWidth":"1366","ScreenHeight":"768","Primary":"True","AspectRatio":"683:384","Diagonal":"14"}],"Sound":[{"Name":"Intel(R) Display Audio","ProductName":"Intel(R) Display Audio","DeviceID":"HDAUDIO\\FUNC_01&VEN_8086&DEV_2809&SUBSYS_80860101&REV_1000\\4&2D49E74E&0&0201","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"},{"Name":"High Definition Audio Device","ProductName":"High Definition Audio Device","DeviceID":"HDAUDIO\\FUNC_01&VEN_10EC&DEV_0293&SUBSYS_102806DE&REV_1000\\4&2D49E74E&0&0001","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"}],"Motherboard":[{"Name":"Base Board","Model":"null","Manufacturer":"Dell Inc.","SlotLayout":"null","Product":"0P88J9"}],"Keyboard":[{"Name":"Standard PS/2 Keyboard"}],"Mouse":[{"Name":"Dell Touchpad","Manufacturer":"ALPSALPINE"},{"Name":"USB Input Device","Manufacturer":"(Standard system devices)"}],"Controllers":[],"Encoder":[{"Name":"GPU"}],"Battery":[{"Present":"True"}]}
+[Info | 1:37:24 PM | 8] Sending hardware info
+[Debug | 1:37:24 PM | 8] SendHardwareInfo reply {"success":true}
+[Debug | 1:37:25 PM | 4] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 1:37:25 PM | 4] job.respond e7e942f6-1460-457f-920f-f6bc896e4afd
+[Debug | 1:37:25 PM | 4] Executing Request: user
+[Debug | 1:37:25 PM | 12] ShareHardwareId reply {"success":true}
+[Debug | 1:37:25 PM | 12] job.respond "ok"
+[Info | 1:37:25 PM | 4] Username is base64 translated to AndyTheDeveloper
+[Debug | 1:37:25 PM | 4] Settings [scope:global]: Username changed from wrN�z����� --> AndyTheDeveloper
+[Info | 1:37:25 PM | 4] User updated 495238954 - AndyTheDeveloper
+[Info | 1:37:25 PM | 4] job.respond d1746bb5-5218-4e9f-bbd2-0b370b854253
+[Debug | 1:37:25 PM | 4] Executing Request: icymi.eventState
+[Debug | 1:37:25 PM | 10] job.respond "ok"
+[Debug | 1:37:25 PM | 4] Settings [scope:various]: ICYMI Event Settings changed (multi-category update)
+[Info | 1:37:25 PM | 4] job.respond d7ec32f1-f639-491a-89b2-f3996bd14afd
+[Debug | 1:37:25 PM | 4] Executing Request: get.hardwareId
+[Debug | 1:37:25 PM | 4] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 1:37:25 PM | 4] job.respond 886f6391-0095-4144-bb00-52c697cd17d3
+[Debug | 1:37:25 PM | 4] Executing Request: set.useStringId
+[Warning | 1:37:25 PM | 4] No command for set.useStringId
+[Info | 1:37:25 PM | 4] job.respond e13412c3-3afb-44b1-8903-46af8bd7a1af
+[Info | 1:37:25 PM | 4] [ESM Event] - ConfigChanged
+[Debug | 1:37:25 PM | 4] Config change: ICYMIEventSettings (Global)
+[Debug | 1:37:25 PM | 20] [EventProcessor] [->] ConfigChanged
+[Debug | 1:37:25 PM | 10] ShareHardwareId reply {"success":true}
+[Debug | 1:37:25 PM | 20] Handling config change while waiting to select target: ICYMIEventSettings (Global)
+[Debug | 1:37:25 PM | 12] job.respond "ok"
+[Debug | 1:37:25 PM | 20] [EventProcessor] [<-] ConfigChanged ElapsedTime: 2ms
+[Debug | 1:37:25 PM | 11] job.respond "ok"
+[Debug | 1:37:25 PM | 4] 1 logs of- job.respond "ok"
+[Debug | 1:37:25 PM | 4] PollDesktopJobQueue reply [{"uuid":"9784662e-bbc9-4c89-ac05-b3c8dfb52afa","body":{"enabled":false},"action":"set.sdkmode"},{"uuid":"e7e942f6-1460-457f-920f-f6bc896e4afd","body":null,"action":"get.hardwareId"},{"uuid":"d1746bb5-5218-4e9f-bbd2-0b370b854253","body":{"userName.base64":"QW5keVRoZURldmVsb3Blcg==","key":"3809b56b-2ece-4d8b-b54f-a0ec3afc3934","expires":9223372036854776000,"userId":"495238954","userName":"AndyTheDeveloper","roles":[],"thumbnail":"https://cdn.medal.tv/assets/img/avatars/default-confused.png","premiumType":"NONE","state":{"state":"online","timestamp":1766299037114}},"action":"user"},{"uuid":"d7ec32f1-f639-491a-89b2-f3996bd14afd","body":"<trimmed>","action":"icymi.eventState"},{"uuid":"886f6391-0095-4144-bb00-52c697cd17d3","body":null,"action":"get.hardwareId"},{"uuid":"e13412c3-3afb-44b1-8903-46af8bd7a1af","body":{"enabled":true},"action":"set.useStringId"}]
+[Debug | 1:37:26 PM | 12] Executing Request: set.jwt
+[Debug | 1:37:26 PM | 12] Settings [scope:global]: JWT changed from <hidden> --> <hidden>
+[Info | 1:37:26 PM | 12] JWT validation is successful
+[Info | 1:37:26 PM | 12] job.respond 41fa1803-6422-423b-b58f-2a9616859e5e
+[Debug | 1:37:26 PM | 12] Executing Request: set.allSettings
+[Debug | 1:37:26 PM | 12] Disabling saving of recorder settings file
+[Info | 1:37:26 PM | 12] Received settings
+[Debug | 1:37:26 PM | 9] job.respond "ok"
+[Debug | 1:37:26 PM | 12] Settings [scope:global]: Selected Audio Devices changed from [Auto] --> [Auto]
+[Debug | 1:37:26 PM | 13] [Scope] [13:37:26.272305] [0031B4] Not enumerating virtual video capture devices
+[Info | 1:37:26 PM | 8] Sending available web cam devices {"availableDevices":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selectedDevice":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}
+[Debug | 1:37:26 PM | 9] SendAvailableWebCamDevices reply {"overlay":{"position":{"index":1,"value":"Top Right"}},"device":{"options":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selected":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}}
+[Warning | 1:37:26 PM | 12] No command for set.webcam.device
+[Info | 1:37:26 PM | 12] Sending Bitrate Setting
+[Info | 1:37:26 PM | 11] SendBitrateSetting reply "ok"
+[Warning | 1:37:26 PM | 12] No command for set.soundalerts
+[Warning | 1:37:26 PM | 12] No command for set.bookmarksoundalerts
+[Warning | 1:37:26 PM | 12] No command for set.autoUploadState
+[Warning | 1:37:26 PM | 12] No command for set.autoUpload
+[Debug | 1:37:26 PM | 12] Settings [scope:global]: Voice Clipping Assistant Names changed from [Medal] --> [Medal]
+[Warning | 1:37:26 PM | 12] No command for set.holdToRecordEnabled
+[Warning | 1:37:26 PM | 12] No command for set.icymisoundalerts
+[Debug | 1:37:26 PM | 12] Settings [scope:various]: ICYMI Event Settings changed (multi-category update)
+[Warning | 1:37:26 PM | 12] No command for set.overlayCurrentInjectedMode
+[Warning | 1:37:26 PM | 12] No command for set.advancedOverlayEnabled
+[Debug | 1:37:26 PM | 12] Settings [scope:global]: Codec changed from  --> <null>
+[Info | 1:37:26 PM | 12] Windows Game Mode disabled.
+[Debug | 1:37:26 PM | 12] Settings [scope:global]: Concurrent Output Modes changed from False --> True
+[Info | 1:37:26 PM | 12] [ESM Event] - ConfigChanged
+[Debug | 1:37:26 PM | 12] Config change: RecordingModes (Global), VideoEncoderProperties (Global), AudioInputLayout (Global), VoiceClippingProperties (Global), ICYMIEventSettings (Global)
+[Debug | 1:37:26 PM | 12] Enabling saving of recorder settings file
+[Debug | 1:37:26 PM | 20] [EventProcessor] [->] ConfigChanged
+[Debug | 1:37:26 PM | 20] Handling config change while waiting to select target: RecordingModes (Global), VideoEncoderProperties (Global), AudioInputLayout (Global), VoiceClippingProperties (Global), ICYMIEventSettings (Global)
+[Debug | 1:37:26 PM | 12] Saved recorder settings file after re-enable
+[Debug | 1:37:26 PM | 20] [EventProcessor] [<-] ConfigChanged ElapsedTime: 34ms
+[Info | 1:37:26 PM | 12] job.respond 0cdc973a-be9a-43d8-9472-0b1cf4db6840
+[Debug | 1:37:26 PM | 12] Executing Request: get.availableMicDevices
+[Info | 1:37:26 PM | 12] Sending available mic devices Microphone (2- High Definition Audio Device)
+[Info | 1:37:26 PM | 12] job.respond e09becd2-cf3a-459b-9ecc-ad67860528d9
+[Debug | 1:37:26 PM | 12] Executing Request: get.availableAudioDevices
+[Info | 1:37:26 PM | 12] Sending available audio devices Speakers (2- High Definition Audio Device)
+[Info | 1:37:26 PM | 12] job.respond 3b90433d-63d5-4c94-9f96-ec82320be9b8
+[Debug | 1:37:26 PM | 12] Executing Request: get.micAudioDevice
+[Debug | 1:37:26 PM | 9] job.respond "ok"
+[Debug | 1:37:26 PM | 9] SendAvailableMicDevices reply {"success":true}
+[Debug | 1:37:26 PM | 13] [Scope] [13:37:26.686282] [001318] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Debug | 1:37:26 PM | 21] job.respond "ok"
+[Info | 1:37:26 PM | 12] Sending selected mic device Auto
+[Debug | 1:37:26 PM | 21] SendAvailableAudioDevices reply {"success":true}
+[Debug | 1:37:26 PM | 21] job.respond "ok"
+[Info | 1:37:26 PM | 12] job.respond 54838db5-758b-4088-994b-cc0e20520ace
+[Debug | 1:37:26 PM | 12] Executing Request: get.gameSoundAudioDevice
+[Debug | 1:37:26 PM | 9] SendSelectedMicDevice reply {"success":true}
+[Debug | 1:37:26 PM | 9] job.respond "ok"
+[Debug | 1:37:26 PM | 13] [Scope] [13:37:26.700397] [001318] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Info | 1:37:26 PM | 12] Sending selected audio output devices Auto
+[Info | 1:37:26 PM | 12] job.respond a2d0a23d-5f5b-4615-a60e-6b712a008002
+[Debug | 1:37:26 PM | 12] Executing Request: get.GAODisabledList
+[Warning | 1:37:26 PM | 12] No command for get.GAODisabledList
+[Info | 1:37:26 PM | 12] job.respond 7d0d0897-cb70-4a62-a483-ccda3a3b4152
+[Debug | 1:37:26 PM | 21] SendSelectedAudioDevices reply {"success":true}
+[Debug | 1:37:26 PM | 12] Executing Request: get.gamePluginsInstalled
+[Debug | 1:37:26 PM | 9] job.respond "ok"
+[Debug | 1:37:26 PM | 12] 1 logs of- job.respond "ok"
+[Info | 1:37:26 PM | 12] [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Info | 1:37:26 PM | 12] job.respond 7767ccb2-c912-4fa7-b54c-834aa9164612
+[Debug | 1:37:26 PM | 9] ShareGamePluginsInstalled reply {"success":true}
+[Debug | 1:37:26 PM | 12] PollDesktopJobQueue reply [{"uuid":"41fa1803-6422-423b-b58f-2a9616859e5e","body":{"jwt":"eyJhbGciOiJFUzI1NiJ9.eyJhdWQiOlsibWVkYWwtcmVjb3JkZXIiXSwiY25mIjp7ImNydCI6Ii0tLS0tQkVHSU4gQ0VSVElGSUNBVEUtLS0tLVxuTUlJQk9EQ0IzNkFEQWdFQ0FnaGFoaW93OXdYVjBUQUtCZ2dxaGtqT1BRUURBakFiTVJrd0Z3WURWUVFEREJCb1xuZEhSd2N6b3ZMMjFsWkdGc0xuUjJNQjRYRFRJMU1USXhPVEl5TlRrd01sb1hEVEkyTURFd01qSXlOVGt3TWxvd1xuS2pFb01DWUdBMVVFQXd3ZlNsZFVJSE5wWjI1bGNpQm1iM0lnYUhSMGNITTZMeTl0WldSaGJDNTBkakJaTUJNR1xuQnlxR1NNNDlBZ0VHQ0NxR1NNNDlBd0VIQTBJQUJQa1VBaitGWUZZYmdvU2hOcEo2TkdDY2h3TnZ6bEx0cmwxZVxuYUtoNk13OVBSaG1uaTF4ZjllYnNDYUdWaXpQaGNtdFB2ZmZwczl6eVFQTWNUOENWZ1NVd0NnWUlLb1pJemowRVxuQXdJRFNBQXdSUUlnQ1czcUd5V2tXVXQzQzAzUExRc0lIZGowL3JlZEZ0bUcvditUTm5jbHNSMENJUUNEaFVVTlxuUnIrZVlEMFlWSE50Mkg2YXNTa1ZTSm92eVA5a3lZMmIxWGc1VkE9PVxuLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLSJ9LCJjYXBhYmlsaXRpZXMiOnsidXBsb2FkZWRDb250ZW50TWF4RHVyYXRpb25TZWNvbmRzIjo2MDAsInVwbG9hZGVkQ29udGVudE1heFJlc29sdXRpb24iOjE5MjAsInVwbG9hZGVkQ29udGVudE1heEZyYW1lUmF0ZSI6NjAsImFuaW1hdGVkVXNlclRodW1ibmFpbCI6ZmFsc2UsImhhc1RpZXIxU3Vic2NyaWJlclJvbGUiOmZhbHNlLCJoYXNUaWVyMlN1YnNjcmliZXJSb2xlIjpmYWxzZSwiaGFzVGllcjFGb3VuZGVyUm9sZSI6ZmFsc2UsImhhc1RpZXIyRm91bmRlclJvbGUiOmZhbHNlLCJoYXNWZXJpZmllZFJvbGUiOmZhbHNlLCJoYXNDcmVhdG9yU3VwcG9ydGVyUm9sZSI6ZmFsc2UsImhhc1RpZXIxRGlzY29yZFN1YnNjcmliZXJSb2xlIjpmYWxzZSwiaGFzVGllcjJEaXNjb3JkU3Vic2NyaWJlclJvbGUiOmZhbHNlLCJoYXNUaWVyMURpc2NvcmRGb3VuZGVyUm9sZSI6ZmFsc2UsImhhc1RpZXIyRGlzY29yZEZvdW5kZXJSb2xlIjpmYWxzZSwid2F0ZXJtYXJrRGlzYWJsZWFibGUiOmZhbHNlLCJkb3dubG9hZFdpdGhvdXRXYXRlcm1hcmsiOmZhbHNlLCJwcmlvcml0eUNoYXRTdXBwb3J0IjpmYWxzZSwiYXV0b1VwbG9hZHMiOmZhbHNlLCJjbG91ZFN5bmMiOmZhbHNlLCJ2aWV3Q29udGVudFZpZXdlcnMiOnRydWUsInNjcmVlblJlY29yZGluZyI6dHJ1ZSwidXBsb2FkU2NyZWVuUmVjb3JkaW5ncyI6dHJ1ZSwiY2FuUmVjb3JkIjp0cnVlLCJza2lwQWRzIjpmYWxzZSwidXBsb2FkSW1wb3J0ZWRDbGlwcyI6dHJ1ZSwidXNlUHJlbWl1bUljb25zIjpmYWxzZSwiY3VzdG9tQ2xpcFNvdW5kcyI6ZmFsc2V9LCJjbGllbnRfaWQiOiJOamo3dW91VE1HL1JYUjlyQStoSXhpTGs2MXdSdFdjYlJQbjdnRTZ6YkFBPSIsImlzcyI6Imh0dHBzOi8vbWVkYWwudHYiLCJzdWIiOiJ1c2VyOjQ5NTIzODk1NCIsImlhdCI6MTc2NjI5OTA0NSwiZXhwIjoxNzY2OTAzODQ1fQ.CT77hakZxLcnNp0DGrqEPXa4JNwcKLfT7Gf_IvX2F0KCXem5u23eWzLDPYWcylOTiBWfzkmbLj6Jb6hZmKcc4A"},"action":"set.jwt"},{"uuid":"0cdc973a-be9a-43d8-9472-0b1cf4db6840","body":"<trimmed>","action":"set.allSettings"},{"uuid":"e09becd2-cf3a-459b-9ecc-ad67860528d9","body":null,"action":"get.availableMicDevices"},{"uuid":"3b90433d-63d5-4c94-9f96-ec82320be9b8","body":null,"action":"get.availableAudioDevices"},{"uuid":"54838db5-758b-4088-994b-cc0e20520ace","body":null,"action":"get.micAudioDevice"},{"uuid":"a2d0a23d-5f5b-4615-a60e-6b712a008002","body":null,"action":"get.gameSoundAudioDevice"},{"uuid":"7d0d0897-cb70-4a62-a483-ccda3a3b4152","body":null,"action":"get.GAODisabledList"},{"uuid":"7767ccb2-c912-4fa7-b54c-834aa9164612","body":null,"action":"get.gamePluginsInstalled"}]
+[Debug | 1:37:26 PM | 12] job.respond "ok"
+[Debug | 1:37:39 PM | 5] Checking window:  (197198, ApplicationFrameTitleBarWindow)
+[Debug | 1:37:39 PM | 5] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 1:37:39 PM | 5] Checking window:  (262748, ApplicationFrameInputSinkWindow)
+[Debug | 1:37:39 PM | 5] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 1:37:43 PM | 22] Checking window:  (918330, ApplicationFrameTitleBarWindow)
+[Debug | 1:37:43 PM | 22] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 1:37:44 PM | 22] Checking window:  (1966910, ApplicationFrameInputSinkWindow)
+[Debug | 1:37:44 PM | 22] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 1:39:55 PM | 13] [Scope] [13:39:55.117274] [0012F8] WASAPI loopback device enum: found 2 devices, default: Headphones (Buds2 của filmbyhungg  Stereo) ({0.0.0.00000000}.{4dd3c0bc-5297-4d4f-8bf1-5596ed3e28ab})
+[Debug | 1:39:55 PM | 13] [Scope] [13:39:55.173182] [0012F8] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Debug | 1:39:55 PM | 13] [Scope] [13:39:55.341533] [0012F8] WASAPI loopback device enum: found 3 devices, default: Headphones (Buds2 của filmbyhungg  Stereo) ({0.0.0.00000000}.{4dd3c0bc-5297-4d4f-8bf1-5596ed3e28ab})
+[Debug | 1:39:55 PM | 13] [Scope] [13:39:55.349819] [0012F8] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Debug | 1:39:55 PM | 13] [Scope] [13:39:55.404162] [0012F8] WASAPI loopback device enum: found 3 devices, default: Headphones (Buds2 của filmbyhungg  Stereo) ({0.0.0.00000000}.{4dd3c0bc-5297-4d4f-8bf1-5596ed3e28ab})
+[Debug | 1:39:55 PM | 13] [Scope] [13:39:55.441171] [0012F8] WASAPI capture device enum: found 2 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 1:39:56 PM | 8] [ESM Event] - ConfigChanged
+[Debug | 1:39:56 PM | 8] Config change: AudioDefaultDevice (Global)
+[Info | 1:39:56 PM | 5] 1 logs of- Config change: AudioDefaultDevice (Global)
+[Info | 1:39:56 PM | 20] 1 logs of- Config change: AudioDefaultDevice (Global)
+[Debug | 1:39:56 PM | 20] [EventProcessor] [->] ConfigChanged
+[Debug | 1:39:56 PM | 5] Config change: AudioInputLayout (Global)
+[Debug | 1:39:56 PM | 20] Handling config change while waiting to select target: AudioDefaultDevice (Global)
+[Debug | 1:39:56 PM | 20] [EventProcessor] [<-] ConfigChanged ElapsedTime: 1ms
+[Debug | 1:39:56 PM | 20] [EventProcessor] [->] ConfigChanged
+[Debug | 1:39:56 PM | 20] Handling config change while waiting to select target: AudioInputLayout (Global)
+[Debug | 1:39:56 PM | 20] [EventProcessor] [<-] ConfigChanged ElapsedTime: 0ms
+[Debug | 1:39:56 PM | 13] [Scope] [13:39:56.467552] [00283C] WASAPI loopback device enum: found 3 devices, default: Headphones (Buds2 của filmbyhungg  Stereo) ({0.0.0.00000000}.{4dd3c0bc-5297-4d4f-8bf1-5596ed3e28ab})
+[Info | 1:39:56 PM | 5] Sending available audio devices Headphones (Buds2 của filmbyhungg  Stereo), Speakers (2- High Definition Audio Device), Headset (Buds2 của filmbyhungg  Hands-Free AG Audio)
+[Debug | 1:39:56 PM | 21] SendAvailableAudioDevices reply {"success":true}
+[Debug | 1:39:56 PM | 13] [Scope] [13:39:56.485334] [00283C] WASAPI loopback device enum: found 3 devices, default: Headphones (Buds2 của filmbyhungg  Stereo) ({0.0.0.00000000}.{4dd3c0bc-5297-4d4f-8bf1-5596ed3e28ab})
+[Info | 1:39:56 PM | 5] Sending selected audio output devices Auto
+[Debug | 1:39:56 PM | 21] SendSelectedAudioDevices reply {"success":true}
+[Debug | 1:39:56 PM | 13] [Scope] [13:39:56.492527] [00283C] WASAPI capture device enum: found 2 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 1:39:56 PM | 5] Sending available mic devices Microphone (2- High Definition Audio Device), Headset (Buds2 của filmbyhungg  Hands-Free AG Audio)
+[Debug | 1:39:56 PM | 21] SendAvailableMicDevices reply {"success":true}
+[Debug | 1:39:56 PM | 13] [Scope] [13:39:56.500052] [00283C] WASAPI capture device enum: found 2 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 1:39:56 PM | 5] Sending selected mic device Auto
+[Debug | 1:39:56 PM | 21] SendSelectedMicDevice reply {"success":true}
+[Debug | 1:41:52 PM | 13] [Scope] [13:41:52.766362] [001F04] WASAPI loopback device enum: found 2 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 1:41:52 PM | 13] [Scope] [13:41:52.811969] [001F04] WASAPI capture device enum: found 2 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Debug | 1:41:52 PM | 13] [Scope] [13:41:52.880986] [001F04] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 1:41:52 PM | 13] [Scope] [13:41:52.886382] [001F04] WASAPI capture device enum: found 2 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Debug | 1:41:52 PM | 13] [Scope] [13:41:52.932147] [0032C0] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 1:41:52 PM | 13] [Scope] [13:41:52.937351] [0032C0] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 1:41:53 PM | 5] [ESM Event] - ConfigChanged
+[Info | 1:41:53 PM | 22] [ESM Event] - ConfigChanged
+[Debug | 1:41:53 PM | 5] Config change: AudioDefaultDevice (Global)
+[Debug | 1:41:53 PM | 22] Config change: AudioInputLayout (Global)
+[Debug | 1:41:53 PM | 20] [EventProcessor] [->] ConfigChanged
+[Debug | 1:41:53 PM | 20] Handling config change while waiting to select target: AudioDefaultDevice (Global)
+[Debug | 1:41:53 PM | 20] [EventProcessor] [<-] ConfigChanged ElapsedTime: 1ms
+[Debug | 1:41:53 PM | 20] [EventProcessor] [->] ConfigChanged
+[Debug | 1:41:53 PM | 20] Handling config change while waiting to select target: AudioInputLayout (Global)
+[Debug | 1:41:53 PM | 20] [EventProcessor] [<-] ConfigChanged ElapsedTime: 0ms
+[Info | 1:41:53 PM | 22] Sending available audio devices Speakers (2- High Definition Audio Device)
+[Debug | 1:41:53 PM | 13] [Scope] [13:41:53.960830] [000F54] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 1:41:53 PM | 17] SendAvailableAudioDevices reply {"success":true}
+[Debug | 1:41:53 PM | 13] [Scope] [13:41:53.967788] [000F54] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Info | 1:41:53 PM | 22] Sending selected audio output devices Auto
+[Info | 1:41:53 PM | 22] Sending available mic devices Microphone (2- High Definition Audio Device)
+[Debug | 1:41:53 PM | 13] [Scope] [13:41:53.974156] [000F54] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Debug | 1:41:53 PM | 30] SendSelectedAudioDevices reply {"success":true}
+[Info | 1:41:53 PM | 22] Sending selected mic device Auto
+[Debug | 1:41:53 PM | 13] [Scope] [13:41:53.980051] [000F54] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Debug | 1:41:53 PM | 17] SendAvailableMicDevices reply {"success":true}
+[Debug | 1:41:53 PM | 30] SendSelectedMicDevice reply {"success":true}
+[Info | 1:42:24 PM | 33] Queue processing running. Events processed: 8
+[Info | 1:52:23 PM | 45] 1 logs of- Queue processing running. Events processed: 8
+[Info | 1:52:23 PM | 45] Starting periodic game DB update check
+[Info | 1:52:23 PM | 45] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 1:52:23 PM | 45] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 1:52:23 PM | 45] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 1:52:23 PM | 45] Periodic game DB update check: no update available
+[Info | 1:52:24 PM | 36] Queue processing running. Events processed: 8
+[Debug | 1:52:41 PM | 43] Checking window:  (131992, Intermediate D3D Window)
+[Debug | 1:52:41 PM | 43] Checking window under process chrome against 0 games with LTs 
+[Debug | 1:57:07 PM | 37] Checking window:  (262642, Intermediate D3D Window)
+[Debug | 1:57:07 PM | 37] Checking window under process chrome against 0 games with LTs 
+[Debug | 1:57:12 PM | 24] Checking window:  (197524, Intermediate D3D Window)
+[Debug | 1:57:12 PM | 24] Checking window under process chrome against 0 games with LTs 
+[Info | 1:57:24 PM | 24] Queue processing running. Events processed: 8
+[Debug | 1:58:52 PM | 4] Checking window:  (328610, Chrome_WidgetWin_1)
+[Debug | 1:58:52 PM | 4] Checking window under process chrome against 0 games with LTs 
+[Debug | 1:59:02 PM | 4] Checking window:  (394146, Chrome_WidgetWin_1)
+[Debug | 1:59:02 PM | 4] Checking window under process chrome against 0 games with LTs 
+[Debug | 2:02:02 PM | 27] Checking window:  (262738, ApplicationFrameTitleBarWindow)
+[Debug | 2:02:02 PM | 27] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Info | 2:02:24 PM | 26] Queue processing running. Events processed: 8
+[Debug | 2:04:35 PM | 27] Checking window:  (328600, Chrome_WidgetWin_1)
+[Debug | 2:04:35 PM | 27] Checking window under process chrome against 0 games with LTs 
+[Debug | 2:04:35 PM | 27] Checking window:  (1508156, Intermediate D3D Window)
+[Debug | 2:04:35 PM | 27] Checking window under process chrome against 0 games with LTs 
+[Debug | 2:05:55 PM | 56] Checking window:  (394136, Chrome_WidgetWin_1)
+[Debug | 2:05:55 PM | 56] Checking window under process chrome against 0 games with LTs 
+[Debug | 2:05:58 PM | 9] Checking window:  (328574, Chrome_WidgetWin_1)
+[Debug | 2:05:58 PM | 9] Checking window under process chrome against 0 games with LTs 
+[Info | 2:07:23 PM | 27] Starting periodic game DB update check
+[Info | 2:07:23 PM | 27] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:07:23 PM | 27] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 2:07:23 PM | 27] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 2:07:23 PM | 27] Periodic game DB update check: no update available
+[Info | 2:07:24 PM | 30] Queue processing running. Events processed: 8
+[Debug | 2:07:35 PM | 56] Checking window:  (853100, Chrome_WidgetWin_1)
+[Debug | 2:07:36 PM | 56] Checking window under process chrome against 0 games with LTs 
+[Debug | 2:09:36 PM | 11] Checking window:  (787360, Chrome_WidgetWin_1)
+[Debug | 2:09:36 PM | 11] Checking window under process chrome against 0 games with LTs 
+[Debug | 2:11:16 PM | 5] Checking window:  (590718, Chrome_WidgetWin_1)
+[Debug | 2:11:16 PM | 5] Checking window under process chrome against 0 games with LTs 
+[Info | 2:12:24 PM | 25] Queue processing running. Events processed: 8
+[Info | 2:22:23 PM | 5] 1 logs of- Queue processing running. Events processed: 8
+[Info | 2:22:23 PM | 5] Starting periodic game DB update check
+[Info | 2:22:23 PM | 5] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:22:23 PM | 5] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 2:22:23 PM | 5] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 2:22:23 PM | 5] Periodic game DB update check: no update available
+[Info | 2:22:25 PM | 5] Queue processing running. Events processed: 8
+[Debug | 2:25:55 PM | 5] Checking window:  (1180788, Chrome_WidgetWin_1)
+[Debug | 2:25:55 PM | 5] Checking window under process chrome against 0 games with LTs 
+[Info | 2:27:25 PM | 36] Queue processing running. Events processed: 8
+[Info | 2:37:20 PM | 31] 1 logs of- Queue processing running. Events processed: 8
+[Info | 2:37:20 PM | 31] [DynamicConfig] Downloaded and updated. modifiedTime: 11/13/2025 5:09:40 PM ETag: "39de6b85882ca79c8507b8e2f22727d2"
+[Info | 2:37:23 PM | 56] Starting periodic game DB update check
+[Info | 2:37:23 PM | 56] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:37:23 PM | 56] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 2:37:23 PM | 56] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 2:37:23 PM | 56] Periodic game DB update check: no update available
+[Info | 2:37:25 PM | 50] Queue processing running. Events processed: 8
+[Info | 2:52:23 PM | 33] 2 logs of- Queue processing running. Events processed: 8
+[Info | 2:52:23 PM | 33] Starting periodic game DB update check
+[Info | 2:52:23 PM | 33] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 2:52:23 PM | 33] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 2:52:23 PM | 33] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 2:52:23 PM | 33] Periodic game DB update check: no update available
+[Info | 2:52:25 PM | 28] Queue processing running. Events processed: 8
+[Info | 3:07:23 PM | 33] 2 logs of- Queue processing running. Events processed: 8
+[Info | 3:07:23 PM | 33] Starting periodic game DB update check
+[Info | 3:07:23 PM | 33] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:07:23 PM | 33] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 3:07:23 PM | 33] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 3:07:23 PM | 33] Periodic game DB update check: no update available
+[Info | 3:07:25 PM | 28] Queue processing running. Events processed: 8
+[Info | 3:22:23 PM | 10] 2 logs of- Queue processing running. Events processed: 8
+[Info | 3:22:23 PM | 10] Starting periodic game DB update check
+[Info | 3:22:23 PM | 10] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:22:24 PM | 10] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 3:22:24 PM | 10] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 3:22:24 PM | 10] Periodic game DB update check: no update available
+[Info | 3:22:26 PM | 3] Queue processing running. Events processed: 8
+[Info | 3:35:32 PM | 1] [Medal Log Init] 3.1143.0.0 - 12/21/2025 3:35:32 PM
+
+[Info | 3:35:32 PM | 1] Remote config saved
+[Debug | 3:35:32 PM | 1] Updating environment to production on start
+[Debug | 3:35:32 PM | 1] Initialising Sentry with environment production and URL sentry.medal.tv
+[Info | 3:35:33 PM | 1] Honeycomb init successful, environment production and sample rate 30
+[Debug | 3:35:33 PM | 1] [Scope] [15:35:33.910618] [000001] trying to load Scope native library with default paths
+[Debug | 3:35:34 PM | 1] [Scope] [15:35:34.041124] [000001] Scope native library loaded (runtime 20.2, ScopeSharp 20.2)
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.053048] [002DC8] Scope context initialising (API 20.2)
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.053474] [002DC8] machine GUID: 50e8a5c6-025d-4fe8-acc5-b2b7134d1b8e
+[Info | 3:35:34 PM | 13] [Scope] [15:35:34.185142] [002DC8] sentry initialized successfully
+[Info | 3:35:34 PM | 13] [Scope] [15:35:34.185620] [002DC8] running on OS: Windows 10.0.19045.0
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.185673] [002DC8] initialising DX device manager
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.185741] [002DC8] initialising DX factories (iteration 1)
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.189658] [002DC8] created DXGI factory at feature level 2
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.189743] [002DC8] created D2D factory at feature level 7
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.337150] [002DC8] created D3D9Ex factory
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.406636] [002DC8] DXDeviceManager got default adapter LUID: 45823
+[Info | 3:35:34 PM | 1] Custom database location is C:\Users\Admin\AppData\Roaming\Medal\CustomGameDatabase.db
+[Debug | 3:35:34 PM | 14] Window thread message loop starting: Common
+[Info | 3:35:34 PM | 1] Recorder running elevated: no
+[Info | 3:35:34 PM | 1] No other MedalEncoder instances running
+[Info | 3:35:34 PM | 1] Listening on http://localhost:10604/
+[Info | 3:35:34 PM | 1] [Connection] Using HTTP communication
+[Info | 3:35:34 PM | 1] User saved as 495238954 - AndyTheDeveloper
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.671590] [002DC8] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.676748] [002DC8] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 3:35:34 PM | 1] Initial app settings - Advanced Window Capture is False - Aspect Ratio is Custom - Auth Key is <hidden> - Bitrate is 10 - Clip Folder is C:\Medal\ - Codec is  - Concurrent Output Modes is False - Detect All Games is False - Development Mode Enabled is False - Discord Audio Enabled is False - Encoder is GPU - Environment is production - Experimental Capture is False - External File Sources is {
+  "nativeOptions": [
+    {
+      "label": "NVIDIA ShadowPlay",
+      "value": "shadowplay",
+      "enabled": false,
+      "freeUpSpace": false
+    },
+    {
+      "label": "AMD ReLive",
+      "value": "relive",
+      "enabled": false,
+      "freeUpSpace": false
+    },
+    {
+      "label": "OBS",
+      "value": "obs",
+      "enabled": false,
+      "freeUpSpace": false
+    }
+  ],
+  "folders": []
+} - Force Window Capture is False - Full Session Mode Enabled is True - Game Audio Only Enabled is False - Game Controls Collection Enabled is True - Clip Saved Sound Alerts is True - Bookmark Saved Sound Alerts is True - Session Toggle Sound Alerts is True - Auto Clipping Sound Alerts is False - Disk Full Sound Alerts is True - Screenshot Sound Alerts is True - Global Sound Alerts is True - Clip Sound is default - Clip Sound Path is default - Audio Notification Volume is 1 - Game Sound Gain is 0.5 - HDR Compatibility is False - Hotkeys is [clip;length=300: short_press of keyboard:F8, screenshot: short_press of keyboard:F7, segment_toggle: short_press of keyboard:ALT + F7, callback;event=dismiss: short_press of keyboard:ALT + SHIFT + d, callback;event=acceptMessageRequest: short_press of keyboard:ALT + SHIFT + c, callback;event=declineVoice: short_press of keyboard:ALT + SHIFT + x, callback;event=answerVoice: short_press of keyboard:ALT + SHIFT + z, callback;event=viewScreenshot: short_press of keyboard:ALT + SHIFT + v, bookmark: short_press of keyboard:F8] - ICYMI Enabled is True - ICYMI Event Settings is <hidden> - In Memory Buffer is False - JWT is <hidden> - Keyboard Mouse Overlay Enabled is False - Keyboard Mouse Overlay Position is 2 - Low Disk Space Backup Clip Folder is C:\Medal - Manual Recording Enabled is False - Mic Enabled is False - Mic Noise Gate Enabled is False - Mic Noise Gate Threshold is -100 - Mic Noise Suppression Enabled is False - Mic Sound Gain is 0.5 - Monitor Device Name is \\.\DISPLAY1 - Mono Mic Audio is False - Multiple Audio Tracks is True - Passive Game Switching Enabled is True - Prefer Game Capture is True - Push To Talk Enabled is False - Recording Enabled is True - Resolution is {Width=1280, Height=720} - Screen Capture Enabled is False - SDK Mode Enabled is False - Selected Audio Devices is [Auto] - Selected GPU Device is Auto - Selected Mic Device is Auto - Selected Webcam Device is {
+  "id": "\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global",
+  "label": "Integrated Webcam",
+  "value": "Integrated Webcam",
+  "type": "hcam"
+} - Show Cursor is False - Show Overlay is True - Target FPS is 60 - User ID is 495238954 - Username is AndyTheDeveloper - Virtual Webcam Enumeration Enabled is False - Voice Clipping Enabled is False - Voice Clipping Assistant Names is [Medal] - Webcam Overlay Enabled is False - Webcam Overlay Position is 1
+[Info | 3:35:34 PM | 1] request user
+[Info | 3:35:34 PM | 1] request environment
+[Debug | 3:35:34 PM | 13] [Scope] [15:35:34.950167] [002DC8] DXDeviceManager created DXDevice for adapter Intel(R) HD Graphics 520 (LUID 45823) with usage 0
+[Debug | 3:35:36 PM | 8] Executing Request: set.sdkmode
+[Info | 3:35:36 PM | 1] Found 1 adapters:
+[Info | 3:35:36 PM | 1]     45823: Intel(R) HD Graphics 520 (8086:1916), VRAM: 128 MiB, codecs: H.264 (BGRA32), H.265 (BGRA32)
+[Info | 3:35:36 PM | 1] Supported video encoder options: Intel(R) HD Graphics 520
+[Info | 3:35:36 PM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Info | 3:35:36 PM | 1] Clip folder: C:\Medal\
+[Info | 3:35:36 PM | 1] Set process priority to High
+[Debug | 3:35:36 PM | 16] Window thread message loop starting: InputManager
+[Info | 3:35:36 PM | 1] Found 1 adapters:
+[Info | 3:35:36 PM | 1]     45823: Intel(R) HD Graphics 520 (8086:1916), VRAM: 128 MiB, codecs: H.264 (BGRA32), H.265 (BGRA32)
+[Info | 3:35:36 PM | 1] Supported video encoder options: Intel(R) HD Graphics 520
+[Info | 3:35:36 PM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Debug | 3:35:36 PM | 13] [Scope] [15:35:36.850221] [002DC8] Not enumerating virtual video capture devices
+[Info | 3:35:36 PM | 1] Sending available web cam devices {"availableDevices":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selectedDevice":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}
+[Info | 3:35:36 PM | 1] Sending available GPU devices Intel(R) HD Graphics 520
+[Info | 3:35:36 PM | 1] Sending available GPU Codecs Intel(R) HD Graphics 520: H264, H265
+[Info | 3:35:36 PM | 1] NVProfile: NVAPI dll not found.
+[Info | 3:35:36 PM | 1] GPUPreference: no existing preference found
+[Info | 3:35:37 PM | 1] GPUPreference: current preference 0 is OK, continuing
+[Info | 3:35:37 PM | 1] Performing MPO capability checks. IsForceDisabled: False
+[Info | 3:35:37 PM | 1]   Adapter: Intel(R) HD Graphics 520 (Vendor 0x8086, Device 0x1916)
+[Info | 3:35:37 PM | 1]     Output 0: \\.\DISPLAY1 1366x768 at (0,0) | SupportsOverlays: False | Formats: None | Planes (total/RGB/YUV): 1/0/0 | ColorSpace: RgbFullG22NoneP709
+[Debug | 3:35:37 PM | 1] OpenGL present mode not set
+[Info | 3:35:37 PM | 1] Initializing Electron overlay
+[Debug | 3:35:37 PM | 1] HookLibraryManager cleaned up 0 old hook DLLs, leaving 0
+[Info | 3:35:37 PM | 1] Removed existing Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107726431921139\medal-vulkan64.json]
+[Info | 3:35:37 PM | 1] Removed existing Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107726431921139\medal-vulkan32.json]
+[Info | 3:35:37 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107797371055744\medal-hook32.dll
+[Info | 3:35:37 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107797371055744\medal-hook64.dll
+[Info | 3:35:37 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107797371055744\medal-vulkan32.json
+[Info | 3:35:37 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107797371055744\medal-vulkan64.json
+[Debug | 3:35:37 PM | 1] Copied hook files for Vulkan support
+[Info | 3:35:37 PM | 1] Updated Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107797371055744]
+[Info | 3:35:37 PM | 8] job.respond 25973c29-a7f4-4ca5-9ff8-7e633a765e3d
+[Debug | 3:35:37 PM | 8] Executing Request: get.hardwareId
+[Debug | 3:35:37 PM | 10] job.respond "ok"
+[Info | 3:35:37 PM | 1] [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Warning | 3:35:37 PM | 1] [Dota2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 3:35:37 PM | 1] 1 logs of- [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Warning | 3:35:37 PM | 1] [CounterStrike2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 3:35:37 PM | 1] System supports GAO / process capture audio
+[Info | 3:35:37 PM | 1] Setting up external recorders
+[Info | 3:35:37 PM | 1] External recorder shadowplay is disabled
+[Info | 3:35:37 PM | 1] External recorder relive is disabled
+[Info | 3:35:37 PM | 1] External recorder obs is disabled
+[Info | 3:35:37 PM | 1] External recorder setup complete
+[Info | 3:35:37 PM | 5] Memory-mapped file does not exist.
+[Info | 3:35:37 PM | 5] Config file not found at C:\Users\Admin\AppData\Local\NVIDIA Corporation\NvNode\nodejs.json
+[Info | 3:35:37 PM | 5] Config file does not exist
+[Info | 3:35:37 PM | 1] TPGame API started at http://localhost:12665
+[Info | 3:35:37 PM | 1] Recorder Initialization Complete
+[Info | 3:35:37 PM | 1] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:35:37 PM | 1] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 3:35:37 PM | 1] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Debug | 3:35:37 PM | 1] Going to switch to new game info DB from C:\Users\Admin\AppData\Local\Medal\recorder-3.1143.0\MedalGameInfo.db
+[Debug | 3:35:37 PM | 1] Acquired game info DB write lock
+[Debug | 3:35:37 PM | 1] Successfully switched to new game info DB
+[Debug | 3:35:37 PM | 1] Released game info DB write lock
+[Debug | 3:35:37 PM | 1] Switched to existing default game info DB
+[Info | 3:35:37 PM | 1] GameDB: C:\Users\Admin\AppData\Local\Medal\recorder-3.1143.0\MedalGameInfo.db
+[Warning | 3:35:38 PM | 1] Process tracker WMI start failed (access denied)
+[Debug | 3:35:38 PM | 1] ProcessTracker using polling backend (interval: 5.0s)
+[Info | 3:35:38 PM | 1] Current disk space 70194384896, min disk space requirement 1094000000
+[Debug | 3:35:38 PM | 4] Checking window:  (197368, Intermediate D3D Window)
+[Debug | 3:35:38 PM | 4] Checking window under process chrome against 0 games with LTs 
+[Info | 3:35:38 PM | 19] Event queue processing has started.
+[Info | 3:35:38 PM | 4] Event queue health check has started.
+[Info | 3:35:38 PM | 1] ----[ESM State]: SelectTarget----
+[Info | 3:35:38 PM | 1] [ESM Event] - ConsiderSwitchRecording
+[Info | 3:35:38 PM | 1] request environment reply "production"
+[Debug | 3:35:38 PM | 19] [EventProcessor] [->] ConsiderSwitchRecording
+[Debug | 3:35:38 PM | 1] encoder options reply "ok"
+[Debug | 3:35:38 PM | 1] SendAvailableWebCamDevices reply {"overlay":{"position":{"index":1,"value":"Top Right"}},"device":{"options":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selected":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}}
+[Debug | 3:35:38 PM | 1] SendAvailableGPUDevices reply {"success":true}
+[Debug | 3:35:38 PM | 1] SendAvailableGPUCodecs reply {"success":true}
+[Info | 3:35:38 PM | 1] Initialization complete reply "ok"
+[Info | 3:35:38 PM | 4] Username is base64 translated to wrN�z�����
+[Debug | 3:35:38 PM | 4] Settings [scope:global]: Username changed from AndyTheDeveloper --> wrN�z�����
+[Info | 3:35:38 PM | 19] [SelectTarget] Considering switching target while idle
+[Debug | 3:35:38 PM | 7] [HAGS] Status for Intel(R) HD Graphics 520 (45823): disabled (default disabled), driver support AlwaysOff, from D3DKMT/WDDM2.9
+[Debug | 3:35:38 PM | 19] Considering recording with 0 hint targets and 0 avoid targets
+[Info | 3:35:38 PM | 4] User updated 495238954 - wrN�z�����
+[Debug | 3:35:38 PM | 19] No viable targets available
+[Debug | 3:35:38 PM | 19] [EventProcessor] [<-] ConsiderSwitchRecording ElapsedTime: 186ms
+[Debug | 3:35:38 PM | 8] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 3:35:38 PM | 8] job.respond 80c0cfdb-7cef-4661-ade7-7856275f3e63
+[Debug | 3:35:38 PM | 8] Executing Request: user
+[Debug | 3:35:38 PM | 10] ShareHardwareId reply {"success":true}
+[Debug | 3:35:38 PM | 11] job.respond "ok"
+[Info | 3:35:39 PM | 8] Username is base64 translated to AndyTheDeveloper
+[Debug | 3:35:39 PM | 8] Settings [scope:global]: Username changed from wrN�z����� --> AndyTheDeveloper
+[Info | 3:35:39 PM | 8] User updated 495238954 - AndyTheDeveloper
+[Info | 3:35:39 PM | 8] job.respond 5d1179ce-4305-4d47-942a-c88394a4a8e9
+[Debug | 3:35:39 PM | 8] Executing Request: icymi.eventState
+[Debug | 3:35:39 PM | 10] job.respond "ok"
+[Debug | 3:35:39 PM | 8] Settings [scope:various]: ICYMI Event Settings changed (multi-category update)
+[Info | 3:35:39 PM | 8] job.respond 691e820e-a7f9-45e3-bc39-d12e027942e9
+[Debug | 3:35:39 PM | 8] Executing Request: get.hardwareId
+[Debug | 3:35:39 PM | 8] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 3:35:39 PM | 8] job.respond b70759df-0332-4b3e-b29b-e4b0bebad020
+[Debug | 3:35:39 PM | 8] Executing Request: set.useStringId
+[Warning | 3:35:39 PM | 8] No command for set.useStringId
+[Info | 3:35:39 PM | 8] job.respond f4f04bef-e9c3-48ba-a9cd-3cb489ef0278
+[Debug | 3:35:39 PM | 8] Executing Request: get.hardwareId
+[Debug | 3:35:39 PM | 8] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 3:35:39 PM | 8] job.respond 90899094-0d85-4808-acea-73d124f1c0dc
+[Debug | 3:35:39 PM | 11] ShareHardwareId reply {"success":true}
+[Info | 3:35:39 PM | 8] [ESM Event] - ConfigChanged
+[Debug | 3:35:39 PM | 10] job.respond "ok"
+[Debug | 3:35:39 PM | 12] 3 logs of- job.respond "ok"
+[Debug | 3:35:39 PM | 12] ShareHardwareId reply {"success":true}
+[Debug | 3:35:39 PM | 8] Config change: ICYMIEventSettings (Global)
+[Debug | 3:35:39 PM | 19] [EventProcessor] [->] ConfigChanged
+[Debug | 3:35:39 PM | 19] Handling config change while waiting to select target: ICYMIEventSettings (Global)
+[Debug | 3:35:39 PM | 19] [EventProcessor] [<-] ConfigChanged ElapsedTime: 1ms
+[Debug | 3:35:39 PM | 8] PollDesktopJobQueue reply [{"uuid":"25973c29-a7f4-4ca5-9ff8-7e633a765e3d","body":{"enabled":false},"action":"set.sdkmode"},{"uuid":"80c0cfdb-7cef-4661-ade7-7856275f3e63","body":null,"action":"get.hardwareId"},{"uuid":"5d1179ce-4305-4d47-942a-c88394a4a8e9","body":{"userName.base64":"QW5keVRoZURldmVsb3Blcg==","key":"3809b56b-2ece-4d8b-b54f-a0ec3afc3934","expires":9223372036854776000,"userId":"495238954","userName":"AndyTheDeveloper","roles":[],"thumbnail":"https://cdn.medal.tv/assets/img/avatars/default-confused.png","premiumType":"NONE","state":{"state":"online","timestamp":1766306125236}},"action":"user"},{"uuid":"691e820e-a7f9-45e3-bc39-d12e027942e9","body":"<trimmed>","action":"icymi.eventState"},{"uuid":"b70759df-0332-4b3e-b29b-e4b0bebad020","body":null,"action":"get.hardwareId"},{"uuid":"f4f04bef-e9c3-48ba-a9cd-3cb489ef0278","body":{"enabled":true},"action":"set.useStringId"},{"uuid":"90899094-0d85-4808-acea-73d124f1c0dc","body":null,"action":"get.hardwareId"}]
+[Debug | 3:35:39 PM | 7] Hardware collection completed in 2598.490ms
+[Debug | 3:35:39 PM | 7] {"GPU":[{"Name":"Intel(R) HD Graphics 520","VideoProcessor":"Intel(R) HD Graphics 520","AdapterDACType":"Internal","InstalledDisplayDrivers":"C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igdumdim64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd10iumd64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd10iumd64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd12umd64.dll","AdapterRAM":"1.0 GB","AdapterRAMBytes":"1073741824","DriverVersion":"101.1338","Vendor":"Intel"}],"HardDrives":[{"Name":"Drive C:\\","Drive type":"Fixed","Volume label":"","File system":"NTFS","Available space to current user":"65.4 GB","Total available space":"65.4 GB","Total size of drive":"118.6 GB","Root directory":"C:\\","MediaType":"SSD"}],"CPU":[{"Name":"Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz","DeviceID":"CPU0","Manufacturer":"GenuineIntel","CurrentClockSpeed":"2401","Caption":"Intel64 Family 6 Model 78 Stepping 3","NumberOfCores":"2","NumberOfEnabledCore":"2","NumberOfLogicalProcessors":"4","Architecture":"x64","Family":"205","ProcessorType":"Central Processor","AddressWidth":"64","MaxClockSpeed":"2401 MHz","InstructionSet":"AVX2"}],"Memory":[{"Capacity":"4096","Manufacturer":"Samsung","PartNumber":"M471A5244CB0-CRC","Speed":"2133","MemoryType":"Unknown"},{"Capacity":"4096","Manufacturer":"Samsung","PartNumber":"M471A5244CB0-CRC","Speed":"2133","MemoryType":"Unknown"}],"OS":[{"Caption":"Microsoft Windows 10 Pro","WindowsDirectory":"C:\\Windows","ProductType":"1","SystemDirectory":"C:\\Windows\\system32","CountryCode":"1","CurrentTimeZone":"420","Locale":"0409","EncryptionLevel":"256","OSArchitecture":"64-bit","OSLanguage":"1033","OSType":"18","Version":"10.0.19045","HAGSEnabled":"False"}],"Monitors":[{"Name":"","BitsPerPixel":"32","ScreenWidth":"1366","ScreenHeight":"768","Primary":"True","AspectRatio":"683:384","Diagonal":"14"}],"Sound":[{"Name":"Intel(R) Display Audio","ProductName":"Intel(R) Display Audio","DeviceID":"HDAUDIO\\FUNC_01&VEN_8086&DEV_2809&SUBSYS_80860101&REV_1000\\4&2D49E74E&0&0201","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"},{"Name":"High Definition Audio Device","ProductName":"High Definition Audio Device","DeviceID":"HDAUDIO\\FUNC_01&VEN_10EC&DEV_0293&SUBSYS_102806DE&REV_1000\\4&2D49E74E&0&0001","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"}],"Motherboard":[{"Name":"Base Board","Model":"null","Manufacturer":"Dell Inc.","SlotLayout":"null","Product":"0P88J9"}],"Keyboard":[{"Name":"Standard PS/2 Keyboard"}],"Mouse":[{"Name":"Dell Touchpad","Manufacturer":"ALPSALPINE"}],"Controllers":[],"Encoder":[{"Name":"GPU"}],"Battery":[{"Present":"True"}]}
+[Info | 3:35:39 PM | 7] Sending hardware info
+[Debug | 3:35:39 PM | 7] SendHardwareInfo reply {"success":true}
+[Debug | 3:35:39 PM | 11] Executing Request: set.allSettings
+[Debug | 3:35:39 PM | 11] Disabling saving of recorder settings file
+[Info | 3:35:39 PM | 11] Received settings
+[Debug | 3:35:39 PM | 11] Settings [scope:global]: Selected Audio Devices changed from [Auto] --> [Auto]
+[Debug | 3:35:39 PM | 13] [Scope] [15:35:40.004598] [002BC4] Not enumerating virtual video capture devices
+[Info | 3:35:39 PM | 7] Sending available web cam devices {"availableDevices":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selectedDevice":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}
+[Debug | 3:35:40 PM | 12] SendAvailableWebCamDevices reply {"overlay":{"position":{"index":1,"value":"Top Right"}},"device":{"options":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selected":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}}
+[Warning | 3:35:40 PM | 11] No command for set.webcam.device
+[Info | 3:35:40 PM | 11] Sending Bitrate Setting
+[Info | 3:35:40 PM | 10] SendBitrateSetting reply "ok"
+[Warning | 3:35:40 PM | 11] No command for set.soundalerts
+[Warning | 3:35:40 PM | 11] No command for set.bookmarksoundalerts
+[Warning | 3:35:40 PM | 11] No command for set.autoUploadState
+[Warning | 3:35:40 PM | 11] No command for set.autoUpload
+[Debug | 3:35:40 PM | 11] Settings [scope:global]: Voice Clipping Assistant Names changed from [Medal] --> [Medal]
+[Warning | 3:35:40 PM | 11] No command for set.holdToRecordEnabled
+[Warning | 3:35:40 PM | 11] No command for set.icymisoundalerts
+[Debug | 3:35:40 PM | 11] Settings [scope:various]: ICYMI Event Settings changed (multi-category update)
+[Warning | 3:35:40 PM | 11] No command for set.overlayCurrentInjectedMode
+[Warning | 3:35:40 PM | 11] No command for set.advancedOverlayEnabled
+[Debug | 3:35:40 PM | 11] Settings [scope:global]: Codec changed from  --> <null>
+[Info | 3:35:40 PM | 11] Windows Game Mode disabled.
+[Debug | 3:35:40 PM | 11] Settings [scope:global]: Concurrent Output Modes changed from False --> True
+[Info | 3:35:40 PM | 11] [ESM Event] - ConfigChanged
+[Debug | 3:35:40 PM | 11] Config change: RecordingModes (Global), VideoEncoderProperties (Global), AudioInputLayout (Global), VoiceClippingProperties (Global), ICYMIEventSettings (Global)
+[Debug | 3:35:40 PM | 11] Enabling saving of recorder settings file
+[Debug | 3:35:40 PM | 19] [EventProcessor] [->] ConfigChanged
+[Debug | 3:35:40 PM | 19] Handling config change while waiting to select target: RecordingModes (Global), VideoEncoderProperties (Global), AudioInputLayout (Global), VoiceClippingProperties (Global), ICYMIEventSettings (Global)
+[Debug | 3:35:40 PM | 11] Saved recorder settings file after re-enable
+[Debug | 3:35:40 PM | 19] [EventProcessor] [<-] ConfigChanged ElapsedTime: 47ms
+[Info | 3:35:40 PM | 11] job.respond 8e3f106c-7c4f-4e7a-9667-f3f6b6416163
+[Debug | 3:35:40 PM | 11] Executing Request: set.jwt
+[Debug | 3:35:40 PM | 12] job.respond "ok"
+[Debug | 3:35:40 PM | 11] Settings [scope:global]: JWT changed from <hidden> --> <hidden>
+[Info | 3:35:40 PM | 11] JWT validation is successful
+[Info | 3:35:40 PM | 11] job.respond d9c20ca3-fd05-438b-9467-6ad9b04b655b
+[Debug | 3:35:40 PM | 11] Executing Request: get.availableMicDevices
+[Debug | 3:35:40 PM | 10] job.respond "ok"
+[Info | 3:35:40 PM | 11] Sending available mic devices Microphone (2- High Definition Audio Device)
+[Info | 3:35:40 PM | 11] job.respond 15d6efe2-62b7-4364-883d-cf918a8f9868
+[Debug | 3:35:40 PM | 11] Executing Request: get.availableAudioDevices
+[Info | 3:35:40 PM | 11] Sending available audio devices Speakers (2- High Definition Audio Device)
+[Debug | 3:35:40 PM | 12] job.respond "ok"
+[Info | 3:35:40 PM | 11] job.respond b0dd42f2-6e6b-48bc-bc7b-6dfb5a432a58
+[Debug | 3:35:40 PM | 11] Executing Request: get.micAudioDevice
+[Debug | 3:35:40 PM | 10] SendAvailableMicDevices reply {"success":true}
+[Debug | 3:35:40 PM | 9] job.respond "ok"
+[Debug | 3:35:40 PM | 9] SendAvailableAudioDevices reply {"success":true}
+[Debug | 3:35:40 PM | 13] [Scope] [15:35:40.764925] [002A9C] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 3:35:40 PM | 11] Sending selected mic device Auto
+[Info | 3:35:40 PM | 11] job.respond 8c9d081b-e8e7-4b86-9571-fbacd3887201
+[Debug | 3:35:40 PM | 11] Executing Request: get.gameSoundAudioDevice
+[Debug | 3:35:40 PM | 10] SendSelectedMicDevice reply {"success":true}
+[Debug | 3:35:40 PM | 10] job.respond "ok"
+[Debug | 3:35:40 PM | 13] [Scope] [15:35:40.786458] [002A9C] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Info | 3:35:40 PM | 11] Sending selected audio output devices Auto
+[Info | 3:35:40 PM | 11] job.respond c151b84f-a791-470d-ae72-4117c99ec88e
+[Debug | 3:35:40 PM | 11] Executing Request: get.GAODisabledList
+[Warning | 3:35:40 PM | 11] No command for get.GAODisabledList
+[Info | 3:35:40 PM | 11] job.respond 29fb6c1b-e68b-40a1-9c43-94d9bd529e23
+[Debug | 3:35:40 PM | 11] Executing Request: get.gamePluginsInstalled
+[Debug | 3:35:40 PM | 9] SendSelectedAudioDevices reply {"success":true}
+[Debug | 3:35:40 PM | 9] job.respond "ok"
+[Debug | 3:35:40 PM | 11] 1 logs of- job.respond "ok"
+[Info | 3:35:40 PM | 11] [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Info | 3:35:40 PM | 11] job.respond f1028817-9e46-41dd-96f1-7571ca93770f
+[Debug | 3:35:40 PM | 11] PollDesktopJobQueue reply [{"uuid":"8e3f106c-7c4f-4e7a-9667-f3f6b6416163","body":"<trimmed>","action":"set.allSettings"},{"uuid":"d9c20ca3-fd05-438b-9467-6ad9b04b655b","body":{"jwt":"eyJhbGciOiJFUzI1NiJ9.eyJhdWQiOlsibWVkYWwtcmVjb3JkZXIiXSwiY25mIjp7ImNydCI6Ii0tLS0tQkVHSU4gQ0VSVElGSUNBVEUtLS0tLVxuTUlJQk56Q0IzNkFEQWdFQ0FnZ21tZkYrNkk5YUhUQUtCZ2dxaGtqT1BRUURBakFiTVJrd0Z3WURWUVFEREJCb1xuZEhSd2N6b3ZMMjFsWkdGc0xuUjJNQjRYRFRJMU1USXlNVEEwTURNd01Wb1hEVEkyTURFd05EQTBNRE13TVZvd1xuS2pFb01DWUdBMVVFQXd3ZlNsZFVJSE5wWjI1bGNpQm1iM0lnYUhSMGNITTZMeTl0WldSaGJDNTBkakJaTUJNR1xuQnlxR1NNNDlBZ0VHQ0NxR1NNNDlBd0VIQTBJQUJFaExFUU5tUU5wN3Nhd1N3ZGJjZ1BGTlI3K1ZIcG8xVlk0Z1xuaEsvWjFOUnFhQXZGZW1YMjdlc2hHSDVZZ0ZEWG0raE9NL1Y5ZGV3OXMvSlRuQjRUTW5Rd0NnWUlLb1pJemowRVxuQXdJRFJ3QXdSQUlnQzRRVDhPU0FPYnUrNUFBNEd6NzA4SUgvYlRzUkZmMU1iaHZqT2lzaGl5c0NJR3dmRGZDUVxubXlvNWUwdENITmwrNUZWN1E3cTRRY1A3SE16UFg0aU82WnYrXG4tLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tIn0sImNhcGFiaWxpdGllcyI6eyJ1cGxvYWRlZENvbnRlbnRNYXhEdXJhdGlvblNlY29uZHMiOjYwMCwidXBsb2FkZWRDb250ZW50TWF4UmVzb2x1dGlvbiI6MTkyMCwidXBsb2FkZWRDb250ZW50TWF4RnJhbWVSYXRlIjo2MCwiYW5pbWF0ZWRVc2VyVGh1bWJuYWlsIjpmYWxzZSwiaGFzVGllcjFTdWJzY3JpYmVyUm9sZSI6ZmFsc2UsImhhc1RpZXIyU3Vic2NyaWJlclJvbGUiOmZhbHNlLCJoYXNUaWVyMUZvdW5kZXJSb2xlIjpmYWxzZSwiaGFzVGllcjJGb3VuZGVyUm9sZSI6ZmFsc2UsImhhc1ZlcmlmaWVkUm9sZSI6ZmFsc2UsImhhc0NyZWF0b3JTdXBwb3J0ZXJSb2xlIjpmYWxzZSwiaGFzVGllcjFEaXNjb3JkU3Vic2NyaWJlclJvbGUiOmZhbHNlLCJoYXNUaWVyMkRpc2NvcmRTdWJzY3JpYmVyUm9sZSI6ZmFsc2UsImhhc1RpZXIxRGlzY29yZEZvdW5kZXJSb2xlIjpmYWxzZSwiaGFzVGllcjJEaXNjb3JkRm91bmRlclJvbGUiOmZhbHNlLCJ3YXRlcm1hcmtEaXNhYmxlYWJsZSI6ZmFsc2UsImRvd25sb2FkV2l0aG91dFdhdGVybWFyayI6ZmFsc2UsInByaW9yaXR5Q2hhdFN1cHBvcnQiOmZhbHNlLCJhdXRvVXBsb2FkcyI6ZmFsc2UsImNsb3VkU3luYyI6ZmFsc2UsInZpZXdDb250ZW50Vmlld2VycyI6dHJ1ZSwic2NyZWVuUmVjb3JkaW5nIjp0cnVlLCJ1cGxvYWRTY3JlZW5SZWNvcmRpbmdzIjp0cnVlLCJjYW5SZWNvcmQiOnRydWUsInNraXBBZHMiOmZhbHNlLCJ1cGxvYWRJbXBvcnRlZENsaXBzIjp0cnVlLCJ1c2VQcmVtaXVtSWNvbnMiOmZhbHNlLCJjdXN0b21DbGlwU291bmRzIjpmYWxzZX0sImNsaWVudF9pZCI6Ik5qajd1b3VUTUcvUlhSOXJBK2hJeGlMazYxd1J0V2NiUlBuN2dFNnpiQUE9IiwiaXNzIjoiaHR0cHM6Ly9tZWRhbC50diIsInN1YiI6InVzZXI6NDk1MjM4OTU0IiwiaWF0IjoxNzY2MzA2MTM5LCJleHAiOjE3NjY5MTA5Mzl9.ywjSRQoj6L2RW2EVGZcMMbmokjYQ6zhvP5hAzARZU8oVReeCkunT6wCEziXqrWiLk6ZWETE6aKXJAEUcYIto8A"},"action":"set.jwt"},{"uuid":"15d6efe2-62b7-4364-883d-cf918a8f9868","body":null,"action":"get.availableMicDevices"},{"uuid":"b0dd42f2-6e6b-48bc-bc7b-6dfb5a432a58","body":null,"action":"get.availableAudioDevices"},{"uuid":"8c9d081b-e8e7-4b86-9571-fbacd3887201","body":null,"action":"get.micAudioDevice"},{"uuid":"c151b84f-a791-470d-ae72-4117c99ec88e","body":null,"action":"get.gameSoundAudioDevice"},{"uuid":"29fb6c1b-e68b-40a1-9c43-94d9bd529e23","body":null,"action":"get.GAODisabledList"},{"uuid":"f1028817-9e46-41dd-96f1-7571ca93770f","body":null,"action":"get.gamePluginsInstalled"}]
+[Debug | 3:35:40 PM | 9] ShareGamePluginsInstalled reply {"success":true}
+[Debug | 3:35:40 PM | 11] job.respond "ok"
+[Debug | 3:36:23 PM | 4] Checking window:  (131240, ApplicationFrameTitleBarWindow)
+[Debug | 3:36:23 PM | 4] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 3:36:23 PM | 4] Checking window:  (131584, ApplicationFrameInputSinkWindow)
+[Debug | 3:36:23 PM | 4] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 3:38:38 PM | 23] Checking window:  (197404, ApplicationFrameTitleBarWindow)
+[Debug | 3:38:38 PM | 23] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Info | 3:40:38 PM | 4] Queue processing running. Events processed: 4
+[Info | 3:50:37 PM | 23] 1 logs of- Queue processing running. Events processed: 4
+[Info | 3:50:37 PM | 23] Starting periodic game DB update check
+[Info | 3:50:37 PM | 23] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 3:50:37 PM | 23] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 3:50:37 PM | 23] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 3:50:37 PM | 23] Periodic game DB update check: no update available
+[Info | 3:50:38 PM | 4] Queue processing running. Events processed: 4
+[Info | 6:24:34 PM | 1] [Medal Log Init] 3.1143.0.0 - 12/21/2025 6:24:34 PM
+
+[Info | 6:24:34 PM | 1] Remote config saved
+[Debug | 6:24:34 PM | 1] Updating environment to production on start
+[Debug | 6:24:34 PM | 1] Initialising Sentry with environment production and URL sentry.medal.tv
+[Info | 6:24:35 PM | 1] Honeycomb init successful, environment production and sample rate 30
+[Debug | 6:24:36 PM | 1] [Scope] [18:24:36.013906] [000001] trying to load Scope native library with default paths
+[Debug | 6:24:36 PM | 1] [Scope] [18:24:36.147973] [000001] Scope native library loaded (runtime 20.2, ScopeSharp 20.2)
+[Debug | 6:24:36 PM | 12] [Scope] [18:24:36.168802] [00241C] Scope context initialising (API 20.2)
+[Debug | 6:24:36 PM | 12] [Scope] [18:24:36.168912] [00241C] machine GUID: 50e8a5c6-025d-4fe8-acc5-b2b7134d1b8e
+[Info | 6:24:36 PM | 12] [Scope] [18:24:36.243465] [00241C] sentry initialized successfully
+[Info | 6:24:36 PM | 12] [Scope] [18:24:36.261596] [00241C] running on OS: Windows 10.0.19045.0
+[Debug | 6:24:36 PM | 12] [Scope] [18:24:36.261666] [00241C] initialising DX device manager
+[Debug | 6:24:36 PM | 12] [Scope] [18:24:36.261731] [00241C] initialising DX factories (iteration 1)
+[Debug | 6:24:36 PM | 12] [Scope] [18:24:36.266316] [00241C] created DXGI factory at feature level 2
+[Debug | 6:24:36 PM | 12] [Scope] [18:24:36.266414] [00241C] created D2D factory at feature level 7
+[Debug | 6:24:36 PM | 12] [Scope] [18:24:36.349041] [00241C] created D3D9Ex factory
+[Debug | 6:24:36 PM | 12] [Scope] [18:24:36.385554] [00241C] DXDeviceManager got default adapter LUID: 45823
+[Info | 6:24:36 PM | 1] Custom database location is C:\Users\Admin\AppData\Roaming\Medal\CustomGameDatabase.db
+[Debug | 6:24:36 PM | 13] Window thread message loop starting: Common
+[Info | 6:24:36 PM | 1] Recorder running elevated: no
+[Info | 6:24:36 PM | 1] No other MedalEncoder instances running
+[Info | 6:24:36 PM | 1] Listening on http://localhost:10604/
+[Info | 6:24:36 PM | 1] [Connection] Using HTTP communication
+[Info | 6:24:36 PM | 1] User saved as 495238954 - AndyTheDeveloper
+[Debug | 6:24:36 PM | 12] [Scope] [18:24:36.704527] [00241C] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 6:24:36 PM | 12] [Scope] [18:24:36.708771] [00241C] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 6:24:36 PM | 1] Initial app settings - Advanced Window Capture is False - Aspect Ratio is Custom - Auth Key is <hidden> - Bitrate is 10 - Clip Folder is C:\Medal\ - Codec is  - Concurrent Output Modes is False - Detect All Games is False - Development Mode Enabled is False - Discord Audio Enabled is False - Encoder is GPU - Environment is production - Experimental Capture is False - External File Sources is {
+  "nativeOptions": [
+    {
+      "label": "NVIDIA ShadowPlay",
+      "value": "shadowplay",
+      "enabled": false,
+      "freeUpSpace": false
+    },
+    {
+      "label": "AMD ReLive",
+      "value": "relive",
+      "enabled": false,
+      "freeUpSpace": false
+    },
+    {
+      "label": "OBS",
+      "value": "obs",
+      "enabled": false,
+      "freeUpSpace": false
+    }
+  ],
+  "folders": []
+} - Force Window Capture is False - Full Session Mode Enabled is True - Game Audio Only Enabled is False - Game Controls Collection Enabled is True - Clip Saved Sound Alerts is True - Bookmark Saved Sound Alerts is True - Session Toggle Sound Alerts is True - Auto Clipping Sound Alerts is False - Disk Full Sound Alerts is True - Screenshot Sound Alerts is True - Global Sound Alerts is True - Clip Sound is default - Clip Sound Path is default - Audio Notification Volume is 1 - Game Sound Gain is 0.5 - HDR Compatibility is False - Hotkeys is [clip;length=300: short_press of keyboard:F8, screenshot: short_press of keyboard:F7, segment_toggle: short_press of keyboard:ALT + F7, callback;event=dismiss: short_press of keyboard:ALT + SHIFT + d, callback;event=acceptMessageRequest: short_press of keyboard:ALT + SHIFT + c, callback;event=declineVoice: short_press of keyboard:ALT + SHIFT + x, callback;event=answerVoice: short_press of keyboard:ALT + SHIFT + z, callback;event=viewScreenshot: short_press of keyboard:ALT + SHIFT + v, bookmark: short_press of keyboard:F8] - ICYMI Enabled is True - ICYMI Event Settings is <hidden> - In Memory Buffer is False - JWT is <hidden> - Keyboard Mouse Overlay Enabled is False - Keyboard Mouse Overlay Position is 2 - Low Disk Space Backup Clip Folder is C:\Medal - Manual Recording Enabled is False - Mic Enabled is False - Mic Noise Gate Enabled is False - Mic Noise Gate Threshold is -100 - Mic Noise Suppression Enabled is False - Mic Sound Gain is 0.5 - Monitor Device Name is \\.\DISPLAY1 - Mono Mic Audio is False - Multiple Audio Tracks is True - Passive Game Switching Enabled is True - Prefer Game Capture is True - Push To Talk Enabled is False - Recording Enabled is True - Resolution is {Width=1280, Height=720} - Screen Capture Enabled is False - SDK Mode Enabled is False - Selected Audio Devices is [Auto] - Selected GPU Device is Auto - Selected Mic Device is Auto - Selected Webcam Device is {
+  "id": "\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global",
+  "label": "Integrated Webcam",
+  "value": "Integrated Webcam",
+  "type": "hcam"
+} - Show Cursor is False - Show Overlay is True - Target FPS is 60 - User ID is 495238954 - Username is AndyTheDeveloper - Virtual Webcam Enumeration Enabled is False - Voice Clipping Enabled is False - Voice Clipping Assistant Names is [Medal] - Webcam Overlay Enabled is False - Webcam Overlay Position is 1
+[Info | 6:24:36 PM | 1] request user
+[Info | 6:24:36 PM | 1] request environment
+[Debug | 6:24:37 PM | 12] [Scope] [18:24:37.060380] [00241C] DXDeviceManager created DXDevice for adapter Intel(R) HD Graphics 520 (LUID 45823) with usage 0
+[Info | 6:24:38 PM | 1] Found 1 adapters:
+[Info | 6:24:38 PM | 1]     45823: Intel(R) HD Graphics 520 (8086:1916), VRAM: 128 MiB, codecs: H.264 (BGRA32), H.265 (BGRA32)
+[Info | 6:24:38 PM | 1] Supported video encoder options: Intel(R) HD Graphics 520
+[Info | 6:24:38 PM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Debug | 6:24:38 PM | 7] Executing Request: set.sdkmode
+[Info | 6:24:38 PM | 1] Clip folder: C:\Medal\
+[Info | 6:24:38 PM | 1] Set process priority to High
+[Debug | 6:24:38 PM | 15] Window thread message loop starting: InputManager
+[Info | 6:24:38 PM | 1] Found 1 adapters:
+[Info | 6:24:38 PM | 1]     45823: Intel(R) HD Graphics 520 (8086:1916), VRAM: 128 MiB, codecs: H.264 (BGRA32), H.265 (BGRA32)
+[Info | 6:24:38 PM | 1] Supported video encoder options: Intel(R) HD Graphics 520
+[Info | 6:24:38 PM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Debug | 6:24:38 PM | 12] [Scope] [18:24:38.499928] [00241C] Not enumerating virtual video capture devices
+[Info | 6:24:38 PM | 1] Sending available web cam devices {"availableDevices":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selectedDevice":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}
+[Info | 6:24:38 PM | 1] Sending available GPU devices Intel(R) HD Graphics 520
+[Info | 6:24:38 PM | 1] Sending available GPU Codecs Intel(R) HD Graphics 520: H264, H265
+[Info | 6:24:38 PM | 1] NVProfile: NVAPI dll not found.
+[Info | 6:24:38 PM | 1] GPUPreference: no existing preference found
+[Info | 6:24:38 PM | 1] GPUPreference: current preference 0 is OK, continuing
+[Info | 6:24:38 PM | 1] Performing MPO capability checks. IsForceDisabled: False
+[Info | 6:24:38 PM | 1]   Adapter: Intel(R) HD Graphics 520 (Vendor 0x8086, Device 0x1916)
+[Info | 6:24:38 PM | 1]     Output 0: \\.\DISPLAY1 1366x768 at (0,0) | SupportsOverlays: False | Formats: None | Planes (total/RGB/YUV): 1/0/0 | ColorSpace: RgbFullG22NoneP709
+[Debug | 6:24:38 PM | 1] OpenGL present mode not set
+[Info | 6:24:38 PM | 1] Initializing Electron overlay
+[Debug | 6:24:38 PM | 1] HookLibraryManager cleaned up 0 old hook DLLs, leaving 0
+[Info | 6:24:38 PM | 1] Removed existing Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107797371055744\medal-vulkan64.json]
+[Info | 6:24:38 PM | 1] Removed existing Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107797371055744\medal-vulkan32.json]
+[Info | 6:24:38 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107898787599035\medal-hook32.dll
+[Info | 6:24:38 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107898787599035\medal-hook64.dll
+[Info | 6:24:38 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107898787599035\medal-vulkan32.json
+[Info | 6:24:38 PM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107898787599035\medal-vulkan64.json
+[Debug | 6:24:38 PM | 1] Copied hook files for Vulkan support
+[Info | 6:24:38 PM | 1] Updated Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107898787599035]
+[Info | 6:24:39 PM | 1] [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Warning | 6:24:39 PM | 1] [Dota2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 6:24:39 PM | 1] 1 logs of- [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Warning | 6:24:39 PM | 1] [CounterStrike2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 6:24:39 PM | 1] System supports GAO / process capture audio
+[Info | 6:24:39 PM | 7] job.respond 1b48f9e0-fafc-4d3e-a01b-2d48cafb4c5a
+[Debug | 6:24:39 PM | 7] Executing Request: get.hardwareId
+[Debug | 6:24:39 PM | 16] job.respond "ok"
+[Info | 6:24:39 PM | 1] Setting up external recorders
+[Info | 6:24:39 PM | 1] External recorder shadowplay is disabled
+[Info | 6:24:39 PM | 1] External recorder relive is disabled
+[Info | 6:24:39 PM | 1] External recorder obs is disabled
+[Info | 6:24:39 PM | 1] External recorder setup complete
+[Info | 6:24:39 PM | 4] Memory-mapped file does not exist.
+[Info | 6:24:39 PM | 4] Config file not found at C:\Users\Admin\AppData\Local\NVIDIA Corporation\NvNode\nodejs.json
+[Info | 6:24:39 PM | 4] Config file does not exist
+[Info | 6:24:39 PM | 1] TPGame API started at http://localhost:12665
+[Info | 6:24:39 PM | 1] Recorder Initialization Complete
+[Info | 6:24:39 PM | 1] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Debug | 6:24:39 PM | 8] [HAGS] Status for Intel(R) HD Graphics 520 (45823): disabled (default disabled), driver support AlwaysOff, from D3DKMT/WDDM2.9
+[Info | 6:24:39 PM | 1] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 6:24:39 PM | 1] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Debug | 6:24:39 PM | 1] Going to switch to new game info DB from C:\Users\Admin\AppData\Local\Medal\recorder-3.1143.0\MedalGameInfo.db
+[Debug | 6:24:39 PM | 1] Acquired game info DB write lock
+[Debug | 6:24:39 PM | 1] Successfully switched to new game info DB
+[Debug | 6:24:39 PM | 1] Released game info DB write lock
+[Debug | 6:24:39 PM | 1] Switched to existing default game info DB
+[Info | 6:24:39 PM | 1] GameDB: C:\Users\Admin\AppData\Local\Medal\recorder-3.1143.0\MedalGameInfo.db
+[Warning | 6:24:39 PM | 1] Process tracker WMI start failed (access denied)
+[Debug | 6:24:39 PM | 1] ProcessTracker using polling backend (interval: 5.0s)
+[Info | 6:24:39 PM | 1] Current disk space 70132686848, min disk space requirement 1094000000
+[Info | 6:24:39 PM | 4] Event queue health check has started.
+[Info | 6:24:39 PM | 20] Event queue processing has started.
+[Info | 6:24:39 PM | 1] ----[ESM State]: SelectTarget----
+[Info | 6:24:39 PM | 1] [ESM Event] - ConsiderSwitchRecording
+[Debug | 6:24:39 PM | 20] [EventProcessor] [->] ConsiderSwitchRecording
+[Info | 6:24:39 PM | 1] request environment reply "production"
+[Debug | 6:24:39 PM | 1] encoder options reply "ok"
+[Debug | 6:24:39 PM | 1] SendAvailableWebCamDevices reply {"overlay":{"position":{"index":1,"value":"Top Right"}},"device":{"options":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selected":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}}
+[Debug | 6:24:39 PM | 1] SendAvailableGPUCodecs reply {"success":true}
+[Debug | 6:24:39 PM | 1] SendAvailableGPUDevices reply {"success":true}
+[Info | 6:24:39 PM | 4] Username is base64 translated to wrN�z�����
+[Info | 6:24:39 PM | 1] Initialization complete reply "ok"
+[Debug | 6:24:39 PM | 4] Settings [scope:global]: Username changed from AndyTheDeveloper --> wrN�z�����
+[Info | 6:24:39 PM | 20] [SelectTarget] Considering switching target while idle
+[Debug | 6:24:39 PM | 20] Considering recording with 0 hint targets and 0 avoid targets
+[Info | 6:24:39 PM | 4] User updated 495238954 - wrN�z�����
+[Debug | 6:24:39 PM | 20] No viable targets available
+[Debug | 6:24:39 PM | 20] [EventProcessor] [<-] ConsiderSwitchRecording ElapsedTime: 157ms
+[Debug | 6:24:40 PM | 8] Hardware collection completed in 1589.193ms
+[Debug | 6:24:40 PM | 8] {"GPU":[{"Name":"Intel(R) HD Graphics 520","VideoProcessor":"Intel(R) HD Graphics 520","AdapterDACType":"Internal","InstalledDisplayDrivers":"C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igdumdim64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd10iumd64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd10iumd64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd12umd64.dll","AdapterRAM":"1.0 GB","AdapterRAMBytes":"1073741824","DriverVersion":"101.1338","Vendor":"Intel"}],"HardDrives":[{"Name":"Drive C:\\","Drive type":"Fixed","Volume label":"","File system":"NTFS","Available space to current user":"65.3 GB","Total available space":"65.3 GB","Total size of drive":"118.6 GB","Root directory":"C:\\","MediaType":"SSD"}],"CPU":[{"Name":"Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz","DeviceID":"CPU0","Manufacturer":"GenuineIntel","CurrentClockSpeed":"2401","Caption":"Intel64 Family 6 Model 78 Stepping 3","NumberOfCores":"2","NumberOfEnabledCore":"2","NumberOfLogicalProcessors":"4","Architecture":"x64","Family":"205","ProcessorType":"Central Processor","AddressWidth":"64","MaxClockSpeed":"2401 MHz","InstructionSet":"AVX2"}],"Memory":[{"Capacity":"4096","Manufacturer":"Samsung","PartNumber":"M471A5244CB0-CRC","Speed":"2133","MemoryType":"Unknown"},{"Capacity":"4096","Manufacturer":"Samsung","PartNumber":"M471A5244CB0-CRC","Speed":"2133","MemoryType":"Unknown"}],"OS":[{"Caption":"Microsoft Windows 10 Pro","WindowsDirectory":"C:\\Windows","ProductType":"1","SystemDirectory":"C:\\Windows\\system32","CountryCode":"1","CurrentTimeZone":"420","Locale":"0409","EncryptionLevel":"256","OSArchitecture":"64-bit","OSLanguage":"1033","OSType":"18","Version":"10.0.19045","HAGSEnabled":"False"}],"Monitors":[{"Name":"","BitsPerPixel":"32","ScreenWidth":"1366","ScreenHeight":"768","Primary":"True","AspectRatio":"683:384","Diagonal":"14"}],"Sound":[{"Name":"Intel(R) Display Audio","ProductName":"Intel(R) Display Audio","DeviceID":"HDAUDIO\\FUNC_01&VEN_8086&DEV_2809&SUBSYS_80860101&REV_1000\\4&2D49E74E&0&0201","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"},{"Name":"High Definition Audio Device","ProductName":"High Definition Audio Device","DeviceID":"HDAUDIO\\FUNC_01&VEN_10EC&DEV_0293&SUBSYS_102806DE&REV_1000\\4&2D49E74E&0&0001","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"}],"Motherboard":[{"Name":"Base Board","Model":"null","Manufacturer":"Dell Inc.","SlotLayout":"null","Product":"0P88J9"}],"Keyboard":[{"Name":"Standard PS/2 Keyboard"}],"Mouse":[{"Name":"Dell Touchpad","Manufacturer":"ALPSALPINE"},{"Name":"USB Input Device","Manufacturer":"(Standard system devices)"}],"Controllers":[],"Encoder":[{"Name":"GPU"}],"Battery":[{"Present":"True"}]}
+[Info | 6:24:40 PM | 8] Sending hardware info
+[Debug | 6:24:40 PM | 8] SendHardwareInfo reply {"success":true}
+[Debug | 6:24:40 PM | 7] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 6:24:40 PM | 7] job.respond 36baebf1-9b11-42ef-ac64-56b36b758efe
+[Debug | 6:24:40 PM | 7] Executing Request: user
+[Debug | 6:24:40 PM | 10] ShareHardwareId reply {"success":true}
+[Debug | 6:24:40 PM | 10] job.respond "ok"
+[Info | 6:24:40 PM | 7] Username is base64 translated to AndyTheDeveloper
+[Debug | 6:24:40 PM | 7] Settings [scope:global]: Username changed from wrN�z����� --> AndyTheDeveloper
+[Info | 6:24:40 PM | 7] User updated 495238954 - AndyTheDeveloper
+[Info | 6:24:40 PM | 7] job.respond 853e3622-29d5-4324-9ce2-eef66c5a41df
+[Debug | 6:24:40 PM | 7] Executing Request: icymi.eventState
+[Debug | 6:24:40 PM | 16] job.respond "ok"
+[Debug | 6:24:40 PM | 7] Settings [scope:various]: ICYMI Event Settings changed (multi-category update)
+[Info | 6:24:40 PM | 7] job.respond db59a097-fc18-4ef0-9ea4-19c0bac591ac
+[Debug | 6:24:40 PM | 7] Executing Request: get.hardwareId
+[Debug | 6:24:40 PM | 7] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 6:24:40 PM | 7] job.respond 3d9b670a-8661-438c-a3d2-da6997067a8b
+[Debug | 6:24:40 PM | 7] Executing Request: set.useStringId
+[Warning | 6:24:40 PM | 7] No command for set.useStringId
+[Info | 6:24:40 PM | 7] job.respond 9843a525-c597-41c2-8168-b57e6ea3dc46
+[Debug | 6:24:40 PM | 7] Executing Request: get.hardwareId
+[Debug | 6:24:40 PM | 7] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 6:24:40 PM | 7] job.respond a18f7dac-0819-4c55-9051-079950642681
+[Info | 6:24:40 PM | 7] [ESM Event] - ConfigChanged
+[Debug | 6:24:40 PM | 7] Config change: ICYMIEventSettings (Global)
+[Debug | 6:24:40 PM | 20] [EventProcessor] [->] ConfigChanged
+[Debug | 6:24:40 PM | 20] Handling config change while waiting to select target: ICYMIEventSettings (Global)
+[Debug | 6:24:40 PM | 20] [EventProcessor] [<-] ConfigChanged ElapsedTime: 2ms
+[Debug | 6:24:40 PM | 16] job.respond "ok"
+[Debug | 6:24:40 PM | 16] ShareHardwareId reply {"success":true}
+[Debug | 6:24:40 PM | 16] job.respond "ok"
+[Debug | 6:24:40 PM | 16] 1 logs of- job.respond "ok"
+[Debug | 6:24:40 PM | 16] ShareHardwareId reply {"success":true}
+[Debug | 6:24:40 PM | 11] job.respond "ok"
+[Debug | 6:24:40 PM | 7] PollDesktopJobQueue reply [{"uuid":"1b48f9e0-fafc-4d3e-a01b-2d48cafb4c5a","body":{"enabled":false},"action":"set.sdkmode"},{"uuid":"36baebf1-9b11-42ef-ac64-56b36b758efe","body":null,"action":"get.hardwareId"},{"uuid":"853e3622-29d5-4324-9ce2-eef66c5a41df","body":{"userName.base64":"QW5keVRoZURldmVsb3Blcg==","key":"3809b56b-2ece-4d8b-b54f-a0ec3afc3934","expires":9223372036854776000,"userId":"495238954","userName":"AndyTheDeveloper","roles":[],"thumbnail":"https://cdn.medal.tv/assets/img/avatars/default-confused.png","premiumType":"NONE","state":{"state":"online","timestamp":1766316266942}},"action":"user"},{"uuid":"db59a097-fc18-4ef0-9ea4-19c0bac591ac","body":"<trimmed>","action":"icymi.eventState"},{"uuid":"3d9b670a-8661-438c-a3d2-da6997067a8b","body":null,"action":"get.hardwareId"},{"uuid":"9843a525-c597-41c2-8168-b57e6ea3dc46","body":{"enabled":true},"action":"set.useStringId"},{"uuid":"a18f7dac-0819-4c55-9051-079950642681","body":null,"action":"get.hardwareId"}]
+[Debug | 6:24:41 PM | 16] Executing Request: set.allSettings
+[Debug | 6:24:41 PM | 16] Disabling saving of recorder settings file
+[Info | 6:24:41 PM | 16] Received settings
+[Debug | 6:24:41 PM | 16] Settings [scope:global]: Selected Audio Devices changed from [Auto] --> [Auto]
+[Debug | 6:24:41 PM | 12] [Scope] [18:24:41.936387] [002CD4] Not enumerating virtual video capture devices
+[Info | 6:24:41 PM | 4] Sending available web cam devices {"availableDevices":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selectedDevice":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}
+[Debug | 6:24:41 PM | 11] SendAvailableWebCamDevices reply {"overlay":{"position":{"index":1,"value":"Top Right"}},"device":{"options":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selected":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}}
+[Warning | 6:24:41 PM | 16] No command for set.webcam.device
+[Info | 6:24:42 PM | 16] Sending Bitrate Setting
+[Info | 6:24:42 PM | 10] SendBitrateSetting reply "ok"
+[Warning | 6:24:42 PM | 16] No command for set.soundalerts
+[Warning | 6:24:42 PM | 16] No command for set.bookmarksoundalerts
+[Warning | 6:24:42 PM | 16] No command for set.autoUploadState
+[Warning | 6:24:42 PM | 16] No command for set.autoUpload
+[Debug | 6:24:42 PM | 16] Settings [scope:global]: Voice Clipping Assistant Names changed from [Medal] --> [Medal]
+[Warning | 6:24:42 PM | 16] No command for set.holdToRecordEnabled
+[Warning | 6:24:42 PM | 16] No command for set.icymisoundalerts
+[Debug | 6:24:42 PM | 16] Settings [scope:various]: ICYMI Event Settings changed (multi-category update)
+[Warning | 6:24:42 PM | 16] No command for set.overlayCurrentInjectedMode
+[Warning | 6:24:42 PM | 16] No command for set.advancedOverlayEnabled
+[Debug | 6:24:42 PM | 16] Settings [scope:global]: Codec changed from  --> <null>
+[Info | 6:24:42 PM | 16] Windows Game Mode disabled.
+[Debug | 6:24:42 PM | 16] Settings [scope:global]: Concurrent Output Modes changed from False --> True
+[Info | 6:24:42 PM | 16] [ESM Event] - ConfigChanged
+[Debug | 6:24:42 PM | 16] Config change: RecordingModes (Global), VideoEncoderProperties (Global), AudioInputLayout (Global), VoiceClippingProperties (Global), ICYMIEventSettings (Global)
+[Debug | 6:24:42 PM | 16] Enabling saving of recorder settings file
+[Debug | 6:24:42 PM | 20] [EventProcessor] [->] ConfigChanged
+[Debug | 6:24:42 PM | 20] Handling config change while waiting to select target: RecordingModes (Global), VideoEncoderProperties (Global), AudioInputLayout (Global), VoiceClippingProperties (Global), ICYMIEventSettings (Global)
+[Debug | 6:24:42 PM | 16] Saved recorder settings file after re-enable
+[Debug | 6:24:42 PM | 20] [EventProcessor] [<-] ConfigChanged ElapsedTime: 393ms
+[Info | 6:24:42 PM | 16] job.respond 436832dc-1fba-4999-a79e-091c6708485f
+[Debug | 6:24:42 PM | 16] Executing Request: get.availableMicDevices
+[Debug | 6:24:42 PM | 11] job.respond "ok"
+[Info | 6:24:42 PM | 16] Sending available mic devices Microphone (2- High Definition Audio Device)
+[Info | 6:24:42 PM | 16] job.respond 62caaf41-eb0f-4382-bd5f-a64b0355cf20
+[Debug | 6:24:42 PM | 16] Executing Request: set.jwt
+[Debug | 6:24:42 PM | 10] SendAvailableMicDevices reply {"success":true}
+[Debug | 6:24:42 PM | 10] job.respond "ok"
+[Debug | 6:24:42 PM | 16] Settings [scope:global]: JWT changed from <hidden> --> <hidden>
+[Info | 6:24:42 PM | 16] JWT validation is successful
+[Info | 6:24:42 PM | 16] job.respond c6757a93-3812-4497-8174-b2a7e9af9f99
+[Debug | 6:24:42 PM | 16] Executing Request: get.availableAudioDevices
+[Debug | 6:24:42 PM | 11] job.respond "ok"
+[Info | 6:24:42 PM | 16] Sending available audio devices Speakers (2- High Definition Audio Device)
+[Info | 6:24:42 PM | 16] job.respond 49e8bc20-83fc-4e8b-9570-ce37cb7af33b
+[Debug | 6:24:42 PM | 16] Executing Request: get.micAudioDevice
+[Debug | 6:24:42 PM | 10] SendAvailableAudioDevices reply {"success":true}
+[Debug | 6:24:42 PM | 10] job.respond "ok"
+[Debug | 6:24:43 PM | 12] [Scope] [18:24:43.030347] [002AF0] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 6:24:43 PM | 16] Sending selected mic device Auto
+[Info | 6:24:43 PM | 16] job.respond 0b012967-b2eb-49f8-ae28-a57797a69a5a
+[Debug | 6:24:43 PM | 16] Executing Request: get.gameSoundAudioDevice
+[Debug | 6:24:43 PM | 10] job.respond "ok"
+[Debug | 6:24:43 PM | 10] SendSelectedMicDevice reply {"success":true}
+[Debug | 6:24:43 PM | 12] [Scope] [18:24:43.045144] [002AF0] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Info | 6:24:43 PM | 16] Sending selected audio output devices Auto
+[Info | 6:24:43 PM | 16] job.respond 1c23fb16-0136-4e3c-997d-c53ce3e7ecb0
+[Debug | 6:24:43 PM | 16] Executing Request: get.GAODisabledList
+[Warning | 6:24:43 PM | 16] No command for get.GAODisabledList
+[Info | 6:24:43 PM | 16] job.respond 5c5e33a2-33f4-49d4-a742-d80d9f818f63
+[Debug | 6:24:43 PM | 16] Executing Request: get.gamePluginsInstalled
+[Debug | 6:24:43 PM | 9] SendSelectedAudioDevices reply {"success":true}
+[Debug | 6:24:43 PM | 9] job.respond "ok"
+[Debug | 6:24:43 PM | 16] 1 logs of- job.respond "ok"
+[Info | 6:24:43 PM | 16] [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Info | 6:24:43 PM | 16] job.respond 2bedac26-3d0d-4024-9605-941b357b717c
+[Debug | 6:24:43 PM | 16] PollDesktopJobQueue reply [{"uuid":"436832dc-1fba-4999-a79e-091c6708485f","body":"<trimmed>","action":"set.allSettings"},{"uuid":"62caaf41-eb0f-4382-bd5f-a64b0355cf20","body":null,"action":"get.availableMicDevices"},{"uuid":"c6757a93-3812-4497-8174-b2a7e9af9f99","body":{"jwt":"eyJhbGciOiJFUzI1NiJ9.eyJhdWQiOlsibWVkYWwtcmVjb3JkZXIiXSwiY25mIjp7ImNydCI6Ii0tLS0tQkVHSU4gQ0VSVElGSUNBVEUtLS0tLVxuTUlJQk56Q0IzNkFEQWdFQ0FnaFh0c3VYM3VpNXFqQUtCZ2dxaGtqT1BRUURBakFiTVJrd0Z3WURWUVFEREJCb1xuZEhSd2N6b3ZMMjFsWkdGc0xuUjJNQjRYRFRJMU1USXlNVEV4TURZME5sb1hEVEkyTURFd05ERXhNRFkwTmxvd1xuS2pFb01DWUdBMVVFQXd3ZlNsZFVJSE5wWjI1bGNpQm1iM0lnYUhSMGNITTZMeTl0WldSaGJDNTBkakJaTUJNR1xuQnlxR1NNNDlBZ0VHQ0NxR1NNNDlBd0VIQTBJQUJMMFFhV3JWNWo1eTV6TThVd0FEUTJwODIxSXVJT1dMMVB3VFxuSVQ3b0xibjRwMS9ta2w3cEVtZXlBK3hrNis3ekxUUVlmcW9tTVlrU3Y5S0dQVFNVR1ZFd0NnWUlLb1pJemowRVxuQXdJRFJ3QXdSQUlnRmgyM2pCc2J2Qmd2QnVBdnZaaS9tWE15VTFvbXJ6VTh2ZklpbHV6bVdWRUNJRXJ5VTAzVlxudEF5V0NoK3dMK0QzTVJVUzB6bW5HdG0rcWdNM1dtZlQ3R1ZsXG4tLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tIn0sImNhcGFiaWxpdGllcyI6eyJ1cGxvYWRlZENvbnRlbnRNYXhEdXJhdGlvblNlY29uZHMiOjYwMCwidXBsb2FkZWRDb250ZW50TWF4UmVzb2x1dGlvbiI6MTkyMCwidXBsb2FkZWRDb250ZW50TWF4RnJhbWVSYXRlIjo2MCwiYW5pbWF0ZWRVc2VyVGh1bWJuYWlsIjpmYWxzZSwiaGFzVGllcjFTdWJzY3JpYmVyUm9sZSI6ZmFsc2UsImhhc1RpZXIyU3Vic2NyaWJlclJvbGUiOmZhbHNlLCJoYXNUaWVyMUZvdW5kZXJSb2xlIjpmYWxzZSwiaGFzVGllcjJGb3VuZGVyUm9sZSI6ZmFsc2UsImhhc1ZlcmlmaWVkUm9sZSI6ZmFsc2UsImhhc0NyZWF0b3JTdXBwb3J0ZXJSb2xlIjpmYWxzZSwiaGFzVGllcjFEaXNjb3JkU3Vic2NyaWJlclJvbGUiOmZhbHNlLCJoYXNUaWVyMkRpc2NvcmRTdWJzY3JpYmVyUm9sZSI6ZmFsc2UsImhhc1RpZXIxRGlzY29yZEZvdW5kZXJSb2xlIjpmYWxzZSwiaGFzVGllcjJEaXNjb3JkRm91bmRlclJvbGUiOmZhbHNlLCJ3YXRlcm1hcmtEaXNhYmxlYWJsZSI6ZmFsc2UsImRvd25sb2FkV2l0aG91dFdhdGVybWFyayI6ZmFsc2UsInByaW9yaXR5Q2hhdFN1cHBvcnQiOmZhbHNlLCJhdXRvVXBsb2FkcyI6ZmFsc2UsImNsb3VkU3luYyI6ZmFsc2UsInZpZXdDb250ZW50Vmlld2VycyI6dHJ1ZSwic2NyZWVuUmVjb3JkaW5nIjp0cnVlLCJ1cGxvYWRTY3JlZW5SZWNvcmRpbmdzIjp0cnVlLCJjYW5SZWNvcmQiOnRydWUsInNraXBBZHMiOmZhbHNlLCJ1cGxvYWRJbXBvcnRlZENsaXBzIjp0cnVlLCJ1c2VQcmVtaXVtSWNvbnMiOmZhbHNlLCJjdXN0b21DbGlwU291bmRzIjpmYWxzZX0sImNsaWVudF9pZCI6Ik5qajd1b3VUTUcvUlhSOXJBK2hJeGlMazYxd1J0V2NiUlBuN2dFNnpiQUE9IiwiaXNzIjoiaHR0cHM6Ly9tZWRhbC50diIsInN1YiI6InVzZXI6NDk1MjM4OTU0IiwiaWF0IjoxNzY2MzE2MjgwLCJleHAiOjE3NjY5MjEwODB9.rdSBome0IlDoHH95Q-Jla8uJfK8KAESsKJ6UbhJrmSswpy3KXy2OtM2IRz6csSoin03Lh7EUrvt2_zS9kgQa8g"},"action":"set.jwt"},{"uuid":"49e8bc20-83fc-4e8b-9570-ce37cb7af33b","body":null,"action":"get.availableAudioDevices"},{"uuid":"0b012967-b2eb-49f8-ae28-a57797a69a5a","body":null,"action":"get.micAudioDevice"},{"uuid":"1c23fb16-0136-4e3c-997d-c53ce3e7ecb0","body":null,"action":"get.gameSoundAudioDevice"},{"uuid":"5c5e33a2-33f4-49d4-a742-d80d9f818f63","body":null,"action":"get.GAODisabledList"},{"uuid":"2bedac26-3d0d-4024-9605-941b357b717c","body":null,"action":"get.gamePluginsInstalled"}]
+[Debug | 6:24:43 PM | 11] ShareGamePluginsInstalled reply {"success":true}
+[Debug | 6:24:43 PM | 11] job.respond "ok"
+[Debug | 6:24:44 PM | 7] Checking window:  (393314, Intermediate D3D Window)
+[Debug | 6:24:44 PM | 7] Checking window under process chrome against 0 games with LTs 
+[Debug | 6:24:49 PM | 4] Checking window:  (131746, Intermediate D3D Window)
+[Debug | 6:24:49 PM | 4] Checking window under process chrome against 0 games with LTs 
+[Debug | 6:25:04 PM | 7] Checking window:  (131552, ApplicationFrameTitleBarWindow)
+[Debug | 6:25:04 PM | 7] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 6:25:04 PM | 7] Checking window:  (197308, ApplicationFrameInputSinkWindow)
+[Debug | 6:25:04 PM | 7] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 6:25:09 PM | 7] Checking window:  (327922, Chrome_WidgetWin_1)
+[Debug | 6:25:09 PM | 7] Checking window under process chrome against 0 games with LTs 
+[Debug | 6:26:39 PM | 8] Checking window:  (197586, ApplicationFrameTitleBarWindow)
+[Debug | 6:26:39 PM | 8] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 6:26:40 PM | 8] Checking window:  (132052, ApplicationFrameInputSinkWindow)
+[Debug | 6:26:40 PM | 8] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Info | 6:29:39 PM | 7] Queue processing running. Events processed: 4
+[Debug | 6:31:50 PM | 34] Checking window:  (327902, Chrome_WidgetWin_1)
+[Debug | 6:31:50 PM | 34] Checking window under process chrome against 0 games with LTs 
+[Info | 6:34:40 PM | 37] Queue processing running. Events processed: 4
+[Debug | 6:38:20 PM | 37] Checking window:  (459758, Chrome_WidgetWin_1)
+[Debug | 6:38:20 PM | 37] Checking window under process chrome against 0 games with LTs 
+[Info | 6:39:39 PM | 37] Starting periodic game DB update check
+[Info | 6:39:39 PM | 37] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 6:39:39 PM | 37] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 6:39:39 PM | 37] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 6:39:39 PM | 37] Periodic game DB update check: no update available
+[Info | 6:39:40 PM | 21] Queue processing running. Events processed: 4
+[Info | 7:02:30 PM | 30] 2 logs of- Queue processing running. Events processed: 4
+[Info | 7:02:30 PM | 30] Starting periodic game DB update check
+[Info | 7:02:30 PM | 30] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 7:02:30 PM | 30] Remote Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 7:02:30 PM | 30] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 7:02:30 PM | 30] Periodic game DB update check: no update available
+[Info | 7:02:31 PM | 37] Queue processing running. Events processed: 4

@@ -1,0 +1,1338 @@
+[Info | 8:03:26 AM | 1] [Medal Log Init] 3.1143.0.0 - 12/22/2025 8:03:26 AM
+
+[Info | 8:03:26 AM | 1] Remote config saved
+[Debug | 8:03:26 AM | 1] Updating environment to production on start
+[Debug | 8:03:26 AM | 1] Initialising Sentry with environment production and URL sentry.medal.tv
+[Info | 8:03:28 AM | 1] Honeycomb init successful, environment production and sample rate 30
+[Debug | 8:03:28 AM | 1] [Scope] [08:03:28.142944] [000001] trying to load Scope native library with default paths
+[Debug | 8:03:28 AM | 1] [Scope] [08:03:28.268397] [000001] Scope native library loaded (runtime 20.2, ScopeSharp 20.2)
+[Debug | 8:03:28 AM | 12] [Scope] [08:03:28.290149] [00258C] Scope context initialising (API 20.2)
+[Debug | 8:03:28 AM | 12] [Scope] [08:03:28.290268] [00258C] machine GUID: 50e8a5c6-025d-4fe8-acc5-b2b7134d1b8e
+[Info | 8:03:28 AM | 12] [Scope] [08:03:28.378674] [00258C] sentry initialized successfully
+[Info | 8:03:28 AM | 12] [Scope] [08:03:28.379278] [00258C] running on OS: Windows 10.0.19045.0
+[Debug | 8:03:28 AM | 12] [Scope] [08:03:28.379345] [00258C] initialising DX device manager
+[Debug | 8:03:28 AM | 12] [Scope] [08:03:28.379414] [00258C] initialising DX factories (iteration 1)
+[Debug | 8:03:28 AM | 12] [Scope] [08:03:28.382951] [00258C] created DXGI factory at feature level 2
+[Debug | 8:03:28 AM | 12] [Scope] [08:03:28.383047] [00258C] created D2D factory at feature level 7
+[Debug | 8:03:28 AM | 12] [Scope] [08:03:28.485569] [00258C] created D3D9Ex factory
+[Debug | 8:03:28 AM | 12] [Scope] [08:03:28.543063] [00258C] DXDeviceManager got default adapter LUID: 45823
+[Info | 8:03:28 AM | 1] Custom database location is C:\Users\Admin\AppData\Roaming\Medal\CustomGameDatabase.db
+[Debug | 8:03:28 AM | 13] Window thread message loop starting: Common
+[Info | 8:03:28 AM | 1] Recorder running elevated: no
+[Info | 8:03:28 AM | 1] No other MedalEncoder instances running
+[Info | 8:03:28 AM | 1] Listening on http://localhost:10604/
+[Info | 8:03:28 AM | 1] [Connection] Using HTTP communication
+[Info | 8:03:28 AM | 1] User saved as 495238954 - AndyTheDeveloper
+[Debug | 8:03:28 AM | 12] [Scope] [08:03:28.982861] [00258C] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 8:03:29 AM | 12] [Scope] [08:03:29.009789] [00258C] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 8:03:29 AM | 1] Initial app settings - Advanced Window Capture is False - Aspect Ratio is Custom - Auth Key is <hidden> - Bitrate is 10 - Clip Folder is C:\Medal\ - Codec is  - Concurrent Output Modes is False - Detect All Games is False - Development Mode Enabled is False - Discord Audio Enabled is False - Encoder is GPU - Environment is production - Experimental Capture is False - External File Sources is {
+  "nativeOptions": [
+    {
+      "label": "NVIDIA ShadowPlay",
+      "value": "shadowplay",
+      "enabled": false,
+      "freeUpSpace": false
+    },
+    {
+      "label": "AMD ReLive",
+      "value": "relive",
+      "enabled": false,
+      "freeUpSpace": false
+    },
+    {
+      "label": "OBS",
+      "value": "obs",
+      "enabled": false,
+      "freeUpSpace": false
+    }
+  ],
+  "folders": []
+} - Force Window Capture is False - Full Session Mode Enabled is True - Game Audio Only Enabled is False - Game Controls Collection Enabled is True - Clip Saved Sound Alerts is True - Bookmark Saved Sound Alerts is True - Session Toggle Sound Alerts is True - Auto Clipping Sound Alerts is False - Disk Full Sound Alerts is True - Screenshot Sound Alerts is True - Global Sound Alerts is True - Clip Sound is default - Clip Sound Path is default - Audio Notification Volume is 1 - Game Sound Gain is 0.5 - HDR Compatibility is False - Hotkeys is [clip;length=300: short_press of keyboard:F8, screenshot: short_press of keyboard:F7, segment_toggle: short_press of keyboard:ALT + F7, callback;event=dismiss: short_press of keyboard:ALT + SHIFT + d, callback;event=acceptMessageRequest: short_press of keyboard:ALT + SHIFT + c, callback;event=declineVoice: short_press of keyboard:ALT + SHIFT + x, callback;event=answerVoice: short_press of keyboard:ALT + SHIFT + z, callback;event=viewScreenshot: short_press of keyboard:ALT + SHIFT + v, bookmark: short_press of keyboard:F8] - ICYMI Enabled is True - ICYMI Event Settings is <hidden> - In Memory Buffer is False - JWT is <hidden> - Keyboard Mouse Overlay Enabled is False - Keyboard Mouse Overlay Position is 2 - Low Disk Space Backup Clip Folder is C:\Medal - Manual Recording Enabled is False - Mic Enabled is False - Mic Noise Gate Enabled is False - Mic Noise Gate Threshold is -100 - Mic Noise Suppression Enabled is False - Mic Sound Gain is 0.5 - Monitor Device Name is \\.\DISPLAY1 - Mono Mic Audio is False - Multiple Audio Tracks is True - Passive Game Switching Enabled is True - Prefer Game Capture is True - Push To Talk Enabled is False - Recording Enabled is True - Resolution is {Width=1280, Height=720} - Screen Capture Enabled is False - SDK Mode Enabled is False - Selected Audio Devices is [Auto] - Selected GPU Device is Auto - Selected Mic Device is Auto - Selected Webcam Device is {
+  "id": "\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global",
+  "label": "Integrated Webcam",
+  "value": "Integrated Webcam",
+  "type": "hcam"
+} - Show Cursor is False - Show Overlay is True - Target FPS is 60 - User ID is 495238954 - Username is AndyTheDeveloper - Virtual Webcam Enumeration Enabled is False - Voice Clipping Enabled is False - Voice Clipping Assistant Names is [Medal] - Webcam Overlay Enabled is False - Webcam Overlay Position is 1
+[Info | 8:03:29 AM | 1] request user
+[Info | 8:03:29 AM | 1] request environment
+[Info | 8:03:29 AM | 7] Username is base64 translated to wrN�z�����
+[Debug | 8:03:29 AM | 7] Settings [scope:global]: Username changed from AndyTheDeveloper --> wrN�z�����
+[Debug | 8:03:29 AM | 12] [Scope] [08:03:29.639371] [00258C] DXDeviceManager created DXDevice for adapter Intel(R) HD Graphics 520 (LUID 45823) with usage 0
+[Info | 8:03:29 AM | 7] User updated 495238954 - wrN�z�����
+[Debug | 8:03:30 AM | 11] Executing Request: set.sdkmode
+[Info | 8:03:31 AM | 1] Found 1 adapters:
+[Info | 8:03:31 AM | 1]     45823: Intel(R) HD Graphics 520 (8086:1916), VRAM: 128 MiB, codecs: H.264 (BGRA32), H.265 (BGRA32)
+[Info | 8:03:31 AM | 1] Supported video encoder options: Intel(R) HD Graphics 520
+[Info | 8:03:31 AM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Info | 8:03:31 AM | 1] Clip folder: C:\Medal\
+[Info | 8:03:31 AM | 1] Set process priority to High
+[Debug | 8:03:31 AM | 15] Window thread message loop starting: InputManager
+[Info | 8:03:31 AM | 1] Found 1 adapters:
+[Info | 8:03:31 AM | 1]     45823: Intel(R) HD Graphics 520 (8086:1916), VRAM: 128 MiB, codecs: H.264 (BGRA32), H.265 (BGRA32)
+[Info | 8:03:31 AM | 1] Supported video encoder options: Intel(R) HD Graphics 520
+[Info | 8:03:31 AM | 1] Completed hardware encoder detection, found 1 hardware encoder options
+[Debug | 8:03:31 AM | 12] [Scope] [08:03:31.404499] [00258C] Not enumerating virtual video capture devices
+[Info | 8:03:31 AM | 1] Sending available web cam devices {"availableDevices":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selectedDevice":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}
+[Info | 8:03:31 AM | 1] Sending available GPU devices Intel(R) HD Graphics 520
+[Info | 8:03:31 AM | 11] job.respond 7559fe09-21dc-4d9f-84de-ea7be1e1f252
+[Debug | 8:03:31 AM | 11] Executing Request: get.hardwareId
+[Debug | 8:03:31 AM | 10] job.respond "ok"
+[Info | 8:03:31 AM | 1] Sending available GPU Codecs Intel(R) HD Graphics 520: H264, H265
+[Info | 8:03:31 AM | 1] NVProfile: NVAPI dll not found.
+[Info | 8:03:31 AM | 1] GPUPreference: no existing preference found
+[Info | 8:03:31 AM | 1] GPUPreference: current preference 0 is OK, continuing
+[Info | 8:03:31 AM | 1] Performing MPO capability checks. IsForceDisabled: False
+[Info | 8:03:31 AM | 1]   Adapter: Intel(R) HD Graphics 520 (Vendor 0x8086, Device 0x1916)
+[Info | 8:03:31 AM | 1]     Output 0: \\.\DISPLAY1 1366x768 at (0,0) | SupportsOverlays: False | Formats: None | Planes (total/RGB/YUV): 1/0/0 | ColorSpace: RgbFullG22NoneP709
+[Debug | 8:03:31 AM | 1] OpenGL present mode not set
+[Info | 8:03:31 AM | 1] Initializing Electron overlay
+[Debug | 8:03:31 AM | 1] HookLibraryManager cleaned up 0 old hook DLLs, leaving 0
+[Info | 8:03:31 AM | 1] Removed existing Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107898787599035\medal-vulkan64.json]
+[Info | 8:03:31 AM | 1] Removed existing Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134107898787599035\medal-vulkan32.json]
+[Info | 8:03:31 AM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134108390116544913\medal-hook32.dll
+[Info | 8:03:31 AM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134108390116544913\medal-hook64.dll
+[Info | 8:03:31 AM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134108390116544913\medal-vulkan32.json
+[Info | 8:03:31 AM | 1] [MedalEncoder.Recording.HookLibraryManager] Set security permissions for C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134108390116544913\medal-vulkan64.json
+[Debug | 8:03:31 AM | 1] Copied hook files for Vulkan support
+[Info | 8:03:31 AM | 1] Updated Vulkan registry info [C:\Users\Admin\AppData\Local\Medal\HookDLL\MedalHook_Vulkan_134108390116544913]
+[Info | 8:03:31 AM | 1] [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Warning | 8:03:31 AM | 1] [Dota2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 8:03:31 AM | 1] 1 logs of- [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Warning | 8:03:31 AM | 1] [CounterStrike2] Game Library Base Path is null -- cannot write GSI file.
+[Info | 8:03:31 AM | 1] System supports GAO / process capture audio
+[Info | 8:03:31 AM | 1] Setting up external recorders
+[Info | 8:03:32 AM | 1] External recorder shadowplay is disabled
+[Info | 8:03:32 AM | 1] External recorder relive is disabled
+[Info | 8:03:32 AM | 1] External recorder obs is disabled
+[Info | 8:03:32 AM | 1] External recorder setup complete
+[Info | 8:03:32 AM | 5] Memory-mapped file does not exist.
+[Info | 8:03:32 AM | 5] Config file not found at C:\Users\Admin\AppData\Local\NVIDIA Corporation\NvNode\nodejs.json
+[Info | 8:03:32 AM | 5] Config file does not exist
+[Info | 8:03:32 AM | 1] TPGame API started at http://localhost:12665
+[Info | 8:03:32 AM | 1] Recorder Initialization Complete
+[Info | 8:03:32 AM | 1] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:03:32 AM | 1] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 8:03:32 AM | 1] Local Info: {"Version":"2.1523","Command":"none","Environment":"production"}
+[Info | 8:03:32 AM | 1] Downloading new game database from https://cdn.medal.tv/asset/games-db/production/MedalGameInfo-2.1524.db
+[Debug | 8:03:32 AM | 8] [HAGS] Status for Intel(R) HD Graphics 520 (45823): disabled (default disabled), driver support AlwaysOff, from D3DKMT/WDDM2.9
+[Debug | 8:03:32 AM | 1] Going to switch to new game info DB from C:\Users\Admin\AppData\Local\Medal\recorder-3.1143.0\MedalGameInfo.db
+[Debug | 8:03:32 AM | 1] Acquired game info DB write lock
+[Debug | 8:03:32 AM | 1] Successfully switched to new game info DB
+[Debug | 8:03:32 AM | 1] Released game info DB write lock
+[Info | 8:03:32 AM | 1] Game database updated. Version: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 8:03:32 AM | 1] GameDB: C:\Users\Admin\AppData\Local\Medal\recorder-3.1143.0\MedalGameInfo.db
+[Warning | 8:03:32 AM | 1] Process tracker WMI start failed (access denied)
+[Debug | 8:03:32 AM | 1] ProcessTracker using polling backend (interval: 5.0s)
+[Info | 8:03:32 AM | 1] Current disk space 69900656640, min disk space requirement 1094000000
+[Debug | 8:03:32 AM | 11] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 8:03:32 AM | 11] job.respond 2a1a560c-6633-41a8-b7c0-772759745e41
+[Debug | 8:03:32 AM | 11] Executing Request: user
+[Debug | 8:03:32 AM | 10] ShareHardwareId reply {"success":true}
+[Debug | 8:03:32 AM | 10] job.respond "ok"
+[Info | 8:03:32 AM | 20] Event queue processing has started.
+[Info | 8:03:32 AM | 19] Event queue health check has started.
+[Info | 8:03:32 AM | 1] ----[ESM State]: SelectTarget----
+[Info | 8:03:32 AM | 1] [ESM Event] - ConsiderSwitchRecording
+[Info | 8:03:32 AM | 1] request environment reply "production"
+[Debug | 8:03:32 AM | 20] [EventProcessor] [->] ConsiderSwitchRecording
+[Debug | 8:03:32 AM | 1] encoder options reply "ok"
+[Debug | 8:03:32 AM | 1] SendAvailableWebCamDevices reply {"overlay":{"position":{"index":1,"value":"Top Right"}},"device":{"options":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selected":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}}
+[Debug | 8:03:32 AM | 1] SendAvailableGPUDevices reply {"success":true}
+[Debug | 8:03:32 AM | 1] SendAvailableGPUCodecs reply {"success":true}
+[Info | 8:03:32 AM | 1] Initialization complete reply "ok"
+[Info | 8:03:32 AM | 20] [SelectTarget] Considering switching target while idle
+[Debug | 8:03:32 AM | 20] Considering recording with 0 hint targets and 0 avoid targets
+[Debug | 8:03:33 AM | 20] No viable targets available
+[Debug | 8:03:33 AM | 20] [EventProcessor] [<-] ConsiderSwitchRecording ElapsedTime: 43ms
+[Info | 8:03:33 AM | 11] Username is base64 translated to AndyTheDeveloper
+[Debug | 8:03:33 AM | 11] Settings [scope:global]: Username changed from wrN�z����� --> AndyTheDeveloper
+[Info | 8:03:33 AM | 11] User updated 495238954 - AndyTheDeveloper
+[Info | 8:03:33 AM | 11] job.respond 779491ab-3971-4f39-a72e-5fbed4955f60
+[Debug | 8:03:33 AM | 11] Executing Request: get.hardwareId
+[Debug | 8:03:33 AM | 11] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 8:03:33 AM | 11] job.respond f44893f8-0bc1-4805-a66b-ee72bac92c73
+[Debug | 8:03:33 AM | 11] Executing Request: icymi.eventState
+[Debug | 8:03:33 AM | 9] job.respond "ok"
+[Debug | 8:03:33 AM | 9] 1 logs of- job.respond "ok"
+[Debug | 8:03:33 AM | 9] ShareHardwareId reply {"success":true}
+[Debug | 8:03:33 AM | 11] Settings [scope:various]: ICYMI Event Settings changed (multi-category update)
+[Info | 8:03:33 AM | 11] job.respond 42c35e8c-9ab7-4156-8527-e7651a6728b0
+[Debug | 8:03:33 AM | 11] Executing Request: get.hardwareId
+[Debug | 8:03:33 AM | 11] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 8:03:33 AM | 11] job.respond e5c0b657-a1b2-41b9-a58e-db7d944fe3e6
+[Debug | 8:03:33 AM | 10] job.respond "ok"
+[Debug | 8:03:33 AM | 11] Executing Request: set.useStringId
+[Warning | 8:03:33 AM | 11] No command for set.useStringId
+[Info | 8:03:33 AM | 11] job.respond f6fa313d-721f-4ff9-b5b4-8d22b8aaf80c
+[Debug | 8:03:33 AM | 16] ShareHardwareId reply {"success":true}
+[Info | 8:03:33 AM | 11] [ESM Event] - ConfigChanged
+[Debug | 8:03:33 AM | 10] job.respond "ok"
+[Debug | 8:03:33 AM | 11] 1 logs of- job.respond "ok"
+[Debug | 8:03:33 AM | 11] Config change: ICYMIEventSettings (Global)
+[Debug | 8:03:33 AM | 20] [EventProcessor] [->] ConfigChanged
+[Debug | 8:03:33 AM | 20] Handling config change while waiting to select target: ICYMIEventSettings (Global)
+[Debug | 8:03:33 AM | 20] [EventProcessor] [<-] ConfigChanged ElapsedTime: 2ms
+[Debug | 8:03:33 AM | 11] PollDesktopJobQueue reply [{"uuid":"7559fe09-21dc-4d9f-84de-ea7be1e1f252","body":{"enabled":false},"action":"set.sdkmode"},{"uuid":"2a1a560c-6633-41a8-b7c0-772759745e41","body":null,"action":"get.hardwareId"},{"uuid":"779491ab-3971-4f39-a72e-5fbed4955f60","body":{"userName.base64":"QW5keVRoZURldmVsb3Blcg==","key":"3809b56b-2ece-4d8b-b54f-a0ec3afc3934","expires":9223372036854776000,"userId":"495238954","userName":"AndyTheDeveloper","roles":[],"thumbnail":"https://cdn.medal.tv/assets/img/avatars/default-confused.png","premiumType":"NONE","state":{"state":"online","timestamp":1766365398684}},"action":"user"},{"uuid":"f44893f8-0bc1-4805-a66b-ee72bac92c73","body":null,"action":"get.hardwareId"},{"uuid":"42c35e8c-9ab7-4156-8527-e7651a6728b0","body":"<trimmed>","action":"icymi.eventState"},{"uuid":"e5c0b657-a1b2-41b9-a58e-db7d944fe3e6","body":null,"action":"get.hardwareId"},{"uuid":"f6fa313d-721f-4ff9-b5b4-8d22b8aaf80c","body":{"enabled":true},"action":"set.useStringId"}]
+[Debug | 8:03:34 AM | 11] Executing Request: get.hardwareId
+[Debug | 8:03:34 AM | 11] hardwareId : Njj7uouTMG/RXR9rA+hIxiLk61wRtWcbRPn7gE6zbAA=
+[Info | 8:03:34 AM | 11] job.respond 3d31d7d1-da42-4d16-a0b6-5519fd896e28
+[Debug | 8:03:34 AM | 11] Executing Request: set.allSettings
+[Debug | 8:03:34 AM | 10] ShareHardwareId reply {"success":true}
+[Debug | 8:03:34 AM | 10] job.respond "ok"
+[Debug | 8:03:34 AM | 11] Disabling saving of recorder settings file
+[Info | 8:03:34 AM | 11] Received settings
+[Debug | 8:03:34 AM | 11] Settings [scope:global]: Selected Audio Devices changed from [Auto] --> [Auto]
+[Debug | 8:03:34 AM | 12] [Scope] [08:03:34.232647] [0027AC] Not enumerating virtual video capture devices
+[Info | 8:03:34 AM | 4] Sending available web cam devices {"availableDevices":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selectedDevice":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}
+[Debug | 8:03:34 AM | 10] SendAvailableWebCamDevices reply {"overlay":{"position":{"index":1,"value":"Top Right"}},"device":{"options":[{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}],"selected":{"id":"\\\\?\\usb#vid_0bda&pid_5686&mi_00#6&153a3df0&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\\global","label":"Integrated Webcam","value":"Integrated Webcam","type":"hcam"}}}
+[Warning | 8:03:34 AM | 11] No command for set.webcam.device
+[Info | 8:03:34 AM | 11] Sending Bitrate Setting
+[Info | 8:03:34 AM | 16] SendBitrateSetting reply "ok"
+[Warning | 8:03:34 AM | 11] No command for set.soundalerts
+[Warning | 8:03:34 AM | 11] No command for set.bookmarksoundalerts
+[Warning | 8:03:34 AM | 11] No command for set.autoUploadState
+[Warning | 8:03:34 AM | 11] No command for set.autoUpload
+[Debug | 8:03:34 AM | 11] Settings [scope:global]: Voice Clipping Assistant Names changed from [Medal] --> [Medal]
+[Warning | 8:03:34 AM | 11] No command for set.holdToRecordEnabled
+[Warning | 8:03:34 AM | 11] No command for set.icymisoundalerts
+[Debug | 8:03:34 AM | 11] Settings [scope:various]: ICYMI Event Settings changed (multi-category update)
+[Warning | 8:03:34 AM | 11] No command for set.overlayCurrentInjectedMode
+[Warning | 8:03:34 AM | 11] No command for set.advancedOverlayEnabled
+[Debug | 8:03:34 AM | 11] Settings [scope:global]: Codec changed from  --> <null>
+[Info | 8:03:34 AM | 11] Windows Game Mode disabled.
+[Debug | 8:03:34 AM | 11] Settings [scope:global]: Concurrent Output Modes changed from False --> True
+[Info | 8:03:34 AM | 11] [ESM Event] - ConfigChanged
+[Debug | 8:03:34 AM | 11] Config change: RecordingModes (Global), VideoEncoderProperties (Global), AudioInputLayout (Global), VoiceClippingProperties (Global), ICYMIEventSettings (Global)
+[Debug | 8:03:34 AM | 11] Enabling saving of recorder settings file
+[Debug | 8:03:34 AM | 20] [EventProcessor] [->] ConfigChanged
+[Debug | 8:03:34 AM | 20] Handling config change while waiting to select target: RecordingModes (Global), VideoEncoderProperties (Global), AudioInputLayout (Global), VoiceClippingProperties (Global), ICYMIEventSettings (Global)
+[Debug | 8:03:34 AM | 11] Saved recorder settings file after re-enable
+[Debug | 8:03:34 AM | 20] [EventProcessor] [<-] ConfigChanged ElapsedTime: 47ms
+[Info | 8:03:34 AM | 11] job.respond 2f184f61-1332-479f-a4de-eacc571bdf6e
+[Debug | 8:03:34 AM | 11] Executing Request: get.availableMicDevices
+[Debug | 8:03:34 AM | 10] job.respond "ok"
+[Info | 8:03:34 AM | 11] Sending available mic devices Microphone (2- High Definition Audio Device)
+[Info | 8:03:34 AM | 11] job.respond e451449c-296e-4551-9dae-348cdc00c071
+[Debug | 8:03:34 AM | 11] Executing Request: get.availableAudioDevices
+[Debug | 8:03:34 AM | 16] SendAvailableMicDevices reply {"success":true}
+[Debug | 8:03:34 AM | 16] job.respond "ok"
+[Info | 8:03:34 AM | 11] Sending available audio devices Speakers (2- High Definition Audio Device)
+[Info | 8:03:34 AM | 11] job.respond 7abacffa-5b62-404b-b3aa-429763b81648
+[Debug | 8:03:34 AM | 11] Executing Request: get.micAudioDevice
+[Debug | 8:03:34 AM | 10] SendAvailableAudioDevices reply {"success":true}
+[Debug | 8:03:34 AM | 10] job.respond "ok"
+[Debug | 8:03:34 AM | 12] [Scope] [08:03:34.890044] [002F2C] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Info | 8:03:34 AM | 11] Sending selected mic device Auto
+[Info | 8:03:34 AM | 11] job.respond 00c7294b-f188-41cc-808a-84aee9f83ea8
+[Debug | 8:03:34 AM | 11] Executing Request: get.gameSoundAudioDevice
+[Debug | 8:03:34 AM | 12] [Scope] [08:03:34.905334] [002F2C] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 8:03:34 AM | 16] job.respond "ok"
+[Debug | 8:03:34 AM | 16] SendSelectedMicDevice reply {"success":true}
+[Info | 8:03:34 AM | 11] Sending selected audio output devices Auto
+[Info | 8:03:34 AM | 11] job.respond 347bad26-ca89-4131-b05b-e056c6e8714b
+[Debug | 8:03:34 AM | 11] Executing Request: get.GAODisabledList
+[Warning | 8:03:34 AM | 11] No command for get.GAODisabledList
+[Info | 8:03:34 AM | 11] job.respond 4a038066-4dc6-4977-9352-5514a4f6055a
+[Debug | 8:03:34 AM | 10] SendSelectedAudioDevices reply {"success":true}
+[Debug | 8:03:34 AM | 11] Executing Request: get.gamePluginsInstalled
+[Debug | 8:03:34 AM | 10] job.respond "ok"
+[Debug | 8:03:34 AM | 11] 1 logs of- job.respond "ok"
+[Info | 8:03:34 AM | 11] [GameFilePaths] Error grabbing game file path from libraryfolders.vdf: Value cannot be null.
+Parameter name: path1
+[Info | 8:03:34 AM | 11] job.respond 46b4ddd0-34ba-4ae6-9a7d-b22672a6c3a3
+[Debug | 8:03:34 AM | 11] Executing Request: set.jwt
+[Debug | 8:03:34 AM | 10] ShareGamePluginsInstalled reply {"success":true}
+[Debug | 8:03:34 AM | 10] job.respond "ok"
+[Debug | 8:03:34 AM | 11] Settings [scope:global]: JWT changed from <hidden> --> <hidden>
+[Info | 8:03:34 AM | 11] JWT validation is successful
+[Info | 8:03:34 AM | 11] job.respond 5886789d-de07-4e32-afed-a60bd312a20c
+[Debug | 8:03:35 AM | 11] PollDesktopJobQueue reply [{"uuid":"3d31d7d1-da42-4d16-a0b6-5519fd896e28","body":null,"action":"get.hardwareId"},{"uuid":"2f184f61-1332-479f-a4de-eacc571bdf6e","body":"<trimmed>","action":"set.allSettings"},{"uuid":"e451449c-296e-4551-9dae-348cdc00c071","body":null,"action":"get.availableMicDevices"},{"uuid":"7abacffa-5b62-404b-b3aa-429763b81648","body":null,"action":"get.availableAudioDevices"},{"uuid":"00c7294b-f188-41cc-808a-84aee9f83ea8","body":null,"action":"get.micAudioDevice"},{"uuid":"347bad26-ca89-4131-b05b-e056c6e8714b","body":null,"action":"get.gameSoundAudioDevice"},{"uuid":"4a038066-4dc6-4977-9352-5514a4f6055a","body":null,"action":"get.GAODisabledList"},{"uuid":"46b4ddd0-34ba-4ae6-9a7d-b22672a6c3a3","body":null,"action":"get.gamePluginsInstalled"},{"uuid":"5886789d-de07-4e32-afed-a60bd312a20c","body":{"jwt":"eyJhbGciOiJFUzI1NiJ9.eyJhdWQiOlsibWVkYWwtcmVjb3JkZXIiXSwiY25mIjp7ImNydCI6Ii0tLS0tQkVHSU4gQ0VSVElGSUNBVEUtLS0tLVxuTUlJQk9UQ0IzNkFEQWdFQ0FnZzQzL0swY2tkKzRqQUtCZ2dxaGtqT1BRUURBakFiTVJrd0Z3WURWUVFEREJCb1xuZEhSd2N6b3ZMMjFsWkdGc0xuUjJNQjRYRFRJMU1USXlNVEV6TXpVeE0xb1hEVEkyTURFd05ERXpNelV4TTFvd1xuS2pFb01DWUdBMVVFQXd3ZlNsZFVJSE5wWjI1bGNpQm1iM0lnYUhSMGNITTZMeTl0WldSaGJDNTBkakJaTUJNR1xuQnlxR1NNNDlBZ0VHQ0NxR1NNNDlBd0VIQTBJQUJGSWVTL2tEOXpuMVZjOXhLSDVIWXlRN1d4c05NSldpRHd2UVxuT0JRMld5dnY1dEQreXUvc0RZUmg5M1Y2MFhBejVqOGFWdXVWTlBhL0JIZTA1ZDJ4Nlp3d0NnWUlLb1pJemowRVxuQXdJRFNRQXdSZ0loQVB4Y2tBZC9zR2tnT3pCZmZkQi9haERGc2REY3NqLzlXeWh6UXJpS1ZkN3NBaUVBaXFOaFxuOEdWU2d0dCs0NHZmNHVyaGRYOTBFUlg1NVVPeFdxQXhzL29zMzA0PVxuLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLSJ9LCJjYXBhYmlsaXRpZXMiOnsidXBsb2FkZWRDb250ZW50TWF4RHVyYXRpb25TZWNvbmRzIjo2MDAsInVwbG9hZGVkQ29udGVudE1heFJlc29sdXRpb24iOjE5MjAsInVwbG9hZGVkQ29udGVudE1heEZyYW1lUmF0ZSI6NjAsImFuaW1hdGVkVXNlclRodW1ibmFpbCI6ZmFsc2UsImhhc1RpZXIxU3Vic2NyaWJlclJvbGUiOmZhbHNlLCJoYXNUaWVyMlN1YnNjcmliZXJSb2xlIjpmYWxzZSwiaGFzVGllcjFGb3VuZGVyUm9sZSI6ZmFsc2UsImhhc1RpZXIyRm91bmRlclJvbGUiOmZhbHNlLCJoYXNWZXJpZmllZFJvbGUiOmZhbHNlLCJoYXNDcmVhdG9yU3VwcG9ydGVyUm9sZSI6ZmFsc2UsImhhc1RpZXIxRGlzY29yZFN1YnNjcmliZXJSb2xlIjpmYWxzZSwiaGFzVGllcjJEaXNjb3JkU3Vic2NyaWJlclJvbGUiOmZhbHNlLCJoYXNUaWVyMURpc2NvcmRGb3VuZGVyUm9sZSI6ZmFsc2UsImhhc1RpZXIyRGlzY29yZEZvdW5kZXJSb2xlIjpmYWxzZSwid2F0ZXJtYXJrRGlzYWJsZWFibGUiOmZhbHNlLCJkb3dubG9hZFdpdGhvdXRXYXRlcm1hcmsiOmZhbHNlLCJwcmlvcml0eUNoYXRTdXBwb3J0IjpmYWxzZSwiYXV0b1VwbG9hZHMiOmZhbHNlLCJjbG91ZFN5bmMiOmZhbHNlLCJ2aWV3Q29udGVudFZpZXdlcnMiOnRydWUsInNjcmVlblJlY29yZGluZyI6dHJ1ZSwidXBsb2FkU2NyZWVuUmVjb3JkaW5ncyI6dHJ1ZSwiY2FuUmVjb3JkIjp0cnVlLCJza2lwQWRzIjpmYWxzZSwidXBsb2FkSW1wb3J0ZWRDbGlwcyI6dHJ1ZSwidXNlUHJlbWl1bUljb25zIjpmYWxzZSwiY3VzdG9tQ2xpcFNvdW5kcyI6ZmFsc2V9LCJjbGllbnRfaWQiOiJOamo3dW91VE1HL1JYUjlyQStoSXhpTGs2MXdSdFdjYlJQbjdnRTZ6YkFBPSIsImlzcyI6Imh0dHBzOi8vbWVkYWwudHYiLCJzdWIiOiJ1c2VyOjQ5NTIzODk1NCIsImlhdCI6MTc2NjM2NTQxMiwiZXhwIjoxNzY2OTcwMjEyfQ.UGI4BY3ZRd6wX4gQxT_lTSNwH5r6eznx-53j7uHznJjecrsRe4P0r2JBsQTENFQLCl-NEwMc0rw-oAk-bc2PXg"},"action":"set.jwt"}]
+[Debug | 8:03:35 AM | 11] job.respond "ok"
+[Debug | 8:03:35 AM | 8] Hardware collection completed in 3618.310ms
+[Debug | 8:03:35 AM | 8] {"GPU":[{"Name":"Intel(R) HD Graphics 520","VideoProcessor":"Intel(R) HD Graphics 520","AdapterDACType":"Internal","InstalledDisplayDrivers":"C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igdumdim64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd10iumd64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd10iumd64.dll,C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_d0b39b11619fd0c4\\igd12umd64.dll","AdapterRAM":"1.0 GB","AdapterRAMBytes":"1073741824","DriverVersion":"101.1338","Vendor":"Intel"}],"HardDrives":[{"Name":"Drive C:\\","Drive type":"Fixed","Volume label":"","File system":"NTFS","Available space to current user":"65.1 GB","Total available space":"65.1 GB","Total size of drive":"118.6 GB","Root directory":"C:\\","MediaType":"SSD"}],"CPU":[{"Name":"Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz","DeviceID":"CPU0","Manufacturer":"GenuineIntel","CurrentClockSpeed":"2401","Caption":"Intel64 Family 6 Model 78 Stepping 3","NumberOfCores":"2","NumberOfEnabledCore":"2","NumberOfLogicalProcessors":"4","Architecture":"x64","Family":"205","ProcessorType":"Central Processor","AddressWidth":"64","MaxClockSpeed":"2401 MHz","InstructionSet":"AVX2"}],"Memory":[{"Capacity":"4096","Manufacturer":"Samsung","PartNumber":"M471A5244CB0-CRC","Speed":"2133","MemoryType":"Unknown"},{"Capacity":"4096","Manufacturer":"Samsung","PartNumber":"M471A5244CB0-CRC","Speed":"2133","MemoryType":"Unknown"}],"OS":[{"Caption":"Microsoft Windows 10 Pro","WindowsDirectory":"C:\\Windows","ProductType":"1","SystemDirectory":"C:\\Windows\\system32","CountryCode":"1","CurrentTimeZone":"420","Locale":"0409","EncryptionLevel":"256","OSArchitecture":"64-bit","OSLanguage":"1033","OSType":"18","Version":"10.0.19045","HAGSEnabled":"False"}],"Monitors":[{"Name":"","BitsPerPixel":"32","ScreenWidth":"1366","ScreenHeight":"768","Primary":"True","AspectRatio":"683:384","Diagonal":"14"}],"Sound":[{"Name":"Intel(R) Display Audio","ProductName":"Intel(R) Display Audio","DeviceID":"HDAUDIO\\FUNC_01&VEN_8086&DEV_2809&SUBSYS_80860101&REV_1000\\4&2D49E74E&0&0201","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"},{"Name":"High Definition Audio Device","ProductName":"High Definition Audio Device","DeviceID":"HDAUDIO\\FUNC_01&VEN_10EC&DEV_0293&SUBSYS_102806DE&REV_1000\\4&2D49E74E&0&0001","PowerManagementSupported":"False","Status":"OK","StatusInfo":"3"}],"Motherboard":[{"Name":"Base Board","Model":"null","Manufacturer":"Dell Inc.","SlotLayout":"null","Product":"0P88J9"}],"Keyboard":[{"Name":"Standard PS/2 Keyboard"}],"Mouse":[{"Name":"Dell Touchpad","Manufacturer":"ALPSALPINE"},{"Name":"USB Input Device","Manufacturer":"(Standard system devices)"}],"Controllers":[],"Encoder":[{"Name":"GPU"}],"Battery":[{"Present":"True"}]}
+[Info | 8:03:35 AM | 8] Sending hardware info
+[Debug | 8:03:35 AM | 8] SendHardwareInfo reply {"success":true}
+[Debug | 8:04:02 AM | 8] Checking window:  (131720, ApplicationFrameTitleBarWindow)
+[Debug | 8:04:02 AM | 8] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 8:04:03 AM | 8] Checking window:  (131718, ApplicationFrameInputSinkWindow)
+[Debug | 8:04:03 AM | 8] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Info | 8:08:33 AM | 8] Queue processing running. Events processed: 4
+[Info | 8:18:32 AM | 37] 1 logs of- Queue processing running. Events processed: 4
+[Info | 8:18:32 AM | 37] Starting periodic game DB update check
+[Info | 8:18:32 AM | 37] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:18:32 AM | 37] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 8:18:32 AM | 37] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 8:18:32 AM | 37] Periodic game DB update check: no update available
+[Info | 8:18:33 AM | 39] Queue processing running. Events processed: 4
+[Info | 8:32:22 AM | 16] 2 logs of- Queue processing running. Events processed: 4
+[Debug | 8:32:22 AM | 16] Checking window:  (197228, ApplicationFrameTitleBarWindow)
+[Debug | 8:32:22 AM | 16] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 8:32:22 AM | 16] Checking window:  (197216, ApplicationFrameInputSinkWindow)
+[Debug | 8:32:22 AM | 16] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Info | 8:33:32 AM | 37] Starting periodic game DB update check
+[Info | 8:33:32 AM | 37] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:33:32 AM | 37] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 8:33:32 AM | 37] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 8:33:32 AM | 37] Periodic game DB update check: no update available
+[Info | 8:33:33 AM | 23] Queue processing running. Events processed: 4
+[Info | 8:48:32 AM | 58] 2 logs of- Queue processing running. Events processed: 4
+[Info | 8:48:32 AM | 58] Starting periodic game DB update check
+[Info | 8:48:32 AM | 58] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 8:48:32 AM | 58] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 8:48:32 AM | 58] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 8:48:32 AM | 58] Periodic game DB update check: no update available
+[Info | 8:48:34 AM | 58] Queue processing running. Events processed: 4
+[Debug | 8:49:15 AM | 16] Checking window:  (197290, Intermediate D3D Window)
+[Debug | 8:49:15 AM | 16] Checking window under process chrome against 0 games with LTs 
+[Debug | 8:49:20 AM | 16] Checking window:  (131772, Intermediate D3D Window)
+[Debug | 8:49:20 AM | 16] Checking window under process chrome against 0 games with LTs 
+[Debug | 8:52:16 AM | 39] Checking window:  (393822, Chrome_WidgetWin_1)
+[Debug | 8:52:16 AM | 39] Checking window under process chrome against 0 games with LTs 
+[Info | 8:53:34 AM | 39] Queue processing running. Events processed: 4
+[Info | 9:03:25 AM | 33] 1 logs of- Queue processing running. Events processed: 4
+[Info | 9:03:25 AM | 33] [DynamicConfig] Downloaded and updated. modifiedTime: 11/13/2025 5:09:40 PM ETag: "39de6b85882ca79c8507b8e2f22727d2"
+[Info | 9:03:32 AM | 29] Starting periodic game DB update check
+[Info | 9:03:32 AM | 29] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:03:32 AM | 29] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 9:03:32 AM | 29] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 9:03:32 AM | 29] Periodic game DB update check: no update available
+[Info | 9:03:34 AM | 29] Queue processing running. Events processed: 4
+[Info | 9:13:08 AM | 16] 1 logs of- Queue processing running. Events processed: 4
+[Debug | 9:13:08 AM | 16] Checking window:  (328408, Chrome_WidgetWin_1)
+[Debug | 9:13:08 AM | 16] Checking window under process chrome against 0 games with LTs 
+[Info | 9:13:34 AM | 16] Queue processing running. Events processed: 4
+[Info | 9:18:32 AM | 16] Starting periodic game DB update check
+[Info | 9:18:32 AM | 16] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:18:32 AM | 16] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 9:18:32 AM | 16] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 9:18:32 AM | 16] Periodic game DB update check: no update available
+[Info | 9:18:34 AM | 16] Queue processing running. Events processed: 4
+[Info | 9:33:32 AM | 51] 2 logs of- Queue processing running. Events processed: 4
+[Info | 9:33:32 AM | 51] Starting periodic game DB update check
+[Info | 9:33:32 AM | 51] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:33:32 AM | 51] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 9:33:32 AM | 51] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 9:33:32 AM | 51] Periodic game DB update check: no update available
+[Info | 9:33:35 AM | 51] Queue processing running. Events processed: 4
+[Info | 9:48:32 AM | 24] 2 logs of- Queue processing running. Events processed: 4
+[Info | 9:48:32 AM | 24] Starting periodic game DB update check
+[Info | 9:48:32 AM | 24] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 9:48:32 AM | 24] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 9:48:32 AM | 24] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 9:48:32 AM | 24] Periodic game DB update check: no update available
+[Info | 9:48:35 AM | 66] Queue processing running. Events processed: 4
+[Info | 10:03:25 AM | 10] 2 logs of- Queue processing running. Events processed: 4
+[Info | 10:03:25 AM | 10] [DynamicConfig] Not modified — using cached config.
+[Info | 10:03:32 AM | 16] Starting periodic game DB update check
+[Info | 10:03:32 AM | 16] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:03:32 AM | 16] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 10:03:32 AM | 16] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 10:03:32 AM | 16] Periodic game DB update check: no update available
+[Info | 10:03:35 AM | 66] Queue processing running. Events processed: 4
+[Debug | 10:06:52 AM | 66] Checking window:  (1114160, Chrome_WidgetWin_1)
+[Debug | 10:06:52 AM | 66] Checking window under process chrome against 0 games with LTs 
+[Info | 10:08:35 AM | 16] Queue processing running. Events processed: 4
+[Debug | 10:09:12 AM | 16] Checking window:  (393678, Chrome_WidgetWin_1)
+[Debug | 10:09:12 AM | 16] Checking window under process chrome against 0 games with LTs 
+[Info | 10:13:36 AM | 16] Queue processing running. Events processed: 4
+[Info | 10:18:32 AM | 59] Starting periodic game DB update check
+[Info | 10:18:32 AM | 59] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:18:32 AM | 59] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 10:18:32 AM | 59] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 10:18:32 AM | 59] Periodic game DB update check: no update available
+[Info | 10:18:36 AM | 16] Queue processing running. Events processed: 4
+[Info | 10:33:32 AM | 16] 2 logs of- Queue processing running. Events processed: 4
+[Info | 10:33:32 AM | 16] Starting periodic game DB update check
+[Info | 10:33:32 AM | 16] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:33:32 AM | 16] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 10:33:32 AM | 16] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 10:33:32 AM | 16] Periodic game DB update check: no update available
+[Info | 10:33:36 AM | 16] Queue processing running. Events processed: 4
+[Debug | 10:34:23 AM | 59] Checking window:  (1311636, Chrome_WidgetWin_1)
+[Debug | 10:34:23 AM | 59] Checking window under process chrome against 0 games with LTs 
+[Info | 10:38:36 AM | 67] Queue processing running. Events processed: 4
+[Info | 10:45:26 AM | 16] 1 logs of- Queue processing running. Events processed: 4
+[Debug | 10:45:26 AM | 16] Checking window:  (853046, Chrome_WidgetWin_1)
+[Debug | 10:45:26 AM | 16] Checking window under process chrome against 0 games with LTs 
+[Info | 10:48:32 AM | 67] Starting periodic game DB update check
+[Info | 10:48:32 AM | 67] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 10:48:32 AM | 67] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 10:48:32 AM | 67] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 10:48:32 AM | 67] Periodic game DB update check: no update available
+[Info | 10:48:36 AM | 66] Queue processing running. Events processed: 4
+[Debug | 10:51:24 AM | 67] Checking window:  (262782, ApplicationFrameTitleBarWindow)
+[Debug | 10:51:24 AM | 67] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 10:51:24 AM | 67] Checking window:  (197244, ApplicationFrameInputSinkWindow)
+[Debug | 10:51:24 AM | 67] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Debug | 10:52:04 AM | 26] Checking window: Roblox (262780, WINDOWSCLIENT)
+[Debug | 10:52:04 AM | 26] Checking window under process RobloxPlayerBeta against 1 games with LTs 1
+[Info | 10:52:04 AM | 26] Game Found Type ProcessClass: Roblox
+[Info | 10:52:04 AM | 26] Process name found RobloxPlayerBeta | Caption | Roblox | and class | WINDOWSCLIENT | Detect all Games | False
+[Info | 10:52:04 AM | 26] Adding game to active games. State: 0 0 0
+[Info | 10:52:04 AM | 26] Creating Target process
+[Info | 10:52:04 AM | 26] Checking if game process is elevated
+[Info | 10:52:04 AM | 26] Setting up window hooks for game window
+[Debug | 10:52:04 AM | 8] Window thread message loop starting: Window Hooks for Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, RobloxPlayerBeta[11372]]
+[Info | 10:52:04 AM | 8] Set up window hooks for window handle 262780
+[Info | 10:52:04 AM | 26] Acquiring InputManagerHandle
+[Info | 10:52:04 AM | 26] Starting InputManager.
+[Info | 10:52:04 AM | 26] Check for input devices
+[Debug | 10:52:04 AM | 12] [Scope] [10:52:04.885351] [000230] pipeline starting to process user actions
+[Info | 10:52:04 AM | 26] InputManager started.
+[Debug | 10:52:04 AM | 12] [Scope] [10:52:04.915541] [002894] starting pipeline
+[Info | 10:52:04 AM | 26] [RobloxRotatingLogListener] Detected Roblox version from log file: 702.494.7021504
+[Info | 10:52:04 AM | 26] Started monitoring log file at C:\Users\Admin\AppData\Local\Roblox\logs\0.702.494.7021504_20251222T035151Z_Player_730E6_last.log
+[Debug | 10:52:05 AM | 26] Initialized customization for 1e2Ad6EOaE (Roblox)
+[Info | 10:52:05 AM | 26] Added game to active games
+[Info | 10:52:05 AM | 26] Using electron overlay.
+[Info | 10:52:05 AM | 26] Starting Electron overlay for Roblox
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.015626] [002894] started raw input capture backend
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.015693] [002894] all pipeline components started
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.015700] [002894] started input capture
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.015701] [002894] pipeline start issued
+[Info | 10:52:05 AM | 26] Sending electron overlay toggle injected mode: False
+[Info | 10:52:05 AM | 26] Sending electron overlay location: size 1382x744 position -8,-8
+[Info | 10:52:05 AM | 40] InputManager: regenerating trigger inputs for Roblox
+[Info | 10:52:05 AM | 26] [Game Status]: game/started - Roblox[1e2Ad6EOaE]
+[Info | 10:52:05 AM | 44] SendOverlayToggleInjectedMode reply "ok" after 47.9ms
+[Info | 10:52:05 AM | 44] Average response time: 47.9ms (1 measures)
+[Info | 10:52:05 AM | 54] SendOverlaySize reply "ok" after 40.9ms
+[Info | 10:52:05 AM | 54] Average response time: 44.4ms (2 measures)
+[Info | 10:52:05 AM | 40] Updated hotkeys for Roblox, now have 9 hotkeys configured
+[Debug | 10:52:05 AM | 65] Executing Request: set.toggleBroadcast
+[Info | 10:52:05 AM | 65] Toggle Broadcast - Enabled:False, Resolution:, Fps:0
+[Info | 10:52:05 AM | 65] job.respond baa0be30-20f6-48ac-bfd1-bae6f32f6557
+[Debug | 10:52:05 AM | 65] PollDesktopJobQueue reply [{"uuid":"baa0be30-20f6-48ac-bfd1-bae6f32f6557","body":{"enabled":false},"action":"set.toggleBroadcast"}]
+[Info | 10:52:05 AM | 26] New game window detected: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]]
+[Info | 10:52:05 AM | 26] [ESM Event] - ConsiderSwitchRecording
+[Debug | 10:52:05 AM | 20] [EventProcessor] [->] ConsiderSwitchRecording
+[Info | 10:52:05 AM | 20] [SelectTarget] Considering switching target while idle
+[Info | 10:52:05 AM | 26] Marking new game window as checked for tracking
+[Debug | 10:52:05 AM | 20] Considering recording with 0 hint targets and 0 avoid targets
+[Debug | 10:52:05 AM | 20] ~ Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]]
+[Debug | 10:52:05 AM | 54] job.respond "ok"
+[Debug | 10:52:05 AM | 20] ~     Score: 67126 (PreferredType, Focused)
+[Debug | 10:52:05 AM | 20] Selected target Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] (score 67126)
+[Info | 10:52:05 AM | 20] Going to attempt recording Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]]
+[Info | 10:52:05 AM | 20] [ESM Event] - AttemptRecording
+[Debug | 10:52:05 AM | 20] [EventProcessor] [<-] ConsiderSwitchRecording ElapsedTime: 23ms
+[Debug | 10:52:05 AM | 20] [EventProcessor] [->] AttemptRecording
+[Info | 10:52:05 AM | 20] ----[ESM State]: AttemptRecording----
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.314269] [000724] WinRT borderless support check: failed (IsBorderRequired not found)
+[Info | 10:52:05 AM | 20] [ESM Event] - StartRecording
+[Debug | 10:52:05 AM | 20] [EventProcessor] [<-] AttemptRecording ElapsedTime: 110ms
+[Debug | 10:52:05 AM | 20] [EventProcessor] [->] StartRecording
+[Info | 10:52:05 AM | 20] ----[ESM State]: Recording----
+[Debug | 10:52:05 AM | 20] Creating recording session for Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] using capture mode Window/DXGI Attempts: 1
+[Debug | 10:52:05 AM | 20] CreateConfig: using main LUID 45823, encode LUID 45823, codec SCOPE_VID_CODEC_H264 usage SCOPE_VENC_USAGE_REALTIME
+[Info | 10:52:05 AM | 20] COR: truncating resolution from 1337x720 to ensure even resolution for encoder support
+[Info | 10:52:05 AM | 20] COR: truncated resolution to 1336x720
+[Info | 10:52:05 AM | 20] Scaling up the bitrate to 10437500bps for larger resolution
+[Info | 10:52:05 AM | 20] Input resolution: 1382x744
+[Info | 10:52:05 AM | 20] Output resolution: 1336x720
+[Info | 10:52:05 AM | 20] Clearing current I/O settings
+[Info | 10:52:05 AM | 20] Updating audio configurations
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.451202] [000724] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.474653] [000724] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.496079] [000724] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Info | 10:52:05 AM | 20] RecordingSession using window capture: window 262780 using mode SCOPE_VCAP_WINDOW_MODE_DXGI
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.584850] [001A88] pipeline starting to process user actions
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.742848] [000724] Intel QS encoder initialised with MFX backend (lib MFX 2.11, driver MFX 1.35)
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.853726] [000724] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.857773] [000724] WASAPI capture device enum: found 1 devices, default: Microphone (2- High Definition Audio Device) ({0.0.1.00000000}.{ea61580d-b8d3-4b48-ac8c-c72f2fb25f88})
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.863075] [000724] WASAPI loopback device enum: found 1 devices, default: Speakers (2- High Definition Audio Device) ({0.0.0.00000000}.{514f9372-7f3b-4af1-860e-2d7f90f442d9})
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.863164] [000724] creating WASAPI capture for device Speakers (2- High Definition Audio Device); loopback aiming to use WASAPI events
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.869407] [000724] WASAPI device capture for Speakers (2- High Definition Audio Device) trying format Wave (PCM, float, 32-bit, interleaved), 48000Hz, 2ch
+[Info | 10:52:05 AM | 12] [Scope] [10:52:05.900711] [000724] created WASAPI capture for device Speakers (2- High Definition Audio Device); loopback client using WASAPI events
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.901959] [000724] WASAPI device capture for Speakers (2- High Definition Audio Device) using retrieved capture period of 10.000ms
+[Info | 10:52:05 AM | 12] [Scope] [10:52:05.901970] [000724]     format: Wave (PCM, float, 32-bit, interleaved), 2 channels, 48000Hz
+[Info | 10:52:05 AM | 20] Starting Medal Performance monitor.
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.960757] [000724] created FFMPEG muxer
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.961313] [000724] added video stream 0 () to FFMPEG muxer
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.962281] [000724] added audio stream 0 (All Audio) to FFMPEG muxer
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.962329] [000724] added audio stream 1 (Game) to FFMPEG muxer
+[Debug | 10:52:05 AM | 20] [ClipOutput] Target event detection type is enabled
+[Debug | 10:52:05 AM | 20] [ClipOutput] Post match event detection set to 'False', real time event detection set to 'True'
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.987459] [000724] buffer vbuf-639019975259858216 preallocated 25 chunks after 0.418ms
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.988542] [000724] buffer abuf0-639019975259858216 preallocated 8 chunks after 0.094ms
+[Debug | 10:52:05 AM | 12] [Scope] [10:52:05.988879] [000724] buffer abuf1-639019975259858216 preallocated 8 chunks after 0.104ms
+[Info | 10:52:05 AM | 20] Output modes: FullSessionOutput, ClipOutput
+[Debug | 10:52:05 AM | 20] [EventProcessor] [<-] StartRecording ElapsedTime: 671ms
+[Debug | 10:52:06 AM | 66] [HAGS] Status for Intel(R) HD Graphics 520 (45823): disabled (default disabled), driver support AlwaysOff, from D3DKMT/WDDM2.9
+[Debug | 10:52:06 AM | 66] Unable to set increase base priority privilege (likely not available for this user)
+[Info | 10:52:06 AM | 66] SetGPUPriority Result: Success, Priority: 5
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.036036] [001F10] starting pipeline
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.176014] [001F10] started input capture
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.176636] [001F10] started input capture
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.176683] [001F10] opening file C:\Medal\Clips\Roblox\MedalTVRoblox20251222105205959.mp4
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.177147] [001F10] opened file C:\Medal\Clips\Roblox\MedalTVRoblox20251222105205959.mp4
+[Info | 10:52:06 AM | 12] [Scope] [10:52:06.177371] [001F10] starting FFMPEG audio encoder
+[Info | 10:52:06 AM | 12] [Scope] [10:52:06.177419] [001F10] starting FFMPEG audio encoder
+[Info | 10:52:06 AM | 12] [Scope] [10:52:06.177495] [001F10] starting FFMPEG audio stream processor
+[Info | 10:52:06 AM | 12] [Scope] [10:52:06.177549] [001F10] starting WASAPI capture for device Speakers (2- High Definition Audio Device)
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.177566] [001F10] starting D2D video frame processor
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.177645] [001F10] starting Intel video encoder
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.177706] [001F10] starting DXGI window capture
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.177708] [001F10] pipeline start issued
+[Info | 10:52:06 AM | 66] Recording session starting
+[Info | 10:52:06 AM | 66] JWT validation is successful
+[Info | 10:52:06 AM | 66] Configuring voice clipping
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.292247] [000C94] muxer creating video stream with codec H.264
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.293074] [000C94] muxer creating audio stream with codec AAC
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.312304] [000C94] muxer creating audio stream with codec AAC
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.313930] [000C94] muxer start: entering loop
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.328544] [00283C] entering FFMPEG audio encoder loop
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.328554] [00283C] regenerating FFMPEG audio encoder
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.334998] [001594] entering FFMPEG audio encoder loop
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.335006] [001594] regenerating FFMPEG audio encoder
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.380717] [001104] entering Intel video encoder main encode loop
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.381822] [0016C4] WASAPI capture for Speakers (2- High Definition Audio Device) using WASAPI events
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.381883] [000F74] audio stream processor: generating filter graph for 1 input streams -> 2 output streams
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.389387] [002D34] entering D2D video processor main loop
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.389402] [002D34] regenerating D2D video frame processor (iteration 1)
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.389829] [00226C] entering DXGI capture main loop
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.389839] [00226C] DXGI capture regenerating
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.401391] [00226C] DXDeviceManager created DXDevice for adapter Intel(R) HD Graphics 520 (LUID 45823) with usage 1
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.401622] [00226C] creating DXGI screen for output @ 0,0 + 1366,768 on LUID 45823
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.402460] [00226C] DXGI screen output's device is 0x16c7b08c3e8 (LUID 45823), in-use device is 0x16c7b08c3e8 (LUID 45823)
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.403576] [00226C] DXGI screen using texture format 87
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.403603] [00226C] DXGI capture switched to monitor 0x10001 on LUID 45823 (1366x768 with bounds [0,0,1366,768])
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.414359] [0016C4] entering WASAPI capture loop for loopback device Speakers (2- High Definition Audio Device)
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.414402] [0016C4] WASAPI device capture: using source timestamps for Speakers (2- High Definition Audio Device) (time diff: 0.015646s)
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.434026] [000F74] audio stream processor: generated and configured filter graph
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.434042] [000F74] audio stream processor: output stream 0 initial time base is 1/48000
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.434050] [000F74] audio stream processor: output stream 1 initial time base is 1/48000
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.434067] [000F74] all pipeline components started
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.441184] [00226C] DXGI capture using source timestamps (time diff: 0.000263s)
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.518869] [000C94] muxer start: got keyframe from audio stream 0 at time 237045.315979, now at 1/3 streams
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.518881] [000C94] muxer start: got keyframe from audio stream 1 at time 237045.315979, now at 2/3 streams
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.538455] [000C94] muxer start: got keyframe from video stream 0 at time 237045.342756, now at 3/3 streams
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.538466] [000C94] muxer start: using 237045.342756 as zero time
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.538555] [000C94] muxer using hybrid fragmented MP4
+[Debug | 10:52:06 AM | 12] [Scope] [10:52:06.538558] [000C94] muxer writing file header
+[Debug | 10:52:08 AM | 12] [Scope] [10:52:08.400774] [00226C] pipeline event fired: vcap.regen by vcap.DXGIWindowCapture[vcap]
+[Info | 10:52:11 AM | 55] Recording session started successfully
+[Info | 10:52:11 AM | 55] Sending electron overlay location: size 1382x744 position -8,-8
+[Info | 10:52:11 AM | 55] Sending electron overlay show: SessionModeStart
+[Info | 10:52:11 AM | 55] [DesktopConnection] SendOverlayShow request: OverlayPayload: { type: SessionModeStart, length: 0, categoryId: 1e2Ad6EOaE }
+[Info | 10:52:11 AM | 55] [Game Status]: capture/started - Roblox[1e2Ad6EOaE]
+[Info | 10:52:11 AM | 55] [GameState] CategoryId updated to 1e2Ad6EOaE, resending game state to backend.
+[Info | 10:52:11 AM | 55] [GameState] Timer started
+[Debug | 10:52:11 AM | 66] [OpenVR] Initialize failed: OpenVR.Init failed: Init_PathRegistryNotFound
+[Info | 10:52:11 AM | 55] [Roblox GameJoinAggregator] Incomplete - jobId=e9c9909f-1c62-4654-b9e3-44fe2437aa63, placeId=16279732176, universeId=-, userId=-
+[Info | 10:52:11 AM | 55] [Roblox GameJoinAggregator] Complete - jobId=e9c9909f-1c62-4654-b9e3-44fe2437aa63, placeId=16279732176, universeId=5617259335, userId=4764959866
+[Info | 10:52:11 AM | 65] SendOverlayShow reply "ok" after 203.1ms
+[Info | 10:52:11 AM | 65] Average response time: 97.3ms (3 measures)
+[Info | 10:52:13 AM | 55] Initial scan complete
+[Info | 10:52:16 AM | 54] [RobloxMatchPoster] Started Roblox subgame "Universalis Remastered [BETA]"
+[Info | 10:52:16 AM | 54] [GameState] Contexts updated to 5617259335, 16279732176, e9c9909f-1c62-4654-b9e3-44fe2437aa63, resending game state to backend.
+[Debug | 10:52:16 AM | 54] Subgame started reply "ok"
+[Info | 10:52:16 AM | 54] Post Match Info: {"categoryId":"1e2Ad6EOaE","server":{"externalId":"e9c9909f-1c62-4654-b9e3-44fe2437aa63","name":"Universalis Remastered [BETA]","metadata":null},"match":null,"player":{"externalId":"4764959866","name":"AndyTheDeveloper","externalProvider":null,"metadata":null,"matchMetadata":null},"subgame":{"externalId":"5617259335","name":"Universalis Remastered [BETA]","metadata":{"joinUrl":"https://www.roblox.com/games/16279732176"}},"otherPlayers":null,"metadata":{"placeId":"16279732176","universeId":"5617259335","subgameId":"5617259335","subgameName":"Universalis Remastered [BETA]","playerCount":232}}
+[Info | 10:52:17 AM | 55] Recording session target focus duration: 8.0718481s
+[Info | 10:52:17 AM | 65] PostMatch succeeded: {"gameServerId":"3QEmXSyyLa6V0B","matchId":"5W7D91WQDIER-H","subgameId":"QojRE66YLWX4U"}
+[Warning | 10:52:20 AM | 55] Socket error during desktop request (timed out)
+[Debug | 10:52:20 AM | 55] game/started reply 
+[Info | 10:52:20 AM | 65] SendOverlaySize reply "ok" after 8931.9ms
+[Info | 10:52:20 AM | 65] Average response time: 2306.0ms (4 measures)
+[Debug | 10:52:20 AM | 54] capture/started reply {}
+[Debug | 10:52:20 AM | 54] StartRecordingSession reply {"uuid":"52e7f0b7-3e5a-4b85-8b06-1c5f88453b6e","contentId":"lKVHAi8aQu3Jh_Tya"}
+[Debug | 10:52:24 AM | 53] Executing Request: set.overlayCurrentInjectedMode
+[Warning | 10:52:24 AM | 53] No command for set.overlayCurrentInjectedMode
+[Info | 10:52:24 AM | 53] job.respond d537492f-8da2-4614-833a-4197a71d0c14
+[Debug | 10:52:24 AM | 53] PollDesktopJobQueue reply [{"uuid":"d537492f-8da2-4614-833a-4197a71d0c14","body":{"enabled":0},"action":"set.overlayCurrentInjectedMode"}]
+[Debug | 10:52:24 AM | 53] job.respond "ok"
+[Info | 10:52:44 AM | 55] [GameState] Contexts updated to , resending game state to backend.
+[Info | 10:52:44 AM | 55] 1 logs of- [GameState] Contexts updated to , resending game state to backend.
+[Info | 10:52:44 AM | 55] [Roblox GameJoinAggregator] Incomplete - jobId=c9a426c1-7334-4daa-aebb-3b5c4da218a5, placeId=16279781915, universeId=-, userId=-
+[Info | 10:52:44 AM | 55] [Roblox GameJoinAggregator] Complete - jobId=c9a426c1-7334-4daa-aebb-3b5c4da218a5, placeId=16279781915, universeId=5617259335, userId=4764959866
+[Debug | 10:52:44 AM | 44] Subgame ended reply "ok"
+[Debug | 10:52:45 AM | 33] 1 logs of- Subgame ended reply "ok"
+[Info | 10:52:45 AM | 33] [GameState] Skipping duplicate state send in queue (state unchanged, 0.0s since last send)
+[Info | 10:52:50 AM | 33] [RobloxMatchPoster] Started Roblox subgame "Universalis Remastered [BETA]"
+[Info | 10:52:50 AM | 33] [GameState] Contexts updated to 5617259335, 16279781915, c9a426c1-7334-4daa-aebb-3b5c4da218a5, resending game state to backend.
+[Debug | 10:52:50 AM | 53] Subgame started reply "ok"
+[Info | 10:52:50 AM | 53] Post Match Info: {"categoryId":"1e2Ad6EOaE","server":{"externalId":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","name":"Universalis Remastered [BETA]","metadata":null},"match":null,"player":{"externalId":"4764959866","name":"AndyTheDeveloper","externalProvider":null,"metadata":null,"matchMetadata":null},"subgame":{"externalId":"5617259335","name":"Universalis Remastered [BETA]","metadata":{"joinUrl":"https://www.roblox.com/games/16279781915"}},"otherPlayers":null,"metadata":{"placeId":"16279781915","universeId":"5617259335","subgameId":"5617259335","subgameName":"Universalis Remastered [BETA]","playerCount":232}}
+[Info | 10:52:50 AM | 53] PostMatch succeeded: {"gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"}
+[Info | 10:52:57 AM | 55] Input action detected: bookmark
+[Info | 10:52:57 AM | 55] [ESM Event] - SaveBookmark
+[Debug | 10:52:57 AM | 20] [EventProcessor] [->] SaveBookmark
+[Info | 10:52:57 AM | 55] Input action detected: clip;length=300
+[Info | 10:52:57 AM | 55] [ESM Event] - SaveClip
+[Info | 10:52:58 AM | 20] Sending electron overlay location: size 1382x744 position -8,-8
+[Info | 10:52:58 AM | 20] Sending electron overlay show: BookmarkSaved
+[Info | 10:52:58 AM | 20] [DesktopConnection] SendOverlayShow request: OverlayPayload: { type: BookmarkSaved, length: 0, categoryId:  }
+[Info | 10:52:58 AM | 20] Tag: RobloxGameName = Universalis Remastered [BETA]
+[Info | 10:52:58 AM | 20] Data: RobloxVersion = 702.494.7021504
+[Info | 10:52:58 AM | 20] Data: game_id = c9a426c1-7334-4daa-aebb-3b5c4da218a5
+[Info | 10:52:58 AM | 20] Data: RobloxPlaceId = 16279781915
+[Info | 10:52:58 AM | 20] Data: RobloxUniverseId = 5617259335
+[Info | 10:52:58 AM | 20] Data: joinUrl = https://www.roblox.com/games/16279781915
+[Info | 10:52:58 AM | 20] Data: gameServerId = 3QEMcVoCfQ_AgR
+[Info | 10:52:58 AM | 20] Data: matchId = 5W7EDX6PVu8qxG
+[Info | 10:52:58 AM | 20] Data: subgameId = QojRE66YLWX4U
+[Info | 10:52:58 AM | 20] Input FPS: 33.5497850092542
+[Info | 10:52:58 AM | 20] Requested bookmark at 51.7331333 | UUID: 52e7f0b7-3e5a-4b85-8b06-1c5f88453b6e
+[Info | 10:52:59 AM | 33] SendOverlayShow reply "ok" after 1579.6ms
+[Info | 10:52:59 AM | 53] SendOverlaySize reply "ok" after 1599.1ms
+[Info | 10:52:59 AM | 33] Average response time: 2067.1ms (6 measures)
+[Info | 10:52:59 AM | 53] Average response time: 2067.1ms (6 measures)
+[Debug | 10:52:59 AM | 20] [EventProcessor] [<-] SaveBookmark ElapsedTime: 2029ms
+[Debug | 10:52:59 AM | 20] [EventProcessor] [->] SaveClip
+[Debug | 10:53:00 AM | 53] SaveBookmark reply {"uuid":"52e7f0b7-3e5a-4b85-8b06-1c5f88453b6e","clipID":"lKVHAi8aQu3Jh_Tya","Status":"recording","FilePath":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","SaveType":"4","GameTitle":"Roblox 12/22/2025 10:52:20 AM","TimeCreated":1766375540.103,"GameCategory":"1e2Ad6EOaE","Flag":0,"clipType":"session","userId":"495238954","metadata":{"quality":{"resolution":"HIGH","fps":"60","bitrate":"10M"}},"encoded":false,"fileSource":"medal","isSkipThumbnail":false,"privacy":1,"sessionId":"1rPMeLpHGmg1sTgorY7","Content":{"contentId":"lKVHAi8aQu3Jh_Tya","contentType":15,"categoryId":"1e2Ad6EOaE","category":{"categoryId":"1e2Ad6EOaE","categoryName":"Roblox","alternativeName":"Roblox","categoryThumbnail":"https://cdn.medal.tv/asset/games/roblox/cover-1717452224726.jpg","categoryFollowers":12506208,"publishedClipCount":47918068,"categoryPublishers":3,"categoryBackground":"https://cdn.medal.tv/asset/games/roblox/cover-1717452224726.jpg","coverPhoto":"https://cdn.medal.tv/games/background/background-roblox-76.png","icon":"https://cdn.medal.tv/asset/games/roblox/icon-1734633744595.jpg","defaultRisk":1,"activeSessions":0,"slug":"roblox","uniqueUserCount":0,"genres":[{"id":"2cEw2aw9l","name":"Adventure","description":"A genre focused on exploration, puzzle-solving, and narrative."},{"id":"3IL2NN8DR","name":"Role-playing (RPG)","description":"Games where players assume the roles of characters in a fictional setting."},{"id":"6Jp7K_r3P","name":"Platform","description":"Games that involve jumping and climbing between platforms."},{"id":"9gzp6zYlt","name":"Simulation","description":"Games designed to simulate real-world activities."},{"id":"hWyu9gHzo","name":"Sandbox","description":"Open-world games with minimal objectives, allowing for player creativity."}],"game":true,"emulator":false,"isGame":true,"isEmulator":false},"privacy":1,"hasTitle":true,"contentTitle":"Untitled","contentDescription":"","tags":[],"userTags":[],"playerTags":[],"recentComments":[],"music":[],"layers":[],"viewers":[],"hasTemplates":false,"client":"Electron","clientId":"50e8a5c6-025d-4fe8-acc5-b2b7134d1b8e","clientVersion":"4.3156.0","localContentUrl":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","state":{"type":"draft","isSuccess":true,"isShareable":false},"risk":0,"unseenCount":0,"sourceWidth":1280,"sourceHeight":720,"videoLengthSeconds":0,"parent":-1,"poster":{"userId":"495238954","publisher":false,"displayName":"AndyTheDeveloper","thumbnail":"https://cdn.medal.tv/assets/img/avatars/default-confused.png","coverPhoto":"https://cdn.medal.tv/assets/img/default-cover-photo.jpg","slogan":"","languageLocale":null,"donateConfig":null,"roles":[],"gameSessions":[],"valorantPlayer":null,"status":null,"icon":null,"state":null,"guest":false,"premiumType":"NONE","premiumSettings":{"showEarlyAdopterBadge":true,"showSubscriberBadge":true,"showPremiumProfilePage":true,"showPremiumSocialActivity":true},"followers":0,"following":0,"upvotes":0,"submissions":7,"isFollowing":false,"isFollowedBy":false,"familyModeEnabled":null,"isBlocked":false,"createdAt":1765617697000,"contexts":[],"achievements":null,"activeBackground":null,"userName":"AndyTheDeveloper"},"contentPreview1080p":"","contentPreview720p":"","contentPreview480p":"","contentPreview360p":"","contentPreview240p":"","contentPreview144p":"","thumbnail720p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=1280","thumbnail480p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=848","thumbnail360p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=640","thumbnail240p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=426","thumbnail144p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=256","thumbnailUrl":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg","contentShareUrl":"https://medal.tv/games/roblox/clips/lKVHAi8aQu3Jh_Tya","uniqueGuestViews":0,"pinned":false,"supportMatchStats":false,"requireLogin":false,"commentPermissions":"open","stickerPermissions":"friends-only","created":1766375540109,"publishedAt":null,"archivedAt":null,"urlsExpireAt":1766395800000,"likes":0,"views":0,"comments":0,"processed":2,"shareCount":0,"hasAccess":1,"hasSound":1,"orientation":"landscape","matchUsers":[],"contentCollections":[],"userSaved":0,"userLiked":0,"userViewed":0,"userViewedRecently":0},"origin":"Recorder","sessionType":"FullSession","bookmarks":[{"time":"51.7331333","label":null,"duration":null,"metadata":{"eventobj":{"name":"","tags":{"RobloxGameName":"Universalis Remastered [BETA]"},"data":{"RobloxVersion":"702.494.7021504","game_id":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","RobloxPlaceId":"16279781915","RobloxUniverseId":"5617259335","joinUrl":"https://www.roblox.com/games/16279781915","gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"},"timestamp":1766375578279,"priority":0},"triggerType":"Keyboard","isGAO":false,"isUWP":false,"generateThumbnail":true,"clipDurationSec":null,"clipStartTime":null,"generateBookmark":null,"attributedCategoryId":null,"attributedCategoryName":null,"activeWindowTitle":null,"processName":null,"outputPath":null,"dontPublish":false,"alertType":0,"usingController":false,"controller":"","exportStatsTimestamp":"0001-01-01T00:00:00+00:00","exportStatsDuration":0,"gameControlsCollected":false,"defaultControlsCollected":false,"basicControlsCollected":false,"saveAsSession":false,"videoType":null,"clipSound":"default","webcamOverlayEnabled":false,"kbmOverlayEnabled":false,"inputOverlaySources":[]},"icymi":false}]}
+[Info | 10:53:00 AM | 20] [RecordingState] Queueing manual clip ...
+[Info | 10:53:00 AM | 20] [RecordingState] SaveClip while FSR enabled, saving bookmark
+[Info | 10:53:00 AM | 20] Tag: RobloxGameName = Universalis Remastered [BETA]
+[Info | 10:53:00 AM | 20] Data: RobloxVersion = 702.494.7021504
+[Info | 10:53:00 AM | 20] Data: game_id = c9a426c1-7334-4daa-aebb-3b5c4da218a5
+[Info | 10:53:00 AM | 20] Data: RobloxPlaceId = 16279781915
+[Info | 10:53:00 AM | 20] Data: RobloxUniverseId = 5617259335
+[Info | 10:53:00 AM | 20] Data: joinUrl = https://www.roblox.com/games/16279781915
+[Info | 10:53:00 AM | 20] Data: gameServerId = 3QEMcVoCfQ_AgR
+[Info | 10:53:00 AM | 20] Data: matchId = 5W7EDX6PVu8qxG
+[Info | 10:53:00 AM | 20] Data: subgameId = QojRE66YLWX4U
+[Info | 10:53:00 AM | 20] Input FPS: 33.2317377267211
+[Info | 10:53:00 AM | 20] Requested bookmark at 53.6331166 | UUID: 52e7f0b7-3e5a-4b85-8b06-1c5f88453b6e
+[Debug | 10:53:00 AM | 20] [EventProcessor] [<-] SaveClip ElapsedTime: 274ms
+[Debug | 10:53:00 AM | 33] SaveBookmark reply {"uuid":"52e7f0b7-3e5a-4b85-8b06-1c5f88453b6e","clipID":"lKVHAi8aQu3Jh_Tya","Status":"recording","FilePath":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","SaveType":"4","GameTitle":"Roblox 12/22/2025 10:52:20 AM","TimeCreated":1766375540.103,"GameCategory":"1e2Ad6EOaE","Flag":0,"clipType":"session","userId":"495238954","metadata":{"quality":{"resolution":"HIGH","fps":"60","bitrate":"10M"}},"encoded":false,"fileSource":"medal","isSkipThumbnail":false,"privacy":1,"sessionId":"1rPMeLpHGmg1sTgorY7","Content":{"contentId":"lKVHAi8aQu3Jh_Tya","contentType":15,"categoryId":"1e2Ad6EOaE","category":{"categoryId":"1e2Ad6EOaE","categoryName":"Roblox","alternativeName":"Roblox","categoryThumbnail":"https://cdn.medal.tv/asset/games/roblox/cover-1717452224726.jpg","categoryFollowers":12506208,"publishedClipCount":47918068,"categoryPublishers":3,"categoryBackground":"https://cdn.medal.tv/asset/games/roblox/cover-1717452224726.jpg","coverPhoto":"https://cdn.medal.tv/games/background/background-roblox-76.png","icon":"https://cdn.medal.tv/asset/games/roblox/icon-1734633744595.jpg","defaultRisk":1,"activeSessions":0,"slug":"roblox","uniqueUserCount":0,"genres":[{"id":"2cEw2aw9l","name":"Adventure","description":"A genre focused on exploration, puzzle-solving, and narrative."},{"id":"3IL2NN8DR","name":"Role-playing (RPG)","description":"Games where players assume the roles of characters in a fictional setting."},{"id":"6Jp7K_r3P","name":"Platform","description":"Games that involve jumping and climbing between platforms."},{"id":"9gzp6zYlt","name":"Simulation","description":"Games designed to simulate real-world activities."},{"id":"hWyu9gHzo","name":"Sandbox","description":"Open-world games with minimal objectives, allowing for player creativity."}],"game":true,"emulator":false,"isGame":true,"isEmulator":false},"privacy":1,"hasTitle":true,"contentTitle":"Untitled","contentDescription":"","tags":[],"userTags":[],"playerTags":[],"recentComments":[],"music":[],"layers":[],"viewers":[],"hasTemplates":false,"client":"Electron","clientId":"50e8a5c6-025d-4fe8-acc5-b2b7134d1b8e","clientVersion":"4.3156.0","localContentUrl":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","state":{"type":"draft","isSuccess":true,"isShareable":false},"risk":0,"unseenCount":0,"sourceWidth":1280,"sourceHeight":720,"videoLengthSeconds":0,"parent":-1,"poster":{"userId":"495238954","publisher":false,"displayName":"AndyTheDeveloper","thumbnail":"https://cdn.medal.tv/assets/img/avatars/default-confused.png","coverPhoto":"https://cdn.medal.tv/assets/img/default-cover-photo.jpg","slogan":"","languageLocale":null,"donateConfig":null,"roles":[],"gameSessions":[],"valorantPlayer":null,"status":null,"icon":null,"state":null,"guest":false,"premiumType":"NONE","premiumSettings":{"showEarlyAdopterBadge":true,"showSubscriberBadge":true,"showPremiumProfilePage":true,"showPremiumSocialActivity":true},"followers":0,"following":0,"upvotes":0,"submissions":7,"isFollowing":false,"isFollowedBy":false,"familyModeEnabled":null,"isBlocked":false,"createdAt":1765617697000,"contexts":[],"achievements":null,"activeBackground":null,"userName":"AndyTheDeveloper"},"contentPreview1080p":"","contentPreview720p":"","contentPreview480p":"","contentPreview360p":"","contentPreview240p":"","contentPreview144p":"","thumbnail720p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=1280","thumbnail480p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=848","thumbnail360p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=640","thumbnail240p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=426","thumbnail144p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=256","thumbnailUrl":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg","contentShareUrl":"https://medal.tv/games/roblox/clips/lKVHAi8aQu3Jh_Tya","uniqueGuestViews":0,"pinned":false,"supportMatchStats":false,"requireLogin":false,"commentPermissions":"open","stickerPermissions":"friends-only","created":1766375540109,"publishedAt":null,"archivedAt":null,"urlsExpireAt":1766395800000,"likes":0,"views":0,"comments":0,"processed":2,"shareCount":0,"hasAccess":1,"hasSound":1,"orientation":"landscape","matchUsers":[],"contentCollections":[],"userSaved":0,"userLiked":0,"userViewed":0,"userViewedRecently":0},"origin":"Recorder","sessionType":"FullSession","bookmarks":[{"time":"51.7331333","label":null,"duration":null,"metadata":{"eventobj":{"name":"","tags":{"RobloxGameName":"Universalis Remastered [BETA]"},"data":{"RobloxVersion":"702.494.7021504","game_id":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","RobloxPlaceId":"16279781915","RobloxUniverseId":"5617259335","joinUrl":"https://www.roblox.com/games/16279781915","gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"},"timestamp":1766375578279,"priority":0},"triggerType":"Keyboard","isGAO":false,"isUWP":false,"generateThumbnail":true,"clipDurationSec":null,"clipStartTime":null,"generateBookmark":null,"attributedCategoryId":null,"attributedCategoryName":null,"activeWindowTitle":null,"processName":null,"outputPath":null,"dontPublish":false,"alertType":0,"usingController":false,"controller":"","exportStatsTimestamp":"0001-01-01T00:00:00+00:00","exportStatsDuration":0,"gameControlsCollected":false,"defaultControlsCollected":false,"basicControlsCollected":false,"saveAsSession":false,"videoType":null,"clipSound":"default","webcamOverlayEnabled":false,"kbmOverlayEnabled":false,"inputOverlaySources":[]},"icymi":false},{"time":"53.6331166","label":null,"duration":null,"metadata":{"eventobj":{"name":"","tags":{"RobloxGameName":"Universalis Remastered [BETA]"},"data":{"RobloxVersion":"702.494.7021504","game_id":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","RobloxPlaceId":"16279781915","RobloxUniverseId":"5617259335","joinUrl":"https://www.roblox.com/games/16279781915","gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"},"timestamp":1766375579986,"priority":0},"triggerType":"Keyboard","isGAO":false,"isUWP":false,"generateThumbnail":true,"clipDurationSec":300,"clipStartTime":null,"generateBookmark":null,"attributedCategoryId":null,"attributedCategoryName":null,"activeWindowTitle":null,"processName":null,"outputPath":null,"dontPublish":false,"alertType":0,"usingController":false,"controller":"","exportStatsTimestamp":"0001-01-01T00:00:00+00:00","exportStatsDuration":0,"gameControlsCollected":false,"defaultControlsCollected":false,"basicControlsCollected":false,"saveAsSession":false,"videoType":null,"clipSound":"default","webcamOverlayEnabled":false,"kbmOverlayEnabled":false,"inputOverlaySources":[]},"icymi":false}]}
+[Info | 10:53:00 AM | 7] Clip cooldown check: OK, last request 51.163s ago, now 10:53:00.155
+[Info | 10:53:01 AM | 7] [RecordingState] Triggering manual clip ...
+[Info | 10:53:01 AM | 7] Sending electron overlay location: size 1382x744 position -8,-8
+[Info | 10:53:01 AM | 7] Sending electron overlay show: ClipCaptured
+[Info | 10:53:01 AM | 7] [DesktopConnection] SendOverlayShow request: OverlayPayload: { type: ClipCaptured, length: 300, categoryId: 1e2Ad6EOaE }
+[Info | 10:53:01 AM | 7] Tag: RobloxGameName = Universalis Remastered [BETA]
+[Info | 10:53:01 AM | 7] Data: RobloxVersion = 702.494.7021504
+[Info | 10:53:01 AM | 7] Data: game_id = c9a426c1-7334-4daa-aebb-3b5c4da218a5
+[Info | 10:53:01 AM | 7] Data: RobloxPlaceId = 16279781915
+[Info | 10:53:01 AM | 7] Data: RobloxUniverseId = 5617259335
+[Info | 10:53:01 AM | 7] Data: joinUrl = https://www.roblox.com/games/16279781915
+[Info | 10:53:01 AM | 7] Data: gameServerId = 3QEMcVoCfQ_AgR
+[Info | 10:53:01 AM | 7] Data: matchId = 5W7EDX6PVu8qxG
+[Info | 10:53:01 AM | 7] Data: subgameId = QojRE66YLWX4U
+[Debug | 10:53:03 AM | 55] Duplicate Frame Avg FPS: 11.125, Max FPS: 60
+[Debug | 10:53:03 AM | 55] Skipped Frame FPS: 0
+[Info | 10:53:03 AM | 55] Preparing to generate clip: C:\Medal\Clips\Roblox\MedalTVRoblox20251222105303044.mp4
+[Info | 10:53:03 AM | 55] Buffer duration: 56.5
+[Info | 10:53:03 AM | 55] Input FPS: 33.1607142857143
+[Info | 10:53:03 AM | 55] Target Clip Length (in seconds): 300
+[Info | 10:53:03 AM | 55] Requested clip start timestamp: none
+[Debug | 10:53:03 AM | 55] Requesting clip export of the last 56.516s to C:\Medal\Clips\Roblox\MedalTVRoblox20251222105303044.mp4
+[Info | 10:53:03 AM | 12] [Scope] [10:53:03.074922] [002A00] exporting 1 video + 2 audio streams to "C:\Medal\Clips\Roblox\MedalTVRoblox20251222105303044.mp4" (56.916000s)
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.074944] [002A00] created FFMPEG muxer
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.074973] [002A00] opening file C:\Medal\Clips\Roblox\MedalTVRoblox20251222105303044.mp4
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.076626] [002A00] opened file C:\Medal\Clips\Roblox\MedalTVRoblox20251222105303044.mp4
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.076657] [002A00] added video stream 0 () to FFMPEG muxer
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.076666] [002A00] added audio stream 0 (All Audio) to FFMPEG muxer
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.076672] [002A00] added audio stream 1 (Game) to FFMPEG muxer
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.077185] [002A00] starting export from vbuf-639019975259858216 for data type C0D1F1EDC011A9E5, current buffer range 237045.342756 - 237101.859200 (56.516444s)
+[Info | 10:53:03 AM | 12] [Scope] [10:53:03.077280] [002A00] creating exporter vbuf-639019975259858216/0 at 237101.980487 for data type C0D1F1EDC011A9E5 for period 237044.943200 + 56.916000s
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.077296] [002A00] starting export from abuf0-639019975259858216 for data type 10ADAB1ECA55E77E, current buffer range 237045.315979 - 237101.891979 (56.576000s)
+[Info | 10:53:03 AM | 12] [Scope] [10:53:03.077962] [002A00] creating exporter abuf0-639019975259858216/0 at 237101.981163 for data type 10ADAB1ECA55E77E for period 237044.975979 + 56.916000s
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.077980] [002A00] starting export from abuf1-639019975259858216 for data type 10ADAB1ECA55E77E, current buffer range 237045.315979 - 237101.891979 (56.576000s)
+[Info | 10:53:03 AM | 12] [Scope] [10:53:03.078007] [002A00] creating exporter abuf1-639019975259858216/0 at 237101.981216 for data type 10ADAB1ECA55E77E for period 237044.975979 + 56.916000s
+[Info | 10:53:03 AM | 41] SendOverlaySize reply "ok" after 2041.1ms
+[Info | 10:53:03 AM | 41] Average response time: 2063.4ms (7 measures)
+[Info | 10:53:03 AM | 41] SendOverlayShow reply "ok" after 2049.0ms
+[Info | 10:53:03 AM | 41] Average response time: 2061.6ms (8 measures)
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.305803] [001F04] muxer creating video stream with codec H.264
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.305832] [001F04] muxer creating audio stream with codec AAC
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.306496] [001F04] muxer creating audio stream with codec AAC
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.307159] [001F04] muxer start: entering loop
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.307214] [001F04] muxer start: got keyframe from video stream 0 at time 237045.342756, now at 1/3 streams
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.307228] [001F04] muxer start: got keyframe from audio stream 0 at time 237045.315979, now at 2/3 streams
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.307237] [001F04] muxer start: got keyframe from audio stream 1 at time 237045.315979, now at 3/3 streams
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.307250] [001F04] muxer start: using 237045.342756 as zero time
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.307326] [001F04] muxer setting MP4 faststart flag
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.307331] [001F04] muxer writing file header
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.841144] [001F04] muxer stop: flushing buffers
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.841309] [001F04] muxer stop: writing trailer, last PTS 237101.870651
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.967814] [001F04] muxer stop: exiting thread
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.970429] [002A00] waiting for pending async requests to complete for file C:\Medal\Clips\Roblox\MedalTVRoblox20251222105303044.mp4
+[Debug | 10:53:03 AM | 12] [Scope] [10:53:03.970443] [002A00] closing file C:\Medal\Clips\Roblox\MedalTVRoblox20251222105303044.mp4
+[Debug | 10:53:04 AM | 12] [Scope] [10:53:04.335751] [002A00] synced file data and metadata for C:\Medal\Clips\Roblox\MedalTVRoblox20251222105303044.mp4
+[Debug | 10:53:04 AM | 12] [Scope] [10:53:04.335967] [002A00] closed file C:\Medal\Clips\Roblox\MedalTVRoblox20251222105303044.mp4
+[Info | 10:53:04 AM | 12] [Scope] [10:53:04.351254] [002A00] destroying exporter abuf0-639019975259858216/0 for data type 10ADAB1ECA55E77E after 1.273294s
+[Info | 10:53:04 AM | 12] [Scope] [10:53:04.351301] [002A00] destroying exporter abuf1-639019975259858216/0 for data type 10ADAB1ECA55E77E after 1.273312s
+[Info | 10:53:04 AM | 12] [Scope] [10:53:04.351316] [002A00] destroying exporter vbuf-639019975259858216/0 for data type C0D1F1EDC011A9E5 after 1.274110s
+[Info | 10:53:04 AM | 12] [Scope] [10:53:04.351922] [002A00] exported 1 video + 2 audio streams to "C:\Medal\Clips\Roblox\MedalTVRoblox20251222105303044.mp4" (56.916000s) after 1.277s
+[Debug | 10:53:04 AM | 55] Got 1008 events
+[Debug | 10:53:04 AM | 66] Foreground window: 0004027C, Roblox (class WINDOWSCLIENT) under process 11372, RobloxPlayerBeta
+[Debug | 10:53:10 AM | 55] Probe output: {
+    "streams": [
+        {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1336,
+            "height": 720,
+            "coded_width": 1336,
+            "coded_height": 720,
+            "closed_captions": 0,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "167:90",
+            "pix_fmt": "yuv420p",
+            "level": 40,
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "148140000/3391987",
+            "time_base": "1/60000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 3391987,
+            "duration": "56.533117",
+            "bit_rate": "7477408",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "2469",
+            "extradata_size": 58,
+            "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+            },
+            "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler",
+                "vendor_id": "[0][0][0][0]"
+            }
+        },
+        {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 720,
+            "start_time": "0.015000",
+            "duration_ts": 2713600,
+            "duration": "56.533333",
+            "bit_rate": "14163",
+            "nb_frames": "2650",
+            "extradata_size": 5,
+            "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+            },
+            "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler",
+                "vendor_id": "[0][0][0][0]",
+                "title": "All Audio"
+            }
+        },
+        {
+            "index": 2,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x3",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 720,
+            "start_time": "0.015000",
+            "duration_ts": 2713600,
+            "duration": "56.533333",
+            "bit_rate": "14163",
+            "nb_frames": "2650",
+            "extradata_size": 5,
+            "disposition": {
+                "default": 0,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+            },
+            "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler",
+                "vendor_id": "[0][0][0][0]",
+                "title": "Game"
+            }
+        }
+    ],
+    "format": {
+        "filename": "C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105303044.mp4",
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "56.548333",
+        "size": "53119736",
+        "bit_rate": "7514949",
+        "probe_score": 100,
+        "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf61.7.100"
+        }
+    }
+}
+
+[Info | 10:53:10 AM | 55] Output FPS: 43.6735164374156
+[Info | 10:53:10 AM | 55] Output Video Bitrate (Mbps) : 7.477408
+[Info | 10:53:10 AM | 55] Output Video Length (in seconds): 56.533117
+[Debug | 10:53:11 AM | 55] clip saved Roblox RobloxPlayerBeta WINDOWSCLIENT  UUID- 95e46a93-5907-488b-8ffe-949f582b0b30
+[Debug | 10:53:11 AM | 53] clip 1766375582 create reply {"uuid":"95e46a93-5907-488b-8ffe-949f582b0b30","contentId":"lKVIwcivcvtjd3A2k"}
+[Info | 10:53:11 AM | 53] ClipSaved request successful - UUID: 95e46a93-5907-488b-8ffe-949f582b0b30, ContentId: lKVIwcivcvtjd3A2k
+[Info | 10:53:12 AM | 46] [RobloxKeybindingConfig] Using default mappings
+[Info | 10:53:12 AM | 46] [SensitivityConfig] GetGameMouseSensitivity CALLED!
+[Info | 10:53:12 AM | 46] [SensitivityConfig] Category ID: 1e2Ad6EOaE
+[Info | 10:53:12 AM | 46] [SensitivityConfig] No match for category ID: 1e2Ad6EOaE
+[Info | 10:53:12 AM | 46] jsonl header: {"Version":"2.7","CategoryID":"1e2Ad6EOaE","InputFPS":33.160714285714285,"OutputFPS":43.673515319824219,"TargetFPS":60.0,"InputResMouse":{"Width":1366,"Height":705},"InputResVideo":{"Width":1366,"Height":705},"OutputRes":{"Width":1336,"Height":720},"ShowCursor":false,"ShowWebcam":false,"CaptureType":"WindowCapture/DXGI","AspectRatio":"Custom","KeyboardLayout":"en-US","DefaultMappingsVersion":"1.6","CustomMappingsSupported":true,"MouseSpeed":10,"MouseAcceleration":true,"MouseThreshold1":6,"MouseThreshold2":10,"StartTimestamp":1766375526439333}
+[Debug | 10:53:14 AM | 53] [BackendConnection] Keyboard overlay data upload reply status OK after 0.58s (26.2KB/s), Qjm99zKtsLvp5CAKnozB9DL.jsonl.zst
+[Info | 10:53:14 AM | 53] Clip Update {"metadata":{"gameControlsCollected":true,"defaultMappingsVersion":"1.6","totalKeyboardEvents":78,"redactedKeyboardEvents":0,"totalActions":78,"untrackedActions":0,"keyboardLayout":"en-US","actionsPerMinute":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.0,12.0,12.0,12.0,12.0,12.0,12.0,12.0,12.0,12.0,6.0,0.0,0.0,6.0,12.0,12.0,30.0,48.0,90.0,126.0,162.0]},"uuid":"95e46a93-5907-488b-8ffe-949f582b0b30"}
+[Debug | 10:53:15 AM | 33] Clip update reply {"uuid":"95e46a93-5907-488b-8ffe-949f582b0b30","clipID":"lKVIwcivcvtjd3A2k","Status":"local","FilePath":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105303044.mp4","SaveType":"4","GameTitle":"Roblox 12/22/2025 10:53:11 AM","TimeCreated":1766375591.082,"GameCategory":"1e2Ad6EOaE","Flag":0,"clipType":"clip","userId":"495238954","metadata":{"eventobj":{"name":"","tags":{"RobloxGameName":"Universalis Remastered [BETA]"},"data":{"RobloxVersion":"702.494.7021504","game_id":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","RobloxPlaceId":"16279781915","RobloxUniverseId":"5617259335","joinUrl":"https://www.roblox.com/games/16279781915","gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"},"timestamp":1766375579986,"priority":0},"triggerType":"Keyboard","isGAO":false,"isUWP":false,"generateThumbnail":true,"clipDurationSec":300,"clipStartTime":null,"generateBookmark":null,"attributedCategoryId":null,"attributedCategoryName":null,"activeWindowTitle":"Roblox","processName":"RobloxPlayerBeta","outputPath":null,"dontPublish":false,"alertType":0,"usingController":false,"controller":"","exportStatsTimestamp":"2025-12-22T03:52:06.4393335+00:00","exportStatsDuration":56.527895799999996,"gameControlsCollected":true,"defaultControlsCollected":false,"basicControlsCollected":false,"saveAsSession":false,"videoType":"Clip","clipSound":"default","webcamOverlayEnabled":false,"kbmOverlayEnabled":false,"inputOverlaySources":[],"quality":{"resolution":"HIGH","fps":"60","bitrate":"10M"},"defaultMappingsVersion":"1.6","totalKeyboardEvents":78,"redactedKeyboardEvents":0,"totalActions":78,"untrackedActions":0,"keyboardLayout":"en-US"},"encoded":false,"fileSource":"medal","contentType":15,"isSkipThumbnail":false,"skipDraft":false,"privacy":1,"sessionId":"1rPMeLpHGmg1sTgorY7","tags":["UniversalisRemasteredBETA"],"layers":[{"type":"game_id","data":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","startTimePercentage":0,"endTimePercentage":1}],"Content":{"contentId":"lKVIwcivcvtjd3A2k","contentType":15,"categoryId":"1e2Ad6EOaE","category":{"categoryId":"1e2Ad6EOaE","categoryName":"Roblox","alternativeName":"Roblox","categoryThumbnail":"https://cdn.medal.tv/asset/games/roblox/cover-1717452224726.jpg","categoryFollowers":12506208,"publishedClipCount":47918097,"categoryPublishers":3,"categoryBackground":"https://cdn.medal.tv/asset/games/roblox/cover-1717452224726.jpg","coverPhoto":"https://cdn.medal.tv/games/background/background-roblox-76.png","icon":"https://cdn.medal.tv/asset/games/roblox/icon-1734633744595.jpg","defaultRisk":1,"activeSessions":0,"slug":"roblox","uniqueUserCount":0,"genres":[{"id":"2cEw2aw9l","name":"Adventure","description":"A genre focused on exploration, puzzle-solving, and narrative."},{"id":"3IL2NN8DR","name":"Role-playing (RPG)","description":"Games where players assume the roles of characters in a fictional setting."},{"id":"6Jp7K_r3P","name":"Platform","description":"Games that involve jumping and climbing between platforms."},{"id":"9gzp6zYlt","name":"Simulation","description":"Games designed to simulate real-world activities."},{"id":"hWyu9gHzo","name":"Sandbox","description":"Open-world games with minimal objectives, allowing for player creativity."}],"game":true,"emulator":false,"isGame":true,"isEmulator":false},"privacy":1,"hasTitle":true,"contentTitle":"Untitled","contentDescription":"","tags":["universalisremasteredbeta"],"userTags":[],"playerTags":[],"recentComments":[],"music":[],"layers":[{"type":"game_id","data":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","startTimePercentage":0,"endTimePercentage":1}],"viewers":[],"hasTemplates":false,"client":"Electron","clientId":"50e8a5c6-025d-4fe8-acc5-b2b7134d1b8e","clientVersion":"4.3156.0","localContentUrl":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105303044.mp4","state":{"type":"draft","isSuccess":true,"isShareable":false},"gameServer":{"id":"3QEMcVoCfQ_AgR","externalId":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","name":"Universalis Remastered [BETA]","metadata":{},"isFollowing":false,"playerCount":0,"samplePlayers":[],"verified":false},"subgame":{"id":"QojRE66YLWX4U","name":"Universalis Remastered [BETA]","description":"Proper AI coming soon\n\nGnd strategy game set to and from 1444-1820\n\n\"C\" to deselect all armies\n\"Q\" to close notifications one by one\n\"Right Click\" to max out gold in peace treaties\n\n\n5/28/2025 Update:\n\nSorry for the Hiatus but im back now, bigger update coming soon\n\n- Fixed infinite war bug\n- Fixed 0 man army bug\n- demolishing buildings give 0 money (to stop deathwars)","categoryId":"1e2Ad6EOaE","externalId":"5617259335","iconUrl":"https://cdn.medal.tv/assets/img/subgames/icons/roblox/roblox.xX-RpKTfvDCGayQybSyoGlfWMPI=.png","joinUrl":"https://www.roblox.com/games/start?placeId=16279732176","socials":[{"type":"discord","name":"Our Server","url":"https://discord.gg/DuWSQnQCH2"}],"accessible":true,"isFollowing":false,"metadata":{"joinUrl":"https://www.roblox.com/games/16279732176"}},"risk":0,"unseenCount":0,"sourceWidth":1280,"sourceHeight":720,"videoLengthSeconds":0,"parent":-1,"poster":{"userId":"495238954","publisher":false,"displayName":"AndyTheDeveloper","thumbnail":"https://cdn.medal.tv/assets/img/avatars/default-confused.png","coverPhoto":"https://cdn.medal.tv/assets/img/default-cover-photo.jpg","slogan":"","languageLocale":null,"donateConfig":null,"roles":[],"gameSessions":[],"valorantPlayer":null,"status":null,"icon":null,"state":null,"guest":false,"premiumType":"NONE","premiumSettings":{"showEarlyAdopterBadge":true,"showSubscriberBadge":true,"showPremiumProfilePage":true,"showPremiumSocialActivity":true},"followers":0,"following":0,"upvotes":0,"submissions":9,"isFollowing":false,"isFollowedBy":false,"familyModeEnabled":null,"isBlocked":false,"createdAt":1765617697000,"contexts":[],"achievements":null,"activeBackground":null,"userName":"AndyTheDeveloper"},"contentPreview1080p":"","contentPreview720p":"","contentPreview480p":"","contentPreview360p":"","contentPreview240p":"","contentPreview144p":"","thumbnail720p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=1280","thumbnail480p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=848","thumbnail360p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=640","thumbnail240p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=426","thumbnail144p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=256","thumbnailUrl":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg","contentShareUrl":"https://medal.tv/games/roblox/clips/lKVIwcivcvtjd3A2k","uniqueGuestViews":0,"pinned":false,"supportMatchStats":false,"requireLogin":false,"commentPermissions":"open","stickerPermissions":"friends-only","created":1766375591135,"publishedAt":null,"archivedAt":null,"urlsExpireAt":1766395800000,"likes":0,"views":0,"comments":0,"processed":2,"shareCount":0,"hasAccess":1,"hasSound":1,"orientation":"landscape","matchId":"5W7EDX6PVu8qxG","matchUsers":[{"userId":"13464547","publisher":false,"displayName":"eseban","thumbnail":"https://cdn.medal.tv/avatars/db9a9f125913529eb4a0accd6845180f/1672314472737.jpg","coverPhoto":"https://cdn.medal.tv/img/default-thumbnail.jpg","slogan":"","languageLocale":null,"donateConfig":null,"categoryFollowing":[],"categoryPublished":[],"connections":[],"roles":[],"gameSessions":[],"valorantPlayer":null,"status":null,"icon":null,"state":null,"guest":false,"premiumType":"NONE","premiumSettings":{"showEarlyAdopterBadge":true,"showSubscriberBadge":true,"showPremiumProfilePage":true,"showPremiumSocialActivity":true},"followers":6,"following":0,"upvotes":0,"submissions":2062,"isFollowing":false,"isFollowedBy":false,"familyModeEnabled":null,"isBlocked":false,"createdAt":1609212257000,"contexts":[],"achievements":null,"activeBackground":null,"phone":null,"publicSessions":true,"platformsInstalled":null,"unreadNotifications":null,"userName":"eseban"}],"contentCollections":[],"userSaved":0,"userLiked":0,"userViewed":0,"userViewedRecently":0},"origin":"Recorder"}
+[Info | 10:53:15 AM | 33] Total events: 78
+[Info | 10:53:15 AM | 33] Redacted events: 0
+[Info | 10:53:15 AM | 33] Total actions: 78
+[Info | 10:53:15 AM | 33] Untracked actions: 0
+[Info | 10:53:41 AM | 47] Queue processing running. Events processed: 10
+[Info | 11:01:16 AM | 47] 1 logs of- Queue processing running. Events processed: 10
+[Debug | 11:01:16 AM | 47] Checking window:  (983540, ApplicationFrameTitleBarWindow)
+[Debug | 11:01:16 AM | 47] Checking window under process ApplicationFrameHost against 33 games with LTs 6, 3
+[Info | 11:02:28 AM | 66] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:02:28 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZESTART
+[Info | 11:02:28 AM | 66] Game is not in focus
+[Info | 11:02:41 AM | 30] 1 logs of- Game is not in focus
+[Info | 11:02:41 AM | 8] 1 logs of- Game is not in focus
+[Info | 11:02:41 AM | 30] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:02:41 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZEEND
+[Info | 11:02:41 AM | 30] Sending electron overlay location: size 1382x744 position -8,-8
+[Info | 11:02:41 AM | 53] SendOverlaySize reply "ok" after 142.2ms
+[Info | 11:02:41 AM | 53] Average response time: 1848.3ms (9 measures)
+[Info | 11:02:47 AM | 66] Recording session target focus duration: 6.0500228s
+[Info | 11:03:16 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZESTART
+[Info | 11:03:16 AM | 55] Game is not in focus
+[Info | 11:03:16 AM | 54] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:03:16 AM | 54] Game is not in focus
+[Info | 11:03:25 AM | 53] [DynamicConfig] Not modified — using cached config.
+[Info | 11:03:26 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZEEND
+[Info | 11:03:26 AM | 54] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:03:32 AM | 46] Recording session target focus duration: 6.0238493s
+[Info | 11:03:32 AM | 54] Starting periodic game DB update check
+[Info | 11:03:32 AM | 54] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:03:32 AM | 54] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 11:03:32 AM | 54] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 11:03:32 AM | 54] Periodic game DB update check: no update available
+[Info | 11:03:41 AM | 55] Queue processing running. Events processed: 10
+[Info | 11:04:36 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZESTART
+[Info | 11:04:36 AM | 46] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:04:36 AM | 54] Game is not in focus
+[Info | 11:04:46 AM | 66] 1 logs of- Game is not in focus
+[Debug | 11:04:46 AM | 66] Checking window:  (66676, Intermediate D3D Window)
+[Debug | 11:04:46 AM | 66] Checking window under process chrome against 0 games with LTs 
+[Debug | 11:04:50 AM | 30] Checking window:  (262756, Intermediate D3D Window)
+[Debug | 11:04:50 AM | 30] Checking window under process chrome against 0 games with LTs 
+[Info | 11:04:58 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZEEND
+[Info | 11:04:58 AM | 54] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:05:04 AM | 54] Recording session target focus duration: 6.0414386s
+[Info | 11:08:41 AM | 41] Queue processing running. Events processed: 10
+[Info | 11:18:32 AM | 41] 1 logs of- Queue processing running. Events processed: 10
+[Info | 11:18:32 AM | 41] Starting periodic game DB update check
+[Info | 11:18:32 AM | 41] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:18:32 AM | 41] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 11:18:32 AM | 41] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 11:18:32 AM | 41] Periodic game DB update check: no update available
+[Info | 11:18:41 AM | 47] Queue processing running. Events processed: 10
+[Info | 11:22:46 AM | 54] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:22:46 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZESTART
+[Info | 11:22:46 AM | 54] Sending electron overlay location: size 160x28 position -32000,-32000
+[Info | 11:22:46 AM | 55] Game is not in focus
+[Info | 11:22:46 AM | 58] SendOverlaySize reply "ok" after 113.9ms
+[Info | 11:22:46 AM | 58] Average response time: 1674.9ms (10 measures)
+[Debug | 11:23:31 AM | 33] Checking window:  (1115234, Chrome_WidgetWin_1)
+[Debug | 11:23:31 AM | 33] Checking window under process chrome against 0 games with LTs 
+[Info | 11:23:41 AM | 66] Queue processing running. Events processed: 10
+[Warning | 11:27:33 AM | 67] HIGH CPU Performance: 110%
+[Info | 11:27:36 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZEEND
+[Info | 11:27:36 AM | 49] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:27:36 AM | 55] Sending electron overlay location: size 1382x744 position -8,-8
+[Info | 11:27:37 AM | 43] SendOverlaySize reply "ok" after 1214.9ms
+[Info | 11:27:37 AM | 43] Average response time: 1633.0ms (11 measures)
+[Info | 11:27:42 AM | 54] Recording session target focus duration: 7.7432567s
+[Info | 11:28:41 AM | 46] Queue processing running. Events processed: 10
+[Info | 11:29:04 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZESTART
+[Info | 11:29:04 AM | 46] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:29:04 AM | 18] Game is not in focus
+[Info | 11:30:05 AM | 66] 1 logs of- Game is not in focus
+[Info | 11:30:05 AM | 66] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:30:05 AM | 8] 1 logs of- Game is not in focus
+[Info | 11:30:05 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZEEND
+[Info | 11:30:11 AM | 55] Recording session target focus duration: 6.1097681s
+[Warning | 11:32:39 AM | 67] HIGH CPU Performance: 104%
+[Info | 11:33:32 AM | 18] Starting periodic game DB update check
+[Info | 11:33:32 AM | 18] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:33:32 AM | 18] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 11:33:32 AM | 18] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 11:33:32 AM | 18] Periodic game DB update check: no update available
+[Info | 11:33:41 AM | 41] Queue processing running. Events processed: 10
+[Info | 11:48:32 AM | 49] 2 logs of- Queue processing running. Events processed: 10
+[Info | 11:48:32 AM | 49] Starting periodic game DB update check
+[Info | 11:48:32 AM | 49] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 11:48:32 AM | 49] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 11:48:32 AM | 49] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 11:48:32 AM | 49] Periodic game DB update check: no update available
+[Info | 11:48:41 AM | 41] Queue processing running. Events processed: 10
+[Info | 11:49:47 AM | 55] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:49:47 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZESTART
+[Info | 11:49:47 AM | 55] Sending electron overlay location: size 160x28 position -32000,-32000
+[Info | 11:49:47 AM | 66] Game is not in focus
+[Info | 11:49:48 AM | 61] SendOverlaySize reply "ok" after 121.7ms
+[Info | 11:49:48 AM | 61] Average response time: 1507.1ms (12 measures)
+[Info | 11:50:33 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZEEND
+[Info | 11:50:33 AM | 66] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:50:33 AM | 55] Sending electron overlay location: size 1382x744 position -8,-8
+[Info | 11:50:34 AM | 28] SendOverlaySize reply "ok" after 121.7ms
+[Info | 11:50:34 AM | 28] Average response time: 1400.5ms (13 measures)
+[Info | 11:50:39 AM | 33] Recording session target focus duration: 6.0260774s
+[Info | 11:53:41 AM | 46] Queue processing running. Events processed: 10
+[Info | 11:58:52 AM | 46] 1 logs of- Queue processing running. Events processed: 10
+[Info | 11:58:52 AM | 46] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:58:52 AM | 8] 1 logs of- Queue processing running. Events processed: 10
+[Info | 11:58:52 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZESTART
+[Info | 11:58:52 AM | 46] Sending electron overlay location: size 160x28 position -32000,-32000
+[Info | 11:58:52 AM | 46] Game is not in focus
+[Info | 11:58:52 AM | 33] SendOverlaySize reply "ok" after 96.3ms
+[Info | 11:58:52 AM | 33] Average response time: 1307.4ms (14 measures)
+[Debug | 11:59:03 AM | 46] Checking window:  (7537356, Chrome_WidgetWin_1)
+[Debug | 11:59:03 AM | 46] Checking window under process chrome against 0 games with LTs 
+[Info | 11:59:23 AM | 46] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 11:59:23 AM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZEEND
+[Info | 11:59:23 AM | 46] Sending electron overlay location: size 1382x744 position -8,-8
+[Info | 11:59:23 AM | 38] SendOverlaySize reply "ok" after 365.4ms
+[Info | 11:59:23 AM | 38] Average response time: 1244.6ms (15 measures)
+[Info | 11:59:29 AM | 18] Recording session target focus duration: 6.0560108s
+[Warning | 11:59:57 AM | 67] HIGH CPU Performance: 95%
+[Warning | 12:02:26 PM | 67] HIGH CPU Performance: 97%
+[Info | 12:03:25 PM | 58] [DynamicConfig] Not modified — using cached config.
+[Info | 12:03:32 PM | 18] Starting periodic game DB update check
+[Info | 12:03:32 PM | 18] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:03:32 PM | 18] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 12:03:32 PM | 18] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 12:03:32 PM | 18] Periodic game DB update check: no update available
+[Info | 12:03:43 PM | 44] Queue processing running. Events processed: 10
+[Warning | 12:04:33 PM | 67] HIGH CPU Performance: 101%
+[Warning | 12:07:01 PM | 67] HIGH CPU Performance: 98%
+[Info | 12:09:19 PM | 67] 1 logs of- Queue processing running. Events processed: 10
+[Warning | 12:09:19 PM | 67] HIGH CPU Performance: 99%
+[Info | 12:13:03 PM | 43] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 12:13:03 PM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZESTART
+[Info | 12:13:03 PM | 43] Sending electron overlay location: size 160x28 position -32000,-32000
+[Info | 12:13:03 PM | 49] Game is not in focus
+[Info | 12:13:03 PM | 36] SendOverlaySize reply "ok" after 59.8ms
+[Info | 12:13:03 PM | 36] Average response time: 1170.5ms (16 measures)
+[Info | 12:13:43 PM | 43] Queue processing running. Events processed: 10
+[Info | 12:14:16 PM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZEEND
+[Info | 12:14:16 PM | 43] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 12:14:16 PM | 30] Sending electron overlay location: size 1382x744 position -8,-8
+[Info | 12:14:16 PM | 29] SendOverlaySize reply "ok" after 41.9ms
+[Info | 12:14:16 PM | 29] Average response time: 1104.1ms (17 measures)
+[Info | 12:14:22 PM | 49] Recording session target focus duration: 6.0309578s
+[Info | 12:18:32 PM | 30] Starting periodic game DB update check
+[Info | 12:18:32 PM | 30] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:18:32 PM | 30] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 12:18:32 PM | 30] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 12:18:32 PM | 30] Periodic game DB update check: no update available
+[Info | 12:18:43 PM | 58] Queue processing running. Events processed: 10
+[Info | 12:28:45 PM | 30] 2 logs of- Queue processing running. Events processed: 10
+[Info | 12:28:45 PM | 30] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 12:28:45 PM | 8] 2 logs of- Queue processing running. Events processed: 10
+[Info | 12:28:45 PM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-32000,-32000 + 160x28], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZESTART
+[Info | 12:28:45 PM | 30] Sending electron overlay location: size 160x28 position -32000,-32000
+[Info | 12:28:45 PM | 33] Game is not in focus
+[Info | 12:28:45 PM | 31] SendOverlaySize reply "ok" after 98.7ms
+[Info | 12:28:45 PM | 31] Average response time: 1048.3ms (18 measures)
+[Info | 12:33:32 PM | 33] Starting periodic game DB update check
+[Info | 12:33:32 PM | 33] Checking for new Game Info DB version from https://cdn.medal.tv/asset/games-db/production/version.json
+[Info | 12:33:32 PM | 33] Remote Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 12:33:32 PM | 33] Local Info: {"Version":"2.1524","Command":"none","Environment":"production"}
+[Info | 12:33:32 PM | 33] Periodic game DB update check: no update available
+[Info | 12:33:44 PM | 47] Queue processing running. Events processed: 10
+[Info | 12:36:00 PM | 8] Window object minimized/unminimized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_SYSTEM_MINIMIZEEND
+[Info | 12:36:00 PM | 36] Window object maximized/unmaximized: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "Roblox", [-8,-8 + 1382x744], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_LOCATIONCHANGE
+[Info | 12:36:00 PM | 16] Sending electron overlay location: size 1382x744 position -8,-8
+[Info | 12:36:00 PM | 64] SendOverlaySize reply "ok" after 41.9ms
+[Info | 12:36:00 PM | 64] Average response time: 995.3ms (19 measures)
+[Info | 12:36:06 PM | 43] Recording session target focus duration: 6.0449669s
+[Info | 12:38:44 PM | 47] Queue processing running. Events processed: 10
+[Info | 12:40:50 PM | 47] Window object destroyed: Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, "", [0,0 + 0x0], RobloxPlayerBeta[11372]] EventType: EVENT_OBJECT_DESTROY
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.331457] [00226C] DXGI capture switched to no monitor, stopping capture of current screen
+[Debug | 12:40:50 PM | 8] Window thread message loop stopped: Window Hooks for Window[262780, 1e2Ad6EOaE[Roblox], WINDOWSCLIENT, RobloxPlayerBeta[11372]]
+[Warning | 12:40:50 PM | 47] Error processing log file: A task was canceled.
+[Info | 12:40:50 PM | 47] Listener stopped (task canceled)
+[Info | 12:40:50 PM | 47] [Game Status]: game/stopped - Roblox[1e2Ad6EOaE]
+[Info | 12:40:50 PM | 47] Sending electron overlay location: size 0x0 position 0,0
+[Info | 12:40:50 PM | 47] Sending electron overlay show: SessionRecordingSaved
+[Info | 12:40:50 PM | 47] [DesktopConnection] SendOverlayShow request: OverlayPayload: { type: SessionRecordingSaved, length: 0, categoryId:  }
+[Info | 12:40:50 PM | 47] [ESM Event] - StopRecording
+[Debug | 12:40:50 PM | 20] [EventProcessor] [->] StopRecording
+[Info | 12:40:50 PM | 47] Stopping InputManager.
+[Info | 12:40:50 PM | 20] Exiting Recording
+[Info | 12:40:50 PM | 20] Dispose Recording Session
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.470153] [000724] stopping pipeline
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.472439] [00226C] exiting DXGI capture main loop
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.474007] [000724] stopping DXGI window capture
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.478500] [000724] stopping Intel video encoder (put thread)
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.478514] [000724] submitting EOS for Intel video encoder
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.480830] [000724] submitted EOS for Intel video encoder
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.481049] [000724] stopping Intel video encoder (encode thread)
+[Info | 12:40:50 PM | 58] SendOverlaySize reply "ok" after 53.1ms
+[Info | 12:40:50 PM | 58] Average response time: 948.2ms (20 measures)
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.493181] [001104] exiting Intel video encoder main encode loop
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.495440] [000724] stopping D2D video frame processor
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.500931] [002D34] exiting D2D video processor main loop
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.506829] [000724] stopped D2D video frame processor
+[Info | 12:40:50 PM | 12] [Scope] [12:40:50.507708] [000724] stopping WASAPI capture for device Speakers (2- High Definition Audio Device)
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.508271] [002894] stopping pipeline
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.508351] [002894] stopping input capture
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.509568] [0016C4] exiting WASAPI capture loop for device Speakers (2- High Definition Audio Device)
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.510851] [002894] all pipeline components stopped
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.511265] [002894] stopped input capture
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.511282] [002894] pipeline stop issued
+[Info | 12:40:50 PM | 12] [Scope] [12:40:50.513316] [000724] stopped WASAPI capture for device Speakers (2- High Definition Audio Device)
+[Info | 12:40:50 PM | 12] [Scope] [12:40:50.514055] [000724] stopping FFMPEG audio stream processor
+[Info | 12:40:50 PM | 40] InputManager: PollInput stopped
+[Info | 12:40:50 PM | 12] [Scope] [12:40:50.515308] [000724] stopped FFMPEG audio stream processor
+[Info | 12:40:50 PM | 12] [Scope] [12:40:50.515316] [000724] stopping FFMPEG audio encoder
+[Info | 12:40:50 PM | 47] InputManager stopped.
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.614936] [001594] exiting FFMPEG audio encoder loop
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.617206] [001594] leaving FFMPEG audio encoder run thread
+[Info | 12:40:50 PM | 12] [Scope] [12:40:50.625823] [000724] stopped FFMPEG audio encoder
+[Info | 12:40:50 PM | 12] [Scope] [12:40:50.625853] [000724] stopping FFMPEG audio encoder
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.715243] [00283C] exiting FFMPEG audio encoder loop
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.715819] [00283C] leaving FFMPEG audio encoder run thread
+[Info | 12:40:50 PM | 12] [Scope] [12:40:50.717448] [000724] stopped FFMPEG audio encoder
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.717811] [000C94] muxer stop: flushing buffers
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.719209] [000C94] muxer stop: writing trailer, last PTS 243569.390651
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.798021] [000C94] muxer stop: exiting thread
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.800966] [000724] waiting for pending async requests to complete for file C:\Medal\Clips\Roblox\MedalTVRoblox20251222105205959.mp4
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.800973] [000724] closing file C:\Medal\Clips\Roblox\MedalTVRoblox20251222105205959.mp4
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.817385] [000724] synced file data and metadata for C:\Medal\Clips\Roblox\MedalTVRoblox20251222105205959.mp4
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.817678] [000724] closed file C:\Medal\Clips\Roblox\MedalTVRoblox20251222105205959.mp4
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.817744] [000724] stopping input capture
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.817973] [000724] stopped input capture
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.817979] [000724] stopping input capture
+[Info | 12:40:50 PM | 20] Stopped Pipeline
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.819868] [000724] stopped raw input capture backend
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.819886] [000724] all pipeline components stopped
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.820092] [000724] stopped input capture
+[Debug | 12:40:50 PM | 12] [Scope] [12:40:50.820096] [000724] pipeline stop issued
+[Debug | 12:40:51 PM | 20] Probe output: {
+    "streams": [
+        {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1336,
+            "height": 720,
+            "coded_width": 1336,
+            "coded_height": 720,
+            "closed_captions": 0,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "167:90",
+            "pix_fmt": "yuv420p",
+            "level": 40,
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "909508000/26095829",
+            "time_base": "1/60000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 391437435,
+            "duration": "6523.957250",
+            "bit_rate": "6056944",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "227377",
+            "extradata_size": 58,
+            "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+            },
+            "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler",
+                "vendor_id": "[0][0][0][0]"
+            }
+        },
+        {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 313150203,
+            "duration": "6523.962562",
+            "bit_rate": "41279",
+            "nb_frames": "305810",
+            "extradata_size": 5,
+            "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+            },
+            "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler",
+                "vendor_id": "[0][0][0][0]",
+                "title": "All Audio"
+            }
+        },
+        {
+            "index": 2,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x3",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 313150203,
+            "duration": "6523.962562",
+            "bit_rate": "41279",
+            "nb_frames": "305810",
+            "extradata_size": 5,
+            "disposition": {
+                "default": 0,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+            },
+            "tags": {
+                "language": "und",
+                "handler_name": "SoundHandler",
+                "vendor_id": "[0][0][0][0]",
+                "title": "Game"
+            }
+        }
+    ],
+    "format": {
+        "filename": "C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4",
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "6523.962563",
+        "size": "5016416833",
+        "bit_rate": "6151374",
+        "probe_score": 100,
+        "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso6iso2avc1mp41",
+            "encoder": "Lavf61.7.100"
+        }
+    }
+}
+
+[Info | 12:40:51 PM | 20] Output FPS: 34.8526195508102
+[Info | 12:40:51 PM | 20] Output Video Bitrate (Mbps) : 6.056944
+[Info | 12:40:51 PM | 20] Output Video Length (in seconds): 6523.95725
+[Info | 12:40:51 PM | 20] Session duration: 6523.95725
+[Info | 12:40:51 PM | 20] Input FPS: 28.1565036850285
+[Info | 12:40:51 PM | 20] Complete session. Output File: C:\Medal\Clips\Roblox\MedalTVRoblox20251222105205959.mp4
+[Info | 12:40:51 PM | 20] Tag: RobloxGameName = Universalis Remastered [BETA]
+[Info | 12:40:51 PM | 20] Data: RobloxVersion = 702.494.7021504
+[Info | 12:40:51 PM | 20] Data: game_id = c9a426c1-7334-4daa-aebb-3b5c4da218a5
+[Info | 12:40:51 PM | 20] Data: RobloxPlaceId = 16279781915
+[Info | 12:40:51 PM | 20] Data: RobloxUniverseId = 5617259335
+[Info | 12:40:51 PM | 20] Data: joinUrl = https://www.roblox.com/games/16279781915
+[Info | 12:40:51 PM | 20] Data: gameServerId = 3QEMcVoCfQ_AgR
+[Info | 12:40:51 PM | 20] Data: matchId = 5W7EDX6PVu8qxG
+[Info | 12:40:51 PM | 20] Data: subgameId = QojRE66YLWX4U
+[Debug | 12:40:51 PM | 38] game/stopped reply "ok"
+[Info | 12:40:51 PM | 20] Recording session stopped
+[Info | 12:40:51 PM | 20] [Game Status]: capture/stopped - Roblox[1e2Ad6EOaE]
+[Info | 12:40:51 PM | 20] [GameState] CategoryId updated to , resending game state to backend.
+[Info | 12:40:51 PM | 20] [GameState] Contexts updated to , resending game state to backend.
+[Info | 12:40:51 PM | 20] [GameState] Timer stopped
+[Info | 12:40:51 PM | 38] SendOverlayShow reply "ok" after 791.0ms
+[Info | 12:40:51 PM | 38] Average response time: 940.7ms (21 measures)
+[Debug | 12:40:51 PM | 58] Executing Request: set.toggleBroadcast
+[Info | 12:40:51 PM | 58] Toggle Broadcast - Enabled:False, Resolution:, Fps:0
+[Info | 12:40:51 PM | 20] Stopping performance monitor.
+[Info | 12:40:51 PM | 58] job.respond bcf37027-b6ad-4d61-b788-471355778c11
+[Debug | 12:40:51 PM | 12] [Scope] [12:40:51.233351] [000724] stopping pipeline
+[Debug | 12:40:51 PM | 58] PollDesktopJobQueue reply [{"uuid":"bcf37027-b6ad-4d61-b788-471355778c11","body":{"enabled":false},"action":"set.toggleBroadcast"}]
+[Debug | 12:40:51 PM | 12] [Scope] [12:40:51.233436] [000724] pipeline stop issued
+[Debug | 12:40:51 PM | 12] [Scope] [12:40:51.233450] [000724] pipeline joining user action thread
+[Debug | 12:40:51 PM | 12] [Scope] [12:40:51.233485] [001A88] pipeline stopping processing user actions
+[Debug | 12:40:51 PM | 58] capture/stopped reply "ok"
+[Debug | 12:40:51 PM | 12] [Scope] [12:40:51.284507] [000724] pipeline joined user action thread
+[Info | 12:40:51 PM | 20] Disposed Pipeline
+[Info | 12:40:51 PM | 20] ----[ESM State]: SelectTarget----
+[Info | 12:40:51 PM | 20] [SelectTarget] Considering switching target after recording stopped
+[Debug | 12:40:51 PM | 20] Considering recording with 0 hint targets and 0 avoid targets
+[Debug | 12:40:51 PM | 20] No viable targets available
+[Debug | 12:40:51 PM | 20] [EventProcessor] [<-] StopRecording ElapsedTime: 1051ms
+[Info | 12:40:51 PM | 30] [GameState] Skipping duplicate state send in queue (state unchanged, 0.0s since last send)
+[Debug | 12:40:51 PM | 54] job.respond "ok"
+[Debug | 12:40:52 PM | 54] StopRecordingSession reply {"uuid":"52e7f0b7-3e5a-4b85-8b06-1c5f88453b6e","clipID":"lKVHAi8aQu3Jh_Tya","Status":"local","FilePath":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","SaveType":"4","GameTitle":"Untitled","TimeCreated":1766375540.103,"GameCategory":"1e2Ad6EOaE","Flag":0,"clipType":"session","userId":"495238954","metadata":{"quality":{"resolution":"HIGH","fps":"60","bitrate":"10M"},"eventobj":{"name":"","tags":{"RobloxGameName":"Universalis Remastered [BETA]"},"data":{"RobloxVersion":"702.494.7021504","game_id":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","RobloxPlaceId":"16279781915","RobloxUniverseId":"5617259335","joinUrl":"https://www.roblox.com/games/16279781915","gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"},"timestamp":1766382051138,"priority":0},"triggerType":null,"isGAO":false,"isUWP":false,"generateThumbnail":true,"clipDurationSec":null,"clipStartTime":null,"generateBookmark":null,"attributedCategoryId":null,"attributedCategoryName":null,"activeWindowTitle":null,"processName":null,"outputPath":null,"dontPublish":false,"alertType":0,"usingController":false,"controller":"","exportStatsTimestamp":"2025-12-22T10:52:06.1829472+07:00","exportStatsDuration":6523.95725,"gameControlsCollected":false,"defaultControlsCollected":false,"basicControlsCollected":false,"saveAsSession":false,"videoType":"FullSession","clipSound":"default","webcamOverlayEnabled":false,"kbmOverlayEnabled":false,"inputOverlaySources":[]},"encoded":false,"fileSource":"medal","isSkipThumbnail":false,"privacy":1,"sessionId":"1rPMeLpHGmg1sTgorY7","Content":{"contentId":"lKVHAi8aQu3Jh_Tya","contentType":15,"categoryId":"1e2Ad6EOaE","category":{"categoryId":"1e2Ad6EOaE","categoryName":"Roblox","alternativeName":"Roblox","categoryThumbnail":"https://cdn.medal.tv/asset/games/roblox/cover-1717452224726.jpg","categoryFollowers":12506208,"publishedClipCount":47918068,"categoryPublishers":3,"categoryBackground":"https://cdn.medal.tv/asset/games/roblox/cover-1717452224726.jpg","coverPhoto":"https://cdn.medal.tv/games/background/background-roblox-76.png","icon":"https://cdn.medal.tv/asset/games/roblox/icon-1734633744595.jpg","defaultRisk":1,"activeSessions":0,"slug":"roblox","uniqueUserCount":0,"genres":[{"id":"2cEw2aw9l","name":"Adventure","description":"A genre focused on exploration, puzzle-solving, and narrative."},{"id":"3IL2NN8DR","name":"Role-playing (RPG)","description":"Games where players assume the roles of characters in a fictional setting."},{"id":"6Jp7K_r3P","name":"Platform","description":"Games that involve jumping and climbing between platforms."},{"id":"9gzp6zYlt","name":"Simulation","description":"Games designed to simulate real-world activities."},{"id":"hWyu9gHzo","name":"Sandbox","description":"Open-world games with minimal objectives, allowing for player creativity."}],"game":true,"emulator":false,"isGame":true,"isEmulator":false},"privacy":1,"hasTitle":true,"contentTitle":"Untitled","contentDescription":"","tags":[],"userTags":[],"playerTags":[],"recentComments":[],"music":[],"layers":[],"viewers":[],"hasTemplates":false,"client":"Electron","clientId":"50e8a5c6-025d-4fe8-acc5-b2b7134d1b8e","clientVersion":"4.3156.0","localContentUrl":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","state":{"type":"draft","isSuccess":true,"isShareable":false},"risk":0,"unseenCount":0,"sourceWidth":1280,"sourceHeight":720,"videoLengthSeconds":6523.95725,"parent":-1,"poster":{"userId":"495238954","publisher":false,"displayName":"AndyTheDeveloper","thumbnail":"https://cdn.medal.tv/assets/img/avatars/default-confused.png","coverPhoto":"https://cdn.medal.tv/assets/img/default-cover-photo.jpg","slogan":"","languageLocale":null,"donateConfig":null,"roles":[],"gameSessions":[],"valorantPlayer":null,"status":null,"icon":null,"state":null,"guest":false,"premiumType":"NONE","premiumSettings":{"showEarlyAdopterBadge":true,"showSubscriberBadge":true,"showPremiumProfilePage":true,"showPremiumSocialActivity":true},"followers":0,"following":0,"upvotes":0,"submissions":7,"isFollowing":false,"isFollowedBy":false,"familyModeEnabled":null,"isBlocked":false,"createdAt":1765617697000,"contexts":[],"achievements":null,"activeBackground":null,"userName":"AndyTheDeveloper"},"contentPreview1080p":"","contentPreview720p":"","contentPreview480p":"","contentPreview360p":"","contentPreview240p":"","contentPreview144p":"","thumbnail720p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=1280","thumbnail480p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=848","thumbnail360p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=640","thumbnail240p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=426","thumbnail144p":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg?width=256","thumbnailUrl":"https://cdn.medal.tv/assets/img/default-content-thumbnail.jpg","contentShareUrl":"https://medal.tv/games/roblox/clips/lKVHAi8aQu3Jh_Tya","uniqueGuestViews":0,"pinned":false,"supportMatchStats":false,"requireLogin":false,"commentPermissions":"open","stickerPermissions":"friends-only","created":1766375540109,"publishedAt":null,"archivedAt":null,"urlsExpireAt":1766395800000,"likes":0,"views":0,"comments":0,"processed":2,"shareCount":0,"hasAccess":1,"hasSound":1,"orientation":"landscape","matchUsers":[],"contentCollections":[],"userSaved":0,"userLiked":0,"userViewed":0,"userViewedRecently":0,"contentUrl":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","contentUrl360p":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","contentUrl480p":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","contentUrl720p":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","contentUrl1080p":"C:\\Medal\\Clips\\Roblox\\MedalTVRoblox20251222105205959.mp4","bookmarks":[{"time":"51.7331333","label":null,"duration":null,"metadata":{"eventobj":{"name":"","tags":{"RobloxGameName":"Universalis Remastered [BETA]"},"data":{"RobloxVersion":"702.494.7021504","game_id":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","RobloxPlaceId":"16279781915","RobloxUniverseId":"5617259335","joinUrl":"https://www.roblox.com/games/16279781915","gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"},"timestamp":1766375578279,"priority":0},"triggerType":"Keyboard","isGAO":false,"isUWP":false,"generateThumbnail":true,"clipDurationSec":null,"clipStartTime":null,"generateBookmark":null,"attributedCategoryId":null,"attributedCategoryName":null,"activeWindowTitle":null,"processName":null,"outputPath":null,"dontPublish":false,"alertType":0,"usingController":false,"controller":"","exportStatsTimestamp":"0001-01-01T00:00:00+00:00","exportStatsDuration":0,"gameControlsCollected":false,"defaultControlsCollected":false,"basicControlsCollected":false,"saveAsSession":false,"videoType":null,"clipSound":"default","webcamOverlayEnabled":false,"kbmOverlayEnabled":false,"inputOverlaySources":[]},"icymi":false},{"time":"53.6331166","label":null,"duration":null,"metadata":{"eventobj":{"name":"","tags":{"RobloxGameName":"Universalis Remastered [BETA]"},"data":{"RobloxVersion":"702.494.7021504","game_id":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","RobloxPlaceId":"16279781915","RobloxUniverseId":"5617259335","joinUrl":"https://www.roblox.com/games/16279781915","gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"},"timestamp":1766375579986,"priority":0},"triggerType":"Keyboard","isGAO":false,"isUWP":false,"generateThumbnail":true,"clipDurationSec":300,"clipStartTime":null,"generateBookmark":null,"attributedCategoryId":null,"attributedCategoryName":null,"activeWindowTitle":null,"processName":null,"outputPath":null,"dontPublish":false,"alertType":0,"usingController":false,"controller":"","exportStatsTimestamp":"0001-01-01T00:00:00+00:00","exportStatsDuration":0,"gameControlsCollected":false,"defaultControlsCollected":false,"basicControlsCollected":false,"saveAsSession":false,"videoType":null,"clipSound":"default","webcamOverlayEnabled":false,"kbmOverlayEnabled":false,"inputOverlaySources":[]},"icymi":false}],"draft":true,"metadata":{"quality":{"resolution":"HIGH","fps":"60","bitrate":"10M"},"eventobj":{"name":"","tags":{"RobloxGameName":"Universalis Remastered [BETA]"},"data":{"RobloxVersion":"702.494.7021504","game_id":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","RobloxPlaceId":"16279781915","RobloxUniverseId":"5617259335","joinUrl":"https://www.roblox.com/games/16279781915","gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"},"timestamp":1766382051138,"priority":0},"triggerType":null,"isGAO":false,"isUWP":false,"generateThumbnail":true,"clipDurationSec":null,"clipStartTime":null,"generateBookmark":null,"attributedCategoryId":null,"attributedCategoryName":null,"activeWindowTitle":null,"processName":null,"outputPath":null,"dontPublish":false,"alertType":0,"usingController":false,"controller":"","exportStatsTimestamp":"2025-12-22T10:52:06.1829472+07:00","exportStatsDuration":6523.95725,"gameControlsCollected":false,"defaultControlsCollected":false,"basicControlsCollected":false,"saveAsSession":false,"videoType":"FullSession","clipSound":"default","webcamOverlayEnabled":false,"kbmOverlayEnabled":false,"inputOverlaySources":[]},"matchId":"5W7EDX6PVu8qxG","gameServerId":"3QEMcVoCfQ_AgR","subgameId":"QojRE66YLWX4U"},"origin":"Recorder","sessionType":"FullSession","bookmarks":[{"time":"51.7331333","label":null,"duration":null,"metadata":{"eventobj":{"name":"","tags":{"RobloxGameName":"Universalis Remastered [BETA]"},"data":{"RobloxVersion":"702.494.7021504","game_id":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","RobloxPlaceId":"16279781915","RobloxUniverseId":"5617259335","joinUrl":"https://www.roblox.com/games/16279781915","gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"},"timestamp":1766375578279,"priority":0},"triggerType":"Keyboard","isGAO":false,"isUWP":false,"generateThumbnail":true,"clipDurationSec":null,"clipStartTime":null,"generateBookmark":null,"attributedCategoryId":null,"attributedCategoryName":null,"activeWindowTitle":null,"processName":null,"outputPath":null,"dontPublish":false,"alertType":0,"usingController":false,"controller":"","exportStatsTimestamp":"0001-01-01T00:00:00+00:00","exportStatsDuration":0,"gameControlsCollected":false,"defaultControlsCollected":false,"basicControlsCollected":false,"saveAsSession":false,"videoType":null,"clipSound":"default","webcamOverlayEnabled":false,"kbmOverlayEnabled":false,"inputOverlaySources":[]},"icymi":false},{"time":"53.6331166","label":null,"duration":null,"metadata":{"eventobj":{"name":"","tags":{"RobloxGameName":"Universalis Remastered [BETA]"},"data":{"RobloxVersion":"702.494.7021504","game_id":"c9a426c1-7334-4daa-aebb-3b5c4da218a5","RobloxPlaceId":"16279781915","RobloxUniverseId":"5617259335","joinUrl":"https://www.roblox.com/games/16279781915","gameServerId":"3QEMcVoCfQ_AgR","matchId":"5W7EDX6PVu8qxG","subgameId":"QojRE66YLWX4U"},"timestamp":1766375579986,"priority":0},"triggerType":"Keyboard","isGAO":false,"isUWP":false,"generateThumbnail":true,"clipDurationSec":300,"clipStartTime":null,"generateBookmark":null,"attributedCategoryId":null,"attributedCategoryName":null,"activeWindowTitle":null,"processName":null,"outputPath":null,"dontPublish":false,"alertType":0,"usingController":false,"controller":"","exportStatsTimestamp":"0001-01-01T00:00:00+00:00","exportStatsDuration":0,"gameControlsCollected":false,"defaultControlsCollected":false,"basicControlsCollected":false,"saveAsSession":false,"videoType":null,"clipSound":"default","webcamOverlayEnabled":false,"kbmOverlayEnabled":false,"inputOverlaySources":[]},"icymi":false}],"duration":6523.95725}
