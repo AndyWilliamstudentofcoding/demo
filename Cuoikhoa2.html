@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bảng điểm học kỳ</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background: linear-gradient(135deg, #1e40af, #2563eb);
+            padding: 22px 20px 26px;
+            border-radius: 12px 12px 0 0;
+            text-align: center;
+            margin: -24px -24px 24px -24px;
+        }
+
+        .header img {
+            height: 70px;
+            margin-bottom: 10px;
+        }
+
+        .header h1 {
+            color: #ffffff;
+            margin: 0;
+            font-size: 26px;
+        }
+
+        .header h2 {
+            color: #e0e7ff;
+            margin-top: 4px;
+            font-size: 15px;
+            font-weight: normal;
+        }
+
+        /* ===== INFO ===== */
+        .info {
+            margin-bottom: 20px;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .info strong {
+            width: 140px;
+            display: inline-block;
+        }
+
+        /* ===== TABLE ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table th {
+            background: #1e40af;
+            color: #ffffff;
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        table td {
+            border: 1px solid #e5e7eb;
+            padding: 10px;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        table td.comment {
+            text-align: left;
+        }
+
+        /* ===== SCORE COLORS ===== */
+        .score-high {
+            color: #166534;
+            background-color: #dcfce7;
+            font-weight: bold;
+        }
+
+        .score-mid {
+            color: #92400e;
+            background-color: #fef9c3;
+            font-weight: bold;
+        }
+
+        .score-low {
+            color: #991b1b;
+            background-color: #fee2e2;
+            font-weight: bold;
+        }
+
+        /* ===== SUMMARY ===== */
+        .summary {
+            margin-top: 20px;
+            padding: 16px;
+            background: #f1f5f9;
+            border-radius: 8px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* ===== LINKS ===== */
+        .links {
+            margin-top: 22px;
+            text-align: center;
+        }
+
+        .links a {
+            display: inline-block;
+            margin: 6px 10px;
+            padding: 10px 16px;
+            background: #2563eb;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .links a.secondary {
+            background: #16a34a;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        /* ===== PRINT ===== */
+        @media print {
+            body {
+                background: #ffffff;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <img src="https://filethcs.hcm.shieldixcloud.com/uploadimages/haydung/thcsdoanthidiem/anhhaydung/logo-dtd_2542025657.png" alt="Logo Trường THCS Đoàn Thị Điểm">
+        <h1>Trường THCS Đoàn Thị Điểm</h1>
+        <h2>BẢNG ĐIỂM HỌC KỲ I</h2>
+    </div>
+
+    <!-- STUDENT INFO -->
+    <div class="info">
+        <p><strong>Họ và tên:</strong> Phạm Kim Long</p>
+        <p><strong>Lớp:</strong> 7/4</p>
+        <p><strong>Giáo viên:</strong> Cô Nguyễn Thị Tuyết Mai</p>
+        <p><strong>Ngày lập:</strong> 06/12/2025</p>
+    </div>
+
+    <!-- SCORE TABLE -->
+    <table>
+        <thead>
+            <tr>
+                <th>Môn học</th>
+                <th>Giữa kỳ</th>
+                <th>Cuối kỳ</th>
+                <th>Trung bình</th>
+                <th>Nhận xét</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Toán</td>
+                <td class="score">8.0</td>
+                <td class="score">9.5</td>
+                <td class="score">9.5</td>
+                <td class="comment">Học tốt, làm bài cẩn thận</td>
+            </tr>
+            <tr>
+                <td>Ngữ văn</td>
+                <td class="score">8.0</td>
+                <td class="score">8.5</td>
+                <td class="score">8.25</td>
+                <td class="comment">Làm văn tốt, cần xem lại thơ</td>
+            </tr>
+            <tr>
+                <td>Tiếng Anh</td>
+                <td class="score">9.0</td>
+                <td class="score">9.8</td>
+                <td class="score">8.3</td>
+                <td class="comment">Phát âm và reading chuẩn, xem lại làm văn</td>
+            </tr>
+            <tr>
+                <td>Khoa học tự nhiên</td>
+                <td class="score">6.5</td>
+                <td class="score">7.0</td>
+                <td class="score">6.75</td>
+                <td class="comment">Cần luyện tập thêm chủ đề Vật lý</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- SUMMARY -->
+    <div class="summary">
+        <p><strong>Điểm trung bình học kỳ (GPA):</strong> 7.75</p>
+        <p><strong>Nhận xét chung:</strong> Em cần dành thêm thời gian cho các môn khoa học tự nhiên, đặc biệt là Vật lý, để nâng điểm trong học kỳ tới.</p>
+    </div>
+
+    <!-- LINKS -->
+    <div class="links">
+        <a href="http://127.0.0.1:5500/Kimlong.html" target="_blank">
+            🌐 Xem chi tiết kết quả học tập
+        </a>
+        <a href="https://maps.app.goo.gl/HbaHQ72mczPwgZtUA" target="_blank" class="secondary">
+            📍 Vị trí trường trên Google Maps
+        </a>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        Email được gửi tự động từ hệ thống quản lý học sinh của
+        <strong>Trường THCS Đoàn Thị Điểm</strong>.<br>
+        Vui lòng không trả lời email này.
+    </div>
+
+</div>
+
+<!-- AUTO COLOR SCORE -->
+<script>
+    document.querySelectorAll(".score").forEach(cell => {
+        const value = parseFloat(cell.textContent);
+        if (value >= 7) {
+            cell.classList.add("score-high");
+        } else if (value >= 5) {
+            cell.classList.add("score-mid");
+        } else {
+            cell.classList.add("score-low");
+        }
+    });
+</script>
+
+</body>
+</html>

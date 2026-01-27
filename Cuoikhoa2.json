@@ -1,0 +1,48 @@
+{
+  "email": "tramthanhbinh2976@gmail.com",
+  "school": {
+    "name": "Trường THCS Đoàn Thị Điểm",
+    "logo": "Dtd logo.png",
+    "google_maps": "https://maps.app.goo.gl/HbaHQ72mczPwgZtUA"
+  },
+  "semester": "Học kỳ 1",
+  "report_date": "06/12/2025",
+  "student": {
+    "name": "Phạm Kim Long",
+    "class": "7/4",
+    "teacher": "Cô Nguyễn Thị Tuyết Mai"
+  },
+  "grades": [
+    {
+      "subject": "Toán",
+      "mid_term": 8,
+      "final_term": 9.5,
+      "average": 9.5,
+      "comment": "Học tốt, làm bài cẩn thận"
+    },
+    {
+      "subject": "Ngữ văn",
+      "mid_term": 8.0,
+      "final_term": 8.5,
+      "average": 8.25,
+      "comment": "Làm văn tốt, cần xem lại thơ"
+    },
+    {
+      "subject": "Tiếng Anh",
+      "mid_term": 9.0,
+      "final_term": 9.8,
+      "average": 8.3,
+      "comment": "Phát âm và reading chuẩn, xem lại làm văn"
+    },
+    {
+      "subject": "Khoa học tự nhiên",
+      "mid_term": 6.5,
+      "final_term": 7.0,
+      "average": 6.75,
+      "comment": "Cần luyện tập thêm chủ đề Vật lý"
+    }
+  ],
+  "gpa": 7.75,
+  "general_comment": "Em cần dành thêm thời gian cho các môn khoa học tự nhiên, đặc biệt là Vật lý, để nâng điểm trong học kỳ tới.",
+  "details_link": "http://127.0.0.1:5500/Kimlong.html"
+}
